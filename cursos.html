@@ -149,7 +149,8 @@
             .bg-dorado { background-color: var(--main-dorado) !important; border: none !important; }
             .bg-dorado:hover { background-color: #8c6910 !important; }
         </style>
-    </head>
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
     
     <body>
         <main>
@@ -244,7 +245,7 @@
                         
                         <div class="col-lg-7 reveal reveal-right">
                             <p class="section-eyebrow" style="color: var(--contrast-turquesa-fuerte);">Edición Pasada</p>
-                            <h2 class="section-title mb-3">Proyecto <span style="color:var(--main-dorado)">Sinapsis</span></h2>
+                            <h2 class="section-title mb-3" data-cms-course-title>Proyecto Sinapsis 2.0</h2>
                             <p class="text-muted fs-5 mb-4">
                                 Revive nuestra más reciente oferta de cursos intersemestrales, organizada en colaboración con la <strong>Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey</strong>.
                             </p>
@@ -294,18 +295,7 @@
                         </div>
                     </div>
 
-                    <div class="course-catalog-grid reveal reveal-up delay-1">
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis1.webp" alt="Curso 1" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis2.webp" alt="Curso 2" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis3.webp" alt="Curso 3" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis4.webp" alt="Curso 4" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis5.webp" alt="Curso 5" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis6.webp" alt="Curso 6" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis7.webp" alt="Curso 7" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis8.webp" alt="Curso 8" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis9.webp" alt="Curso 9" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis10.webp" alt="Curso 10" onerror="this.src='images/logo.webp';"></div>
-                    </div>
+                    <div class="course-catalog-grid" data-cms-courses><div class="course-poster-card"><img src="images/cursos/sinapsis1.webp" alt="Curso 1" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis2.webp" alt="Curso 2" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis3.webp" alt="Curso 3" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis4.webp" alt="Curso 4" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis5.webp" alt="Curso 5" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis6.webp" alt="Curso 6" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis7.webp" alt="Curso 7" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis8.webp" alt="Curso 8" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis9.webp" alt="Curso 9" class="" loading="lazy" decoding="async"></div><div class="course-poster-card"><img src="images/cursos/sinapsis10.webp" alt="Curso 10" class="" loading="lazy" decoding="async"></div></div>
                 </div>
             </section>
 
@@ -317,10 +307,10 @@
                                 <h2 class="mb-3 text-white fw-bold">¿Te perdiste la edición pasada?</h2>
                                 <p class="fs-5 mb-4 text-white-50">Actualmente no contamos con cursos activos ya que operamos exclusivamente en periodos intersemestrales.</p>
                                 <hr style="border-color: rgba(255,255,255,0.2); margin: 30px 0;">
-                                <h4 class="mb-0 text-white">¡Pronto esperen la siguiente edición!</h4>
+                                <h4 class="mb-0 text-white"><span data-cms-course-message>¡Pronto esperen la siguiente edición!</span></h4>
                                 <div class="mt-4">
                                     <span class="badge shadow" style="background-color: var(--main-dorado); font-size: 1.3rem; padding: 12px 25px; border-radius: 12px;">
-                                        <i class="bi bi-calendar-event me-2"></i>Junio - Julio 2026
+                                        <i class="bi bi-calendar-event me-2"></i><span data-cms-course-date>Fechas por anunciar</span>
                                     </span>
                                 </div>
                             </div>
@@ -348,7 +338,7 @@
                             Universidad Nacional Autónoma de México<br>
                             <span class="ms-4">Anexo de la Facultad de Ingeniería | Edificio X, 2° Piso</span>
                         </p>
-                        <p class="text-white-50 mb-2">
+                        <p class="text-white-50 mb-2" data-cms-phones="inline">
                             <i class="bi bi-telephone-fill me-2" style="color: var(--main-dorado);"></i> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
                         </p>
@@ -379,5 +369,8 @@
         <script src="js/animated-headline.js"></script>
         <script src="js/modernizr.js"></script>
         <script src="js/custom.js"></script>
-    </body>
+    <script src="js/content-core.js"></script>
+<script src="js/content-templates.js"></script>
+<script src="js/content.js"></script>
+</body>
 </html>

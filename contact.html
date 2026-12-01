@@ -83,7 +83,8 @@
             .bg-dorado { background-color: var(--main-dorado) !important; border: none !important; }
             .bg-dorado:hover { background-color: #8c6910 !important; }
         </style>
-    </head>
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
     
     <body>
         <main>
@@ -167,7 +168,7 @@
                                 <div class="contact-icon"><i class="bi bi-telephone"></i></div>
                                 <div>
                                     <h6 class="mb-1 fw-bold" style="color: var(--main-azul-marino);">Teléfonos</h6>
-                                    <p class="mb-0 text-muted small">+52 (55) 7140 6007<br>+52 (55) 8023 0212</p>
+                                    <p class="mb-0 text-muted small" data-cms-phones="lines">+52 (55) 7140 6007<br>+52 (55) 8023 0212</p>
                                 </div>
                             </div>
                         </div>
@@ -254,7 +255,7 @@
                             Universidad Nacional Autónoma de México<br>
                             <span class="ms-4">Anexo de la Facultad de Ingeniería | Edificio X, 2° Piso</span>
                         </p>
-                        <p class="text-white-50 mb-2">
+                        <p class="text-white-50 mb-2" data-cms-phones="inline">
                             <i class="bi bi-telephone-fill me-2" style="color: var(--main-dorado);"></i> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
                         </p>
@@ -318,5 +319,8 @@
                 window.history.replaceState(null, null, window.location.pathname);
             }
         </script>
-    </body>
+    <script src="js/content-core.js"></script>
+<script src="js/content-templates.js"></script>
+<script src="js/content.js"></script>
+</body>
 </html>
