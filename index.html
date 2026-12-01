@@ -18,7 +18,8 @@
         
         <link href="css/template-sosbi.css" rel="stylesheet">
         <link href="css/coordinaciones.css" rel="stylesheet">
-    </head>
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
     
     <body>
         <main>
@@ -126,88 +127,7 @@
                     </div>
 
                     <div class="carousel-overflow" style="overflow:hidden; padding: 10px 0;">
-                        <div class="carousel-track d-flex gap-3" id="annCarouselTrack" style="transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);">
-                            
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
-                                <div class="ann-card reveal reveal-zoom delay-1">
-                                    <div class="ann-card-img-wrap">
-                                        <img src="images/tomaprotesta.webp" alt="Conferencia Ingeniería Biomédica" onerror="this.src='images/logo.webp';">
-                                    </div>
-                                    <div class="ann-card-accent ann-accent-gold"></div>
-                                    <div class="ann-card-body">
-                                        <div>
-                                            <span class="ann-card-type type-evento">Evento</span>
-                                            <div class="ann-card-title">Toma de Protesta SOSBI</div>
-                                            <p class="ann-card-text">Se llevó a cabo la ceremonia oficial de la toma de protesta de la mesa actual de la Sociedad de Alumnos.</p>
-                                        </div>
-                                        <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i>5 de Marzo del 2026</span>
-                                            <a href="eventos.html" class="ann-card-link">Ver más <i class="bi bi-arrow-right"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
-                                <div class="ann-card reveal reveal-zoom delay-2">
-                                    <div class="ann-card-img-wrap">
-                                        <img src="images/curso_python.webp" alt="Curso Python" onerror="this.src='images/logo.webp';">
-                                    </div>
-                                    <div class="ann-card-accent ann-accent-teal"></div>
-                                    <div class="ann-card-body">
-                                        <div>
-                                            <span class="ann-card-type type-curso">Curso</span>
-                                            <div class="ann-card-title">Python para el Análisis de Señales Cardiovasculares</div>
-                                            <p class="ann-card-text">Conoce sobre nuestro más reciente curso donde nuestros miembros aprendieron técnicas avanzadas de procesamiento de señales biomédicas con Python.</p>
-                                        </div>
-                                        <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i>Enero 2026</span>
-                                            <a href="cursos.html" class="ann-card-link">Conocer más <i class="bi bi-arrow-right"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
-                                <div class="ann-card reveal reveal-zoom delay-3">
-                                    <div class="ann-card-img-wrap">
-                                        <img src="images/gasometria.webp" alt="Convocatoria Proyectos" onerror="this.src='images/gasometria.webp';">
-                                    </div>
-                                    <div class="ann-card-accent ann-accent-blue"></div>
-                                    <div class="ann-card-body">
-                                        <div>
-                                            <span class="ann-card-type type-proyecto">Proyecto</span>
-                                            <div class="ann-card-title">Avance: Equipo de Gasometría</div>
-                                            <p class="ann-card-text">Conoce los últimos avances en el desarrollo del simulador de gasometría por parte de los diferentes equipos.</p>
-                                        </div>
-                                        <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i> 10 Abril 2026</span>
-                                            <a href="proyectos-actuales.html" class="ann-card-link">Conocer más <i class="bi bi-arrow-right"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
-                                <div class="ann-card">
-                                    <div class="ann-card-img-wrap">
-                                        <img src="images/colaboracion_tec.webp" alt="Colaboración TEC" onerror="this.src='images/cursossinapsis.webp';">
-                                    </div>
-                                    <div class="ann-card-accent ann-accent-marine"></div>
-                                    <div class="ann-card-body">
-                                        <div>
-                                            <span class="ann-card-type type-novedad">Novedad</span>
-                                            <div class="ann-card-title">Colaboración Tec de Monterrey — Sinapsis</div>
-                                            <p class="ann-card-text">Conoce nuestra Primera edición de cursos intersemestrales en colaboración con SAIMD CCM.</p>
-                                        </div>
-                                        <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i>Enero 2026</span>
-                                            <a href="cursos.html" class="ann-card-link">Más info <i class="bi bi-arrow-right"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        <div id="annCarouselTrack" class="cms-announcements" data-cms-announcements tabindex="0" role="region" aria-label="Anuncios SOSBI"><article class="ann-card"><div class="ann-card-img-wrap"><img src="images/tomaprotesta.webp" alt="Toma de Protesta SOSBI" class="" loading="lazy" decoding="async"></div><div class="ann-card-accent ann-accent-gold"></div><div class="ann-card-body"><div><span class="ann-card-type type-evento">Evento</span><h3 class="ann-card-title">Toma de Protesta SOSBI</h3><p class="ann-card-text">Se llevó a cabo la ceremonia oficial de la toma de protesta de la mesa actual de la Sociedad de Alumnos.</p></div><div class="ann-card-footer"><span class="ann-card-date">5 de Marzo del 2026</span><a href="eventos.html" class="ann-card-link">Ver más <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></article><article class="ann-card"><div class="ann-card-img-wrap"><img src="images/curso_python.webp" alt="Python para el Análisis de Señales Cardiovasculares" class="" loading="lazy" decoding="async"></div><div class="ann-card-accent ann-accent-teal"></div><div class="ann-card-body"><div><span class="ann-card-type type-curso">Curso</span><h3 class="ann-card-title">Python para el Análisis de Señales Cardiovasculares</h3><p class="ann-card-text">Conoce sobre nuestro más reciente curso donde nuestros miembros aprendieron técnicas avanzadas de procesamiento de señales biomédicas con Python.</p></div><div class="ann-card-footer"><span class="ann-card-date">Enero 2026</span><a href="cursos.html" class="ann-card-link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></article><article class="ann-card"><div class="ann-card-img-wrap"><img src="images/gasometria.webp" alt="Avance: Equipo de Gasometría" class="" loading="lazy" decoding="async"></div><div class="ann-card-accent ann-accent-blue"></div><div class="ann-card-body"><div><span class="ann-card-type type-proyecto">Proyecto</span><h3 class="ann-card-title">Avance: Equipo de Gasometría</h3><p class="ann-card-text">Conoce los últimos avances en el desarrollo del simulador de gasometría por parte de los diferentes equipos.</p></div><div class="ann-card-footer"><span class="ann-card-date">10 Abril 2026</span><a href="proyectos-actuales.html" class="ann-card-link">Conocer más <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></article><article class="ann-card"><div class="ann-card-img-wrap"><img src="images/logo.webp" alt="Colaboración Invierno 2026" class="" loading="lazy" decoding="async"></div><div class="ann-card-accent ann-accent-marine"></div><div class="ann-card-body"><div><span class="ann-card-type type-novedad">Novedad</span><h3 class="ann-card-title">Colaboración Invierno 2026</h3><p class="ann-card-text">Muy pronto anunciaremos una nueva colaboración para nuestros cursos de invierno. ¡Mantente atento y descubre lo que estamos preparando!</p></div><div class="ann-card-footer"><span class="ann-card-date">Invierno 2026</span><a href="cursos.html" class="ann-card-link">Más info <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></article></div>
                     </div>
 
                     <div class="carousel-ctrl-wrap reveal reveal-up">
@@ -266,7 +186,7 @@
                         </div>
 
                         <div class="col-lg-6 col-12 mb-5 mb-lg-0 d-flex align-items-stretch reveal reveal-right delay-1">
-                            <div class="project-card-wrapper w-100 shadow-lg d-flex flex-column" style="border-bottom: 5px solid var(--main-dorado); border-radius: 15px; overflow: hidden;">
+                            <div class="project-card-wrapper w-100 shadow-lg d-flex flex-column" style="border-bottom: 5px solid var(--main-dorado); border-radius: 15px; overflow: hidden;" data-cms-home-project="gasometria">
                                 <div class="custom-block-image-wrap m-0">
                                     <img src="images/gasometria.webp" class="img-fluid w-100" alt="Simulador Gasometría" style="height: 250px; object-fit: cover;">
                                     <span class="proj-card-tag">Prototipo Activo</span>
@@ -284,7 +204,7 @@
                         </div>
 
                         <div class="col-lg-6 col-12 d-flex align-items-stretch reveal reveal-left delay-2">
-                            <div class="project-card-wrapper w-100 shadow-lg d-flex flex-column" style="border-bottom: 5px solid var(--contrast-turquesa-fuerte); border-radius: 15px; overflow: hidden;">
+                            <div class="project-card-wrapper w-100 shadow-lg d-flex flex-column" style="border-bottom: 5px solid var(--contrast-turquesa-fuerte); border-radius: 15px; overflow: hidden;" data-cms-home-project="braille">
                                 <div class="custom-block-image-wrap m-0">
                                     <img src="images/regletas.webp" class="img-fluid w-100" alt="Regla Braille" style="height: 250px; object-fit: cover;">
                                     <span class="proj-card-tag" style="background:var(--sosbi-teal);">Impacto Social</span>
@@ -322,7 +242,7 @@
                             <p class="fs-5">Fortalece tu currículum con habilidades técnicas reales.</p>
                             
                             <div class="collab-tag">
-                                En colaboración con la <strong>Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey.</strong>
+                                Muy pronto, nueva colaboración. Estamos preparando nuevos cursos y experiencias para nuestra comunidad.
                             </div>
 
                             <p class="text-muted">Impartimos cursos prácticos enfocados en las necesidades de la ingeniería biomédica moderna.</p>
@@ -351,7 +271,7 @@
                             Universidad Nacional Autónoma de México<br>
                             <span class="ms-4">Facultad de Ingeniería | Edificio X 2° Piso</span>
                         </p>
-                        <p class="text-white-50 mb-2">
+                        <p class="text-white-50 mb-2" data-cms-phones="inline">
                             <i class="bi bi-telephone-fill me-2" style="color: var(--contrast-turquesa-claro);"></i> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
                         </p>
@@ -382,91 +302,9 @@
         <script src="js/animated-headline.js"></script>
         <script src="js/modernizr.js"></script>
         <script src="js/custom.js"></script>
-        <script>
-        // =============================================
-        //  CARRUSEL DE ANUNCIOS
-        // =============================================
-        (function() {
-            const track = document.getElementById('annCarouselTrack');
-            const slides = track ? track.querySelectorAll('.carousel-slide') : [];
-            const dotsContainer = document.getElementById('carrDots');
-            const prevBtn = document.getElementById('carrPrev');
-            const nextBtn = document.getElementById('carrNext');
-
-            if (!track || slides.length === 0) return;
-
-            let current = 0;
-            let visibleCount = 3;
-            let autoTimer;
-
-            function getVisible() {
-                if (window.innerWidth < 768) return 1;
-                if (window.innerWidth < 992) return 2;
-                return 3;
-            }
-
-            function totalPages() {
-                return Math.max(1, slides.length - visibleCount + 1);
-            }
-
-            function buildDots() {
-                dotsContainer.innerHTML = '';
-                for (let i = 0; i < totalPages(); i++) {
-                    const d = document.createElement('button');
-                    d.className = 'carr-dot' + (i === current ? ' active' : '');
-                    d.addEventListener('click', () => goTo(i));
-                    dotsContainer.appendChild(d);
-                }
-            }
-
-            function goTo(idx) {
-                visibleCount = getVisible();
-                const pages = totalPages();
-                current = Math.max(0, Math.min(idx, pages - 1));
-                const slideW = slides[0].offsetWidth + 12; // gap = 12px
-                track.style.transform = `translateX(-${current * slideW}px)`;
-                dotsContainer.querySelectorAll('.carr-dot').forEach((d, i) => {
-                    d.classList.toggle('active', i === current);
-                });
-            }
-
-            function next() { goTo(current + 1 < totalPages() ? current + 1 : 0); }
-            function prev() { goTo(current - 1 >= 0 ? current - 1 : totalPages() - 1); }
-
-            nextBtn && nextBtn.addEventListener('click', () => { next(); resetAuto(); });
-            prevBtn && prevBtn.addEventListener('click', () => { prev(); resetAuto(); });
-
-            function startAuto() { autoTimer = setInterval(next, 5000); }
-            function resetAuto() { clearInterval(autoTimer); startAuto(); }
-
-            function init() {
-                visibleCount = getVisible();
-                slides.forEach(s => {
-                    if (window.innerWidth < 768) s.style.width = 'calc(100% - 8px)';
-                    else if (window.innerWidth < 992) s.style.width = 'calc(50% - 8px)';
-                    else s.style.width = 'calc(33.33% - 8px)';
-                });
-                if (current >= totalPages()) current = 0;
-                buildDots();
-                goTo(current);
-            }
-
-            init();
-            startAuto();
-            window.addEventListener('resize', init);
-
-            // Pause on hover
-            track.closest('.carousel-overflow').addEventListener('mouseenter', () => clearInterval(autoTimer));
-            track.closest('.carousel-overflow').addEventListener('mouseleave', startAuto);
-
-            // Touch swipe
-            let startX = 0;
-            track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, {passive: true});
-            track.addEventListener('touchend', e => {
-                const diff = startX - e.changedTouches[0].clientX;
-                if (Math.abs(diff) > 50) { diff > 0 ? next() : prev(); resetAuto(); }
-            }, {passive: true});
-        })();
-        </script>
-    </body>
+        
+    <script src="js/content-core.js"></script>
+<script src="js/content-templates.js"></script>
+<script src="js/content.js"></script>
+</body>
 </html>
