@@ -1,0 +1,3154 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "team-1",
+      "section": "team",
+      "title": "Liliana Estefanía Mendoza Trejo",
+      "status": "published",
+      "order": 0,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Liliana Estefanía Mendoza Trejo"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Presidenta"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Liliana Estefanía Mendoza Trejo.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": "https://www.linkedin.com/in/liliana-estefania-mendoza-trejo-153b242a3/"
+        }
+      ]
+    },
+    {
+      "id": "team-2",
+      "section": "team",
+      "title": "Miguel Ángel Navarrete Quintanilla",
+      "status": "published",
+      "order": 1,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Miguel Ángel Navarrete Quintanilla"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Vicepresidente"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Miguel Ángel Navarrete Quintanilla.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": "https://www.linkedin.com/in/miguel-angel-navarrete-quintanilla/"
+        }
+      ]
+    },
+    {
+      "id": "team-3",
+      "section": "team",
+      "title": "César Alexis Aranda Meléndez",
+      "status": "published",
+      "order": 2,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "César Alexis Aranda Meléndez"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Secretario General"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/César Alexis Aranda Meléndez.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "team-4",
+      "section": "team",
+      "title": "Mario Jair Valdez Ventura",
+      "status": "published",
+      "order": 3,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Mario Jair Valdez Ventura"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Tesorero"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Mario Jair Valdez Ventura.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "team-5",
+      "section": "team",
+      "title": "Anaid Andrea López Candido",
+      "status": "published",
+      "order": 4,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Anaid Andrea López Candido"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Coordinadora de Recursos Humanos"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Anaid Andrea López Candido.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "team-6",
+      "section": "team",
+      "title": "Melissa Natalia Archundia Tapia",
+      "status": "published",
+      "order": 5,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Melissa Natalia Archundia Tapia"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Coordinadora de Proyectos"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Melissa Natalia Archundia Tapia.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "team-7",
+      "section": "team",
+      "title": "Natalia Alejandra Villa Vega",
+      "status": "published",
+      "order": 6,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Natalia Alejandra Villa Vega"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Coordinadora de Comunicación y Diseño"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Natalia Alejandra Villa Vega.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "team-8",
+      "section": "team",
+      "title": "Osvaldo Altamirano Jiménez",
+      "status": "published",
+      "order": 7,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "name",
+          "label": "Nombre",
+          "type": "text",
+          "value": "Osvaldo Altamirano Jiménez"
+        },
+        {
+          "key": "role",
+          "label": "Cargo",
+          "type": "text",
+          "value": "Coordinador de Relaciones Públicas"
+        },
+        {
+          "key": "image",
+          "label": "Fotografía",
+          "type": "image",
+          "value": "images/members/Osvaldo Altamirano Jiménez.webp"
+        },
+        {
+          "key": "social",
+          "label": "LinkedIn",
+          "type": "url",
+          "value": "https://www.linkedin.com/in/altamirano-jimenez-osvaldo-595128328/"
+        }
+      ]
+    },
+    {
+      "id": "announcements-1",
+      "section": "announcements",
+      "title": "Toma de Protesta SOSBI",
+      "status": "published",
+      "order": 8,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/tomaprotesta.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Evento"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Toma de Protesta SOSBI"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Se llevó a cabo la ceremonia oficial de la toma de protesta de la mesa actual de la Sociedad de Alumnos."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "5 de Marzo del 2026"
+        },
+        {
+          "key": "link5",
+          "label": "Enlace",
+          "type": "url",
+          "value": "eventos.html"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Ver más"
+        }
+      ]
+    },
+    {
+      "id": "announcements-2",
+      "section": "announcements",
+      "title": "Python para el Análisis de Señales Cardiovasculares",
+      "status": "published",
+      "order": 9,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/curso_python.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Curso"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Python para el Análisis de Señales Cardiovasculares"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Conoce sobre nuestro más reciente curso donde nuestros miembros aprendieron técnicas avanzadas de procesamiento de señales biomédicas con Python."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "Enero 2026"
+        },
+        {
+          "key": "link5",
+          "label": "Enlace",
+          "type": "url",
+          "value": "cursos.html"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conocer más"
+        }
+      ]
+    },
+    {
+      "id": "announcements-3",
+      "section": "announcements",
+      "title": "Avance: Equipo de Gasometría",
+      "status": "published",
+      "order": 10,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/gasometria.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Proyecto"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Avance: Equipo de Gasometría"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Conoce los últimos avances en el desarrollo del simulador de gasometría por parte de los diferentes equipos."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "10 Abril 2026"
+        },
+        {
+          "key": "link5",
+          "label": "Enlace",
+          "type": "url",
+          "value": "proyectos-actuales.html"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conocer más"
+        }
+      ]
+    },
+    {
+      "id": "announcements-4",
+      "section": "announcements",
+      "title": "Colaboración Invierno 2026",
+      "status": "published",
+      "order": 11,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/logo.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Novedad"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Colaboración Invierno 2026"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Muy pronto anunciaremos una nueva colaboración para nuestros cursos de invierno. ¡Mantente atento y descubre lo que estamos preparando!"
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "Invierno 2026"
+        },
+        {
+          "key": "link5",
+          "label": "Enlace",
+          "type": "url",
+          "value": "cursos.html"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Más info"
+        }
+      ]
+    },
+    {
+      "id": "events-1",
+      "section": "events",
+      "title": "BioHack CCM",
+      "status": "published",
+      "order": 12,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/event-biohack.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "27"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Marzo"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Fase Presencial"
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "BioHack CCM"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Es una competencia de innovación biomédica que impulsa a estudiantes a desarrollar soluciones tecnológicas de alto impacto."
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "¿Qué es BioHack CCM?"
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "Nota:"
+        }
+      ]
+    },
+    {
+      "id": "events-2",
+      "section": "events",
+      "title": "Congreso HELA 2026",
+      "status": "published",
+      "order": 13,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/event-hela.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "20"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Abril"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Congreso"
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "Congreso HELA 2026"
+        },
+        {
+          "key": "text5",
+          "label": "Título",
+          "type": "text",
+          "value": "– Décima Edición –"
+        },
+        {
+          "key": "text6",
+          "label": "Descripción",
+          "type": "text",
+          "value": "\"La ingeniería que transforma vidas existe: descúbrela en esta semana de ingeniería Biomédica.\""
+        },
+        {
+          "key": "text7",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Un evento diseñado para compartir conocimientos y experiencias con grandes exponentes de la ingeniería en salud."
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "Hermosillo, Sonora"
+        },
+        {
+          "key": "text9",
+          "label": "Texto",
+          "type": "text",
+          "value": "20 al 24 de Abril"
+        }
+      ]
+    },
+    {
+      "id": "events-3",
+      "section": "events",
+      "title": "Feria de Agrupaciones",
+      "status": "published",
+      "order": 14,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/event-feria.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "28"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Abril"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Feria Universitaria"
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "Feria de Agrupaciones"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Estaremos presentes en la tradicional feria de la Facultad de Ingeniería. Acércate a nuestro stand, conoce nuestros proyectos y descubre cómo integrarte a nuestro equipo multidisciplinario."
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Facultad de Ingeniería"
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "28 y 29 de Abril"
+        }
+      ]
+    },
+    {
+      "id": "events-4",
+      "section": "events",
+      "title": "CNIB 2026",
+      "status": "published",
+      "order": 15,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/event-cnib.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "14"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Octubre"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Congreso Nacional"
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "CNIB 2026"
+        },
+        {
+          "key": "text5",
+          "label": "Título",
+          "type": "text",
+          "value": "XLIX Congreso Nacional"
+        },
+        {
+          "key": "text6",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Ingeniería biomédica potenciando la transformación digital en salud."
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "Expo IB"
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "&"
+        },
+        {
+          "key": "text9",
+          "label": "Texto",
+          "type": "text",
+          "value": "Trabajos libres"
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "2° CLASD"
+        },
+        {
+          "key": "text11",
+          "label": "Texto",
+          "type": "text",
+          "value": "&"
+        },
+        {
+          "key": "text12",
+          "label": "Texto",
+          "type": "text",
+          "value": "IV CLIC"
+        },
+        {
+          "key": "text13",
+          "label": "Texto",
+          "type": "text",
+          "value": "Oaxaca"
+        },
+        {
+          "key": "text14",
+          "label": "Texto",
+          "type": "text",
+          "value": "14 al 17 de Octubre de 2026"
+        }
+      ]
+    },
+    {
+      "id": "past-events-1",
+      "section": "past-events",
+      "title": "Taller en Seminario de Egresados",
+      "status": "published",
+      "order": 16,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/event-taller.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Concluido"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Taller en Seminario de Egresados"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Impartimos un taller a alumnos de primeros semestres sobre los módulos actuales de la carrera y diversas opciones para comenzar a crecer su CV."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "12 de marzo de 2026"
+        }
+      ]
+    },
+    {
+      "id": "past-events-2",
+      "section": "past-events",
+      "title": "Toma de Protesta SOSBI",
+      "status": "published",
+      "order": 17,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/event-protesta.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Concluido"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Toma de Protesta SOSBI"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Se llevó a cabo la ceremonia oficial de la toma de protesta de la mesa actual de la Sociedad de Alumnos de Sistemas Biomédicos."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "5 de marzo de 2026"
+        }
+      ]
+    },
+    {
+      "id": "projects-1",
+      "section": "projects",
+      "title": "Diseño e Impresión 3D: Regletas Braille",
+      "status": "published",
+      "order": 18,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/braille.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Impacto Social"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Alcance Internacional"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Diseño e Impresión 3D: Regletas Braille"
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "Contexto y Justificación"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "El acceso a herramientas educativas para personas con discapacidad visual suele ser costoso y limitado. Este proyecto busca democratizar la lectoescritura mediante el diseño, modelado y manufactura aditiva (impresión 3D) de regletas ergonómicas, resistentes y de bajo costo."
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Avances del Proyecto"
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "Investigación (20%)"
+        },
+        {
+          "key": "text8",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Actualmente nos encontramos en una fase de investigación profunda de las necesidades específicas dentro de nuestra comunidad cercana y asociaciones locales. Estamos recopilando requerimientos de usuarios finales para asegurar que el diseño sea verdaderamente funcional y ergonómico. A la par, el proyecto ha trascendido fronteras, contando con"
+        },
+        {
+          "key": "text9",
+          "label": "Descripción",
+          "type": "text",
+          "value": ", enriqueciendo el desarrollo tecnológico y social."
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "miembros en el equipo provenientes de diversas universidades a nivel internacional"
+        }
+      ]
+    },
+    {
+      "id": "projects-2",
+      "section": "projects",
+      "title": "Simulador de Gasometría",
+      "status": "published",
+      "order": 19,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "Innovación Médica"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Hardware Educativo"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Simulador de Gasometría"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Contexto y Justificación"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "La extracción de sangre arterial es un procedimiento invasivo y doloroso. Los estudiantes de medicina y enfermería necesitan entornos de práctica seguros y repetibles para desarrollar memoria muscular y precisión sin poner en riesgo a pacientes reales. Nuestro simulador electrónico resuelve esta necesidad integrando anatomía realista y retroalimentación inmediata."
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Avances del Proyecto"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Validación (30%)"
+        },
+        {
+          "key": "text7",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Nos encontramos en la etapa de validación rigurosa del modelo inicial e identificación exhaustiva de puntos de optimización. Además, estamos trabajando en la validación y justificación técnica de los materiales y componentes electrónicos usados, para garantizar su viabilidad, precisión y durabilidad para un uso a largo plazo en prácticas clínicas."
+        },
+        {
+          "key": "image8",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/gasometria1.webp"
+        }
+      ]
+    },
+    {
+      "id": "programs-1",
+      "section": "programs",
+      "title": "Programa de Mentoría",
+      "status": "published",
+      "order": 20,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "Desarrollo Profesional"
+        },
+        {
+          "key": "text1",
+          "label": "Título",
+          "type": "text",
+          "value": "Programa de Mentoría"
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "¿Por qué lo hacemos?"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "El camino universitario puede ser retador. Creemos fielmente en el poder de la comunidad, por ello hemos diseñado este programa para conectar a estudiantes de semestres avanzados y egresados con alumnos de reciente ingreso, brindando guía académica, apoyo técnico y orientación profesional."
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "¡Fase 1 Iniciada con Éxito!"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Nos emociona anunciar que la primera fase ya arrancó. Hemos realizado exitosamente el contacto y emparejamiento entre mentores y mentorados, dando inicio a las primeras sesiones de trabajo conjunto."
+        },
+        {
+          "key": "image6",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Mentoría1.webp"
+        }
+      ]
+    },
+    {
+      "id": "launches-1",
+      "section": "launches",
+      "title": "Proyecto de Visión Artificial",
+      "status": "published",
+      "order": 21,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Proyecto de Visión Artificial"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Estamos cocinando un nuevo proyecto tecnológico enfocado en la aplicación de Inteligencia Artificial para el análisis biomédico. Una excelente oportunidad para adentrarte en el machine learning y el procesamiento de imágenes médicas de vanguardia."
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Próximamente | Espera la convocatoria"
+        }
+      ]
+    },
+    {
+      "id": "launches-2",
+      "section": "launches",
+      "title": "¡Únete a nuestro equipo!",
+      "status": "published",
+      "order": 22,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "¡Únete a nuestro equipo!"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "¿Quieres ser parte activa del desarrollo tecnológico, organizar eventos masivos y crecer en comunidad? Prepárate para formar parte de la familia SOSBI y potenciar tus habilidades blandas y técnicas."
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Gran Reclutamiento: 20 de Abril en adelante"
+        }
+      ]
+    },
+    {
+      "id": "courses-1",
+      "section": "courses",
+      "title": "Curso Sinapsis 1",
+      "status": "published",
+      "order": 23,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis1.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-2",
+      "section": "courses",
+      "title": "Curso Sinapsis 2",
+      "status": "published",
+      "order": 24,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis2.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-3",
+      "section": "courses",
+      "title": "Curso Sinapsis 3",
+      "status": "published",
+      "order": 25,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis3.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-4",
+      "section": "courses",
+      "title": "Curso Sinapsis 4",
+      "status": "published",
+      "order": 26,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis4.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-5",
+      "section": "courses",
+      "title": "Curso Sinapsis 5",
+      "status": "published",
+      "order": 27,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis5.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-6",
+      "section": "courses",
+      "title": "Curso Sinapsis 6",
+      "status": "published",
+      "order": 28,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis6.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-7",
+      "section": "courses",
+      "title": "Curso Sinapsis 7",
+      "status": "published",
+      "order": 29,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis7.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-8",
+      "section": "courses",
+      "title": "Curso Sinapsis 8",
+      "status": "published",
+      "order": 30,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis8.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-9",
+      "section": "courses",
+      "title": "Curso Sinapsis 9",
+      "status": "published",
+      "order": 31,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis9.webp"
+        }
+      ]
+    },
+    {
+      "id": "courses-10",
+      "section": "courses",
+      "title": "Curso Sinapsis 10",
+      "status": "published",
+      "order": 32,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": true,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursos/sinapsis10.webp"
+        }
+      ]
+    },
+    {
+      "id": "about-section-1",
+      "section": "pages",
+      "title": "about.html · Nuestra Historia",
+      "status": "published",
+      "order": 33,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Nuestra Historia"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Conoce el origen, nuestra misión y las personas que hacen posible SOSBI."
+        }
+      ]
+    },
+    {
+      "id": "about-section-2",
+      "section": "pages",
+      "title": "about.html · El Corazón de SOSBI",
+      "status": "published",
+      "order": 34,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "El Corazón de SOSBI"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Sociedad de Alumnos de la Facultad de Ingeniería de la UNAM"
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Formada por un grupo multidisciplinario de estudiantes interesados en el desarrollo de proyectos e innovación de los sistemas biomédicos. Iniciamos actividades en 2016 para coadyuvar en el fortalecimiento del área de Sistemas Biomédicos. Nos unimos con orgullo a las agrupaciones estudiantiles de la Facultad de Ingeniería el"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "text",
+          "value": ", como la agrupación #45."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "16 de marzo de 2017"
+        },
+        {
+          "key": "text5",
+          "label": "Título",
+          "type": "text",
+          "value": "Misión"
+        },
+        {
+          "key": "text6",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Aportar en la formación académica de los estudiantes de Ingeniería en Sistemas Biomédicos y carreras afines, para un emprendimiento profesional de alta calidad y humanista."
+        },
+        {
+          "key": "text7",
+          "label": "Título",
+          "type": "text",
+          "value": "Visión"
+        },
+        {
+          "key": "text8",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Ser una sociedad líder en la formación integral de los estudiantes, para un emprendimiento de sentido humanista y conocimiento de alta calidad en los sectores de salud, desarrollo tecnológico e innovación."
+        },
+        {
+          "key": "text9",
+          "label": "Título",
+          "type": "text",
+          "value": "Valores"
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "Respeto, Responsabilidad y Trabajo en equipo"
+        },
+        {
+          "key": "text11",
+          "label": "Texto",
+          "type": "text",
+          "value": "Innovación y Espíritu de superación"
+        },
+        {
+          "key": "text12",
+          "label": "Texto",
+          "type": "text",
+          "value": "Pasión, Excelencia e Integridad"
+        },
+        {
+          "key": "text13",
+          "label": "Texto",
+          "type": "text",
+          "value": "Diversidad e Inclusión"
+        }
+      ]
+    },
+    {
+      "id": "about-section-3",
+      "section": "pages",
+      "title": "about.html · Nuestros Cimientos",
+      "status": "published",
+      "order": 35,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Nuestros Cimientos"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Un reconocimiento a los equipos que iniciaron este proyecto y lo han hecho crecer semestre a semestre."
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "Mesa Directiva Fundadora (2017)"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Miguel Ángel Santiago Gorostieta Esperón"
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "Presidente:"
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Christian Manuel Ángeles Ledesma"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Vicepresidente:"
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "Bryan Homero Ramírez Contreras"
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "Secretario:"
+        },
+        {
+          "key": "text9",
+          "label": "Texto",
+          "type": "text",
+          "value": "Ricardo Omar Velasco Zavala"
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "Tesorero:"
+        },
+        {
+          "key": "text11",
+          "label": "Texto",
+          "type": "text",
+          "value": "Ana Cristina Betán Santillán"
+        },
+        {
+          "key": "text12",
+          "label": "Texto",
+          "type": "text",
+          "value": "Coordinación de Proyectos:"
+        },
+        {
+          "key": "text13",
+          "label": "Texto",
+          "type": "text",
+          "value": "Nora Selim Álvarez"
+        },
+        {
+          "key": "text14",
+          "label": "Texto",
+          "type": "text",
+          "value": "Recursos Humanos:"
+        },
+        {
+          "key": "text15",
+          "label": "Texto",
+          "type": "text",
+          "value": "Elizabeth Laguna Romero"
+        },
+        {
+          "key": "text16",
+          "label": "Texto",
+          "type": "text",
+          "value": "Relaciones Públicas y Comunicación:"
+        },
+        {
+          "key": "text17",
+          "label": "Título",
+          "type": "text",
+          "value": "Sucesores en el Liderazgo"
+        },
+        {
+          "key": "text18",
+          "label": "Título",
+          "type": "text",
+          "value": "Segunda Mesa Directiva"
+        },
+        {
+          "key": "text19",
+          "label": "Texto",
+          "type": "text",
+          "value": "Presidente: Carlos Alfredo Mejía Vilchis"
+        },
+        {
+          "key": "text20",
+          "label": "Texto",
+          "type": "text",
+          "value": "Vicepresidenta: Jessica Karina Camacho Zavala"
+        },
+        {
+          "key": "text21",
+          "label": "Título",
+          "type": "text",
+          "value": "Tercera Mesa Directiva"
+        },
+        {
+          "key": "text22",
+          "label": "Texto",
+          "type": "text",
+          "value": "Presidente: Antonio Lobaco"
+        },
+        {
+          "key": "text23",
+          "label": "Texto",
+          "type": "text",
+          "value": "Vicepresidenta: Pamela Vilchis"
+        },
+        {
+          "key": "text24",
+          "label": "Título",
+          "type": "text",
+          "value": "Cuarta Mesa Directiva"
+        },
+        {
+          "key": "text25",
+          "label": "Texto",
+          "type": "text",
+          "value": "1ra Presidenta"
+        },
+        {
+          "key": "text26",
+          "label": "Texto",
+          "type": "text",
+          "value": "Presidenta: Ximena Martínez García"
+        },
+        {
+          "key": "text27",
+          "label": "Texto",
+          "type": "text",
+          "value": "Vicepresidenta: Jocelyn Y. Espinoza Escalona"
+        }
+      ]
+    },
+    {
+      "id": "comunicacion-diseno-section-1",
+      "section": "pages",
+      "title": "comunicacion-diseno.html · Comunicación y Diseño",
+      "status": "published",
+      "order": 36,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Comunicación y Diseño"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Damos vida y voz a la identidad de SOSBI, conectando nuestras ideas con la comunidad."
+        }
+      ]
+    },
+    {
+      "id": "comunicacion-diseno-section-2",
+      "section": "pages",
+      "title": "comunicacion-diseno.html · La Voz de Nuestra Sociedad",
+      "status": "published",
+      "order": 37,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "La Voz de Nuestra"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Sociedad"
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Traducimos el esfuerzo y la innovación en mensajes visuales de alto impacto."
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "La Coordinación de Comunicación y Diseño es la mente creativa detrás de la imagen de SOSBI. Nos encargamos de construir y mantener la identidad institucional que nos representa tanto dentro como fuera de la facultad."
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Desde el diseño de campañas para congresos, hasta la gestión estratégica de nuestras redes sociales, aseguramos que la esencia de la Ingeniería en Sistemas Biomédicos llegue a todos los rincones con profesionalismo y creatividad."
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conoce nuestro trabajo"
+        },
+        {
+          "key": "image6",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/com.webp"
+        }
+      ]
+    },
+    {
+      "id": "comunicacion-diseno-section-4",
+      "section": "pages",
+      "title": "comunicacion-diseno.html · ¿Qué Hacemos en Comunicación?",
+      "status": "published",
+      "order": 38,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "Creatividad en Acción"
+        },
+        {
+          "key": "text1",
+          "label": "Título",
+          "type": "text",
+          "value": "¿Qué Hacemos en Comunicación?"
+        },
+        {
+          "key": "image2",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Identidad Visual y Branding.webp"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Identidad Visual y Branding"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Diseñamos la línea gráfica de SOSBI, creando desde los logotipos para eventos y proyectos hasta la estética general que nos distingue como sociedad."
+        },
+        {
+          "key": "image5",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Gestión de Redes Sociales.webp"
+        },
+        {
+          "key": "text6",
+          "label": "Título",
+          "type": "text",
+          "value": "Gestión de Redes Sociales"
+        },
+        {
+          "key": "text7",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Administramos y damos vida a nuestras plataformas (Instagram, LinkedIn, TikTok), manteniendo una comunicación constante y directa con nuestra comunidad."
+        },
+        {
+          "key": "image8",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Contenido Multimedia.webp"
+        },
+        {
+          "key": "text9",
+          "label": "Título",
+          "type": "text",
+          "value": "Contenido Multimedia"
+        },
+        {
+          "key": "text10",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Documentamos nuestros eventos a través de fotografía y video, produciendo material audiovisual que captura la esencia del trabajo de nuestros miembros."
+        },
+        {
+          "key": "image11",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Difusión Científica.webp"
+        },
+        {
+          "key": "text12",
+          "label": "Título",
+          "type": "text",
+          "value": "Difusión Académica"
+        },
+        {
+          "key": "text13",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Promovemos los cursos, talleres y proyectos de investigación de la sociedad, facilitando el acceso a la información y oportunidades de desarrollo."
+        },
+        {
+          "key": "text14",
+          "label": "Texto",
+          "type": "text",
+          "value": "Anterior"
+        },
+        {
+          "key": "text15",
+          "label": "Texto",
+          "type": "text",
+          "value": "Siguiente"
+        }
+      ]
+    },
+    {
+      "id": "contact-section-1",
+      "section": "pages",
+      "title": "contact.html · Contáctanos",
+      "status": "published",
+      "order": 39,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Contáctanos"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "¿Tienes dudas, ideas o quieres colaborar con nosotros? Estamos listos para escucharte."
+        }
+      ]
+    },
+    {
+      "id": "contact-section-2",
+      "section": "pages",
+      "title": "contact.html · Ponte en Contacto",
+      "status": "published",
+      "order": 40,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Ponte en"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Contacto"
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Puedes enviarnos un mensaje directo a través del formulario o utilizar nuestros canales oficiales de comunicación."
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Ubicación"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Anexo de la Facultad de Ingeniería UNAM"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Edificio X, 2° Piso."
+        },
+        {
+          "key": "text6",
+          "label": "Título",
+          "type": "text",
+          "value": "Correo General"
+        },
+        {
+          "key": "text9",
+          "label": "Título",
+          "type": "text",
+          "value": "Teléfonos"
+        },
+        {
+          "key": "text12",
+          "label": "Título",
+          "type": "text",
+          "value": "Envíanos un Mensaje"
+        }
+      ]
+    },
+    {
+      "id": "contact-section-3",
+      "section": "pages",
+      "title": "contact.html · Sección 3",
+      "status": "published",
+      "order": 41,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": []
+    },
+    {
+      "id": "cursos-section-1",
+      "section": "pages",
+      "title": "cursos.html · Cursos Intersemestrales",
+      "status": "published",
+      "order": 42,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Cursos Intersemestrales"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Fortalece tu currículum y adquiere habilidades técnicas reales fuera del salón de clases."
+        }
+      ]
+    },
+    {
+      "id": "cursos-section-2",
+      "section": "pages",
+      "title": "cursos.html · Aprende Haciendo",
+      "status": "published",
+      "order": 43,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Aprende Haciendo"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "En SOSBI creemos en la educación continua y el impacto práctico."
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "text",
+          "value": "A lo largo de nuestra historia hemos impartido"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "en diversas modalidades: en línea, presenciales (con sede principal en el Anexo de la Facultad de Ingeniería) e híbridos."
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "más de 70 cursos"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Nuestra oferta abarca desde capacitaciones 100% teóricas hasta talleres completamente prácticos o teórico-prácticos, diseñados para preparar a los estudiantes ante los retos reales de la ingeniería biomédica."
+        }
+      ]
+    },
+    {
+      "id": "cursos-section-3",
+      "section": "pages",
+      "title": "cursos.html · Proyecto Sinapsis",
+      "status": "published",
+      "order": 44,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Edición Pasada"
+        },
+        {
+          "key": "text1",
+          "label": "Título",
+          "type": "text",
+          "value": "Proyecto"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Sinapsis"
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Revive nuestra más reciente oferta de cursos intersemestrales, organizada en colaboración con la"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "text",
+          "value": "."
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey"
+        },
+        {
+          "key": "image6",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursossinapsis.webp"
+        },
+        {
+          "key": "text7",
+          "label": "Título",
+          "type": "text",
+          "value": "200+"
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "Alumnos Inscritos"
+        },
+        {
+          "key": "text9",
+          "label": "Título",
+          "type": "text",
+          "value": "10+"
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "Universidades"
+        }
+      ]
+    },
+    {
+      "id": "cursos-section-5",
+      "section": "pages",
+      "title": "cursos.html · ¿Te perdiste la edición pasada?",
+      "status": "published",
+      "order": 45,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "¿Te perdiste la edición pasada?"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Actualmente no contamos con cursos activos ya que operamos exclusivamente en periodos intersemestrales."
+        },
+        {
+          "key": "text2",
+          "label": "Título",
+          "type": "text",
+          "value": "¡Pronto esperen la siguiente edición!"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Junio - Julio 2026"
+        }
+      ]
+    },
+    {
+      "id": "eventos-section-1",
+      "section": "pages",
+      "title": "eventos.html · Nuestros Eventos",
+      "status": "published",
+      "order": 46,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Nuestros Eventos"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Acompáñanos en nuestras actividades, talleres y congresos diseñados para impulsar la Ingeniería en Sistemas Biomédicos."
+        }
+      ]
+    },
+    {
+      "id": "index-section-1",
+      "section": "pages",
+      "title": "index.html · SOSBI es Innovación Ingeniería Comunidad",
+      "status": "published",
+      "order": 47,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "Sociedad de Alumnos de Sistemas Biomédicos (SOSBI)"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "SOSBI es"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Innovación"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Ingeniería"
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "Comunidad"
+        },
+        {
+          "key": "link5",
+          "label": "Enlace",
+          "type": "url",
+          "value": "about.html"
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "Nuestra Historia"
+        },
+        {
+          "key": "link7",
+          "label": "Enlace",
+          "type": "url",
+          "value": "contact.html"
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "Únete a nosotros"
+        },
+        {
+          "key": "text9",
+          "label": "Texto",
+          "type": "text",
+          "value": "+40"
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "Miembros activos"
+        },
+        {
+          "key": "text11",
+          "label": "Texto",
+          "type": "text",
+          "value": "6+"
+        },
+        {
+          "key": "text12",
+          "label": "Texto",
+          "type": "text",
+          "value": "Proyectos"
+        },
+        {
+          "key": "text13",
+          "label": "Texto",
+          "type": "text",
+          "value": "+70"
+        },
+        {
+          "key": "text14",
+          "label": "Texto",
+          "type": "text",
+          "value": "Cursos impartidos"
+        },
+        {
+          "key": "image15",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/logo.webp"
+        }
+      ]
+    },
+    {
+      "id": "index-section-3",
+      "section": "pages",
+      "title": "index.html · ¿Quiénes somos?",
+      "status": "published",
+      "order": 48,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "¿Quiénes somos?"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Somos una asociación de alumnos dentro de la Facultad de Ingeniería de la UNAM."
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Estamos conformados por un grupo multidisciplinario de estudiantes interesados en el desarrollo de proyectos e innovación de los sistemas biomédicos."
+        },
+        {
+          "key": "link3",
+          "label": "Enlace",
+          "type": "url",
+          "value": "about.html"
+        },
+        {
+          "key": "text4",
+          "label": "Texto",
+          "type": "text",
+          "value": "Saber más de nosotros"
+        },
+        {
+          "key": "image5",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/members/miembros2024.webp"
+        },
+        {
+          "key": "image6",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/members/generacion2026.webp"
+        }
+      ]
+    },
+    {
+      "id": "index-section-4",
+      "section": "pages",
+      "title": "index.html · Proyectos Destacados",
+      "status": "published",
+      "order": 49,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Proyectos Destacados"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Innovación biomédica en desarrollo. Conoce lo que estamos construyendo."
+        },
+        {
+          "key": "image2",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/gasometria.webp"
+        },
+        {
+          "key": "text3",
+          "label": "Texto",
+          "type": "text",
+          "value": "Prototipo Activo"
+        },
+        {
+          "key": "text4",
+          "label": "Título",
+          "type": "text",
+          "value": "Simulador de Gasometría"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Simulador electrónico de extracción sanguínea diseñado específicamente para que estudiantes de medicina y enfermería practiquen de forma segura y repetible."
+        },
+        {
+          "key": "text6",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Este dispositivo integra una anatomía realista que permite a los alumnos desarrollar memoria muscular y precisión sin riesgo para pacientes reales."
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "Optimización del prototipo para manufacturar 10 unidades funcionales."
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "Estado actual:"
+        },
+        {
+          "key": "link9",
+          "label": "Enlace",
+          "type": "url",
+          "value": "proyectos-actuales.html"
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conocer proyecto a fondo"
+        },
+        {
+          "key": "image11",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/regletas.webp"
+        },
+        {
+          "key": "text12",
+          "label": "Texto",
+          "type": "text",
+          "value": "Impacto Social"
+        },
+        {
+          "key": "text13",
+          "label": "Título",
+          "type": "text",
+          "value": "Diseño e Impresión 3D: Regletas Braille"
+        },
+        {
+          "key": "text14",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Diseño, modelado y manufactura aditiva (impresión 3D) de herramientas educativas inclusivas para personas con discapacidad visual."
+        },
+        {
+          "key": "text15",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "A través de la ingeniería iterativa, estamos optimizando el diseño tradicional para hacerlo más ergonómico, resistente y accesible."
+        },
+        {
+          "key": "text16",
+          "label": "Texto",
+          "type": "text",
+          "value": "Campaña de donación de estos dispositivos facilitando la lectoescritura."
+        },
+        {
+          "key": "text17",
+          "label": "Texto",
+          "type": "text",
+          "value": "Impacto a futuro:"
+        },
+        {
+          "key": "link18",
+          "label": "Enlace",
+          "type": "url",
+          "value": "proyectos-actuales.html"
+        },
+        {
+          "key": "text19",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conocer proyecto a fondo"
+        }
+      ]
+    },
+    {
+      "id": "index-section-5",
+      "section": "pages",
+      "title": "index.html · Cursos Intersemestrales",
+      "status": "published",
+      "order": 50,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "image0",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/cursossinapsis.webp"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "10"
+        },
+        {
+          "key": "text2",
+          "label": "Texto",
+          "type": "text",
+          "value": "Cursos"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Cursos Intersemestrales"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Fortalece tu currículum con habilidades técnicas reales."
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey."
+        },
+        {
+          "key": "text6",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Impartimos cursos prácticos enfocados en las necesidades de la ingeniería biomédica moderna."
+        },
+        {
+          "key": "link7",
+          "label": "Enlace",
+          "type": "url",
+          "value": "cursos.html"
+        },
+        {
+          "key": "text8",
+          "label": "Texto",
+          "type": "text",
+          "value": "Ver catálogo"
+        }
+      ]
+    },
+    {
+      "id": "proyectos-actuales-section-1",
+      "section": "pages",
+      "title": "proyectos-actuales.html · Proyectos y Programas",
+      "status": "published",
+      "order": 51,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Proyectos y Programas"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Descubre cómo estamos aplicando la ingeniería para transformar la educación y la salud."
+        }
+      ]
+    },
+    {
+      "id": "proyectos-coord-section-1",
+      "section": "pages",
+      "title": "proyectos-coord.html · Proyectos",
+      "status": "published",
+      "order": 52,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Proyectos"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Transformamos ideas en realidades tecnológicas mediante el liderazgo y la colaboración multidisciplinaria."
+        }
+      ]
+    },
+    {
+      "id": "proyectos-coord-section-2",
+      "section": "pages",
+      "title": "proyectos-coord.html · El Núcleo de la Innovación",
+      "status": "published",
+      "order": 53,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "El Núcleo de la"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Innovación"
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "text",
+          "value": "No solo construimos tecnología; construimos los equipos que la hacen posible."
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "La Coordinación de Proyectos es el motor técnico y de gestión de SOSBI. Aunque nuestros miembros destacan por sus habilidades técnicas, nuestra verdadera función radica en controlar, plantear y estructurar los nuevos desarrollos de la sociedad."
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Hemos dejado de trabajar en silos. Hoy, somos los directores de orquesta que convocan el talento de"
+        },
+        {
+          "key": "text5",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": ", armando equipos multidisciplinarios a la medida para garantizar que cada proyecto sea un éxito rotundo."
+        },
+        {
+          "key": "text6",
+          "label": "Texto",
+          "type": "text",
+          "value": "todas las coordinaciones"
+        },
+        {
+          "key": "text7",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conoce nuestra metodología"
+        },
+        {
+          "key": "image8",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/proy.webp"
+        }
+      ]
+    },
+    {
+      "id": "proyectos-coord-section-4",
+      "section": "pages",
+      "title": "proyectos-coord.html · ¿Cómo Trabajamos?",
+      "status": "published",
+      "order": 54,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "Metodología y Gestión"
+        },
+        {
+          "key": "text1",
+          "label": "Título",
+          "type": "text",
+          "value": "¿Cómo Trabajamos?"
+        },
+        {
+          "key": "image2",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Gestión de Proyectos.webp"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Planteamiento y Evaluación"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Recibimos, evaluamos y seleccionamos las mejores propuestas tecnológicas. Definimos los objetivos, alcances y la hoja de ruta para convertirlas en proyectos oficiales de SOSBI."
+        },
+        {
+          "key": "image5",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Equipos Multidisciplinarios.webp"
+        },
+        {
+          "key": "text6",
+          "label": "Título",
+          "type": "text",
+          "value": "Equipos Multidisciplinarios"
+        },
+        {
+          "key": "text7",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Rompemos barreras. Convocamos talento y armamos equipos de trabajo transversales, integrando a miembros de cualquier coordinación según las necesidades del proyecto."
+        },
+        {
+          "key": "image8",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Desarrollo Técnico.webp"
+        },
+        {
+          "key": "text9",
+          "label": "Título",
+          "type": "text",
+          "value": "Dirección Técnica"
+        },
+        {
+          "key": "text10",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Aportamos nuestra experiencia en electrónica, programación y diseño para guiar el desarrollo tecnológico de los equipos y ayudarles a resolver los retos más complejos."
+        },
+        {
+          "key": "image11",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Supervisión y Estándares.webp"
+        },
+        {
+          "key": "text12",
+          "label": "Título",
+          "type": "text",
+          "value": "Supervisión y Estándares"
+        },
+        {
+          "key": "text13",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Damos seguimiento estricto al avance de cada equipo, asegurando que se cumplan los cronogramas, los estándares de calidad y los objetivos de innovación tecnológica."
+        },
+        {
+          "key": "text14",
+          "label": "Texto",
+          "type": "text",
+          "value": "Anterior"
+        },
+        {
+          "key": "text15",
+          "label": "Texto",
+          "type": "text",
+          "value": "Siguiente"
+        }
+      ]
+    },
+    {
+      "id": "recursos-humanos-section-1",
+      "section": "pages",
+      "title": "recursos-humanos.html · Recursos Humanos",
+      "status": "published",
+      "order": 55,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Recursos Humanos"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "El motor interno de SOSBI: cuidamos, integramos y desarrollamos nuestro talento."
+        }
+      ]
+    },
+    {
+      "id": "recursos-humanos-section-2",
+      "section": "pages",
+      "title": "recursos-humanos.html · El Corazón de Nuestra Comunidad",
+      "status": "published",
+      "order": 56,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "El Corazón de"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Nuestra Comunidad"
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Construimos un ambiente donde las ideas crecen y las personas prosperan."
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "La Coordinación de Recursos Humanos es el pilar que sostiene a la Sociedad. Nos encargamos de encontrar a los estudiantes más apasionados de la facultad, integrarlos a nuestra dinámica de trabajo y garantizar su bienestar constante."
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Creemos que los grandes proyectos en Sistemas Biomédicos solo son posibles cuando hay un equipo unido, motivado y respaldado por un entorno de compañerismo, empatía y respeto."
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Conoce nuestro trabajo"
+        },
+        {
+          "key": "image6",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/rrhh.webp"
+        }
+      ]
+    },
+    {
+      "id": "recursos-humanos-section-4",
+      "section": "pages",
+      "title": "recursos-humanos.html · ¿Qué Hacemos en RR.HH.?",
+      "status": "published",
+      "order": 57,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "Nuestro Impacto"
+        },
+        {
+          "key": "text1",
+          "label": "Título",
+          "type": "text",
+          "value": "¿Qué Hacemos en RR.HH.?"
+        },
+        {
+          "key": "image2",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Reclutamiento.webp"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Reclutamiento y Selección"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Buscamos a los estudiantes más apasionados de la facultad para integrarlos a nuestros equipos de trabajo, asegurando que compartan nuestra visión."
+        },
+        {
+          "key": "image5",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Integración.webp"
+        },
+        {
+          "key": "text6",
+          "label": "Título",
+          "type": "text",
+          "value": "Actividades de Integración"
+        },
+        {
+          "key": "text7",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Diseñamos dinámicas y convivencias internas para fortalecer los lazos de amistad, fomentar la confianza y potenciar el trabajo en equipo."
+        },
+        {
+          "key": "image8",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Mentoría.webp"
+        },
+        {
+          "key": "text9",
+          "label": "Título",
+          "type": "text",
+          "value": "Programa de Mentoría"
+        },
+        {
+          "key": "text10",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "En colaboración transversal con Relaciones Públicas, gestionamos redes académicas donde alumnos avanzados y egresados apoyan a los nuevos ingresos."
+        },
+        {
+          "key": "image11",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Bienestar.webp"
+        },
+        {
+          "key": "text12",
+          "label": "Título",
+          "type": "text",
+          "value": "Bienestar y Desarrollo"
+        },
+        {
+          "key": "text13",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Monitoreamos de cerca el clima interno para garantizar que todos los integrantes mantengan un equilibrio saludable entre sus estudios y la sociedad."
+        },
+        {
+          "key": "text14",
+          "label": "Texto",
+          "type": "text",
+          "value": "Anterior"
+        },
+        {
+          "key": "text15",
+          "label": "Texto",
+          "type": "text",
+          "value": "Siguiente"
+        }
+      ]
+    },
+    {
+      "id": "relaciones-publicas-section-1",
+      "section": "pages",
+      "title": "relaciones-publicas.html · Relaciones Públicas",
+      "status": "published",
+      "order": 58,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "Relaciones Públicas"
+        },
+        {
+          "key": "text1",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Conectando el talento de SOSBI con el mundo profesional e institucional."
+        }
+      ]
+    },
+    {
+      "id": "relaciones-publicas-section-2",
+      "section": "pages",
+      "title": "relaciones-publicas.html · El Puente hacia la Innovación",
+      "status": "published",
+      "order": 59,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Título",
+          "type": "text",
+          "value": "El Puente hacia la"
+        },
+        {
+          "key": "text1",
+          "label": "Texto",
+          "type": "text",
+          "value": "Innovación"
+        },
+        {
+          "key": "text2",
+          "label": "Descripción",
+          "type": "text",
+          "value": "Construimos redes de comunicación que impulsan la Ingeniería en Sistemas Biomédicos."
+        },
+        {
+          "key": "text3",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "La Coordinación de Relaciones Públicas es el rostro externo de SOSBI. Fomentamos una red de liderazgo horizontal, innovación y trabajo conjunto, estableciendo vínculos vitales con hospitales, la SOMIB y otras instituciones académicas."
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Nuestra labor garantiza que los proyectos de nuestros miembros tengan visibilidad, impacto y el respaldo de la comunidad profesional biomédica de México."
+        },
+        {
+          "key": "text5",
+          "label": "Texto",
+          "type": "text",
+          "value": "Ver nuestras actividades"
+        },
+        {
+          "key": "image6",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/rrpp.webp"
+        }
+      ]
+    },
+    {
+      "id": "relaciones-publicas-section-4",
+      "section": "pages",
+      "title": "relaciones-publicas.html · Nuestras Actividades Principales",
+      "status": "published",
+      "order": 60,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "text0",
+          "label": "Texto",
+          "type": "text",
+          "value": "¿Qué Hacemos?"
+        },
+        {
+          "key": "text1",
+          "label": "Título",
+          "type": "text",
+          "value": "Nuestras Actividades Principales"
+        },
+        {
+          "key": "image2",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Capítulo Káryon.webp"
+        },
+        {
+          "key": "text3",
+          "label": "Título",
+          "type": "text",
+          "value": "Capítulo Káryon"
+        },
+        {
+          "key": "text4",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Representamos orgullosamente la unión de SOSBI y DUNNE ante la SOMIB, gestionando actividades académicas, científicas y de vinculación con un fuerte enfoque en la Ingeniería en Sistemas Biomédicos."
+        },
+        {
+          "key": "image5",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Congresos Nacionales.webp"
+        },
+        {
+          "key": "text6",
+          "label": "Título",
+          "type": "text",
+          "value": "Congresos Nacionales"
+        },
+        {
+          "key": "text7",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Organizamos la asistencia, logística y representación del Capítulo Káryon en los eventos más importantes del país, como el"
+        },
+        {
+          "key": "text8",
+          "label": "Descripción",
+          "type": "text",
+          "value": "y el próximo"
+        },
+        {
+          "key": "text9",
+          "label": "Descripción",
+          "type": "text",
+          "value": "."
+        },
+        {
+          "key": "text10",
+          "label": "Texto",
+          "type": "text",
+          "value": "CNIB 2025 en Monterrey"
+        },
+        {
+          "key": "text11",
+          "label": "Texto",
+          "type": "text",
+          "value": "CNIB 2026 en Oaxaca"
+        },
+        {
+          "key": "image12",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Visitas Clínicas.webp"
+        },
+        {
+          "key": "text13",
+          "label": "Título",
+          "type": "text",
+          "value": "Visitas Clínicas"
+        },
+        {
+          "key": "text14",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "Gestionamos recorridos exclusivos a centros de salud de vanguardia para acercar a los estudiantes a la realidad clínica, incluyendo el"
+        },
+        {
+          "key": "text15",
+          "label": "Descripción",
+          "type": "text",
+          "value": "y"
+        },
+        {
+          "key": "text16",
+          "label": "Descripción",
+          "type": "text",
+          "value": "."
+        },
+        {
+          "key": "text17",
+          "label": "Texto",
+          "type": "text",
+          "value": "Hospital Ángeles Acoxpa"
+        },
+        {
+          "key": "text18",
+          "label": "Texto",
+          "type": "text",
+          "value": "Universidad"
+        },
+        {
+          "key": "image19",
+          "label": "Imagen",
+          "type": "image",
+          "value": "images/Mentoría.webp"
+        },
+        {
+          "key": "text20",
+          "label": "Título",
+          "type": "text",
+          "value": "Programa de Mentoría"
+        },
+        {
+          "key": "text21",
+          "label": "Descripción",
+          "type": "textarea",
+          "value": "En colaboración con SOSBI-RR.HH., construimos redes donde alumnos avanzados y egresados brindan apoyo académico y guían a los estudiantes de primeros semestres."
+        },
+        {
+          "key": "text22",
+          "label": "Texto",
+          "type": "text",
+          "value": "Anterior"
+        },
+        {
+          "key": "text23",
+          "label": "Texto",
+          "type": "text",
+          "value": "Siguiente"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "section": "contact",
+      "title": "Contacto SOSBI",
+      "status": "published",
+      "order": 0,
+      "publishAt": "",
+      "expiresAt": "",
+      "repeatable": false,
+      "fields": [
+        {
+          "key": "phone1",
+          "label": "Teléfono principal",
+          "type": "text",
+          "value": "+52 (55) 7140 6007"
+        },
+        {
+          "key": "phone2",
+          "label": "Teléfono secundario",
+          "type": "text",
+          "value": "+52 (55) 8023 0212"
+        },
+        {
+          "key": "email",
+          "label": "Correo de contacto",
+          "type": "email",
+          "value": "sosbi.unam@gmail.com"
+        }
+      ]
+    }
+  ]
+}

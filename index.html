@@ -11,18 +11,20 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@800;900&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Montserrat:wght@800;900&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
         
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <link href="css/bootstrap-icons.css" rel="stylesheet">
         
         <link href="css/template-sosbi.css" rel="stylesheet">
         <link href="css/coordinaciones.css" rel="stylesheet">
-    </head>
+    
+<link href="css/site-fixes.css" rel="stylesheet">
+</head>
     
     <body>
-        <main>
-            <nav class="navbar navbar-expand-lg sticky-top shadow-lg">                
+<a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+<nav class="navbar navbar-expand-xl sticky-top shadow-lg">                
                 <div class="container">
                     <a class="navbar-brand" href="index.html">
                         <img src="images/logo.webp" alt="SOSBI Logo" class="navbar-logo-img">
@@ -32,7 +34,7 @@
                         </span>
                     </a>
 
-                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir o cerrar menú">
                         <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
                     </button>
     
@@ -57,39 +59,41 @@
                     </div>
                 </div>
             </nav>
+        <main id="contenido-principal">
+            
 
-            <section class="hero-section d-flex justify-content-center align-items-center" id="inicio">
+            <section class="hero-section d-flex justify-content-center align-items-center" id="inicio" data-cms-id="index-section-1">
                 <div class="section-overlay"></div>
                 <div class="container position-relative">
                     <div class="row align-items-center">
                         <div class="col-lg-6 col-12 mb-4 mb-lg-0 text-start reveal reveal-right">
-                            <div class="hero-legend">
+                            <div class="hero-legend"><span data-cms-field="text0">
                                 Sociedad de Alumnos de Sistemas Biomédicos (SOSBI)
-                            </div>
+                            </span></div>
                             <h1 class="cd-headline rotate-1 text-white pb-2" style="font-size: clamp(2.2rem, 4vw, 3.2rem); line-height: 1.15; margin-bottom: 12px;">
-                                <span>SOSBI es</span>
+                                <span><span data-cms-field="text1">SOSBI es</span></span>
                                 <span class="cd-words-wrapper">
-                                    <b class="is-visible">Innovación</b>
-                                    <b>Ingeniería</b>
-                                    <b>Comunidad</b>
+                                    <b class="is-visible"><span data-cms-field="text2">Innovación</span></b>
+                                    <b><span data-cms-field="text3">Ingeniería</span></b>
+                                    <b><span data-cms-field="text4">Comunidad</span></b>
                                 </span>
                             </h1>
                             <div class="custom-btn-group mt-4 d-flex flex-wrap align-items-center justify-content-start gap-3">
-                                <a href="about.html" class="btn-hero-primary">Nuestra Historia</a>
-                                <a href="contact.html" class="btn-hero-ghost"><i class="bi bi-arrow-right-circle"></i> Únete a nosotros</a>
+                                <a href="about.html" class="btn-hero-primary" data-cms-attr="link5:href"><span data-cms-field="text6">Nuestra Historia</span></a>
+                                <a href="contact.html" class="btn-hero-ghost" data-cms-attr="link7:href"><i class="bi bi-arrow-right-circle"></i><span data-cms-field="text8"> Únete a nosotros</span></a>
                             </div>
                             <div class="hero-stats text-start">
                                 <div>
-                                    <div class="hero-stat-num">+40</div>
-                                    <div class="hero-stat-label">Miembros activos</div>
+                                    <div class="hero-stat-num"><span data-cms-field="text9">+40</span></div>
+                                    <div class="hero-stat-label"><span data-cms-field="text10">Miembros activos</span></div>
                                 </div>
                                 <div>
-                                    <div class="hero-stat-num">6+</div>
-                                    <div class="hero-stat-label">Proyectos</div>
+                                    <div class="hero-stat-num"><span data-cms-field="text11">6+</span></div>
+                                    <div class="hero-stat-label"><span data-cms-field="text12">Proyectos</span></div>
                                 </div>
                                 <div>
-                                    <div class="hero-stat-num">+70</div>
-                                    <div class="hero-stat-label">Cursos impartidos</div>
+                                    <div class="hero-stat-num"><span data-cms-field="text13">+70</span></div>
+                                    <div class="hero-stat-label"><span data-cms-field="text14">Cursos impartidos</span></div>
                                 </div>
                             </div>
                         </div>
@@ -97,7 +101,7 @@
                         <div class="col-lg-6 col-12 text-center reveal reveal-left delay-1">
                             <div class="hero-visual-block mt-4 mt-lg-0">
                                 <div class="hero-logo-ring">
-                                    <img src="images/logo.webp" alt="Logo SOSBI">
+                                    <img src="images/logo.webp" alt="Logo SOSBI" loading="eager" decoding="async" data-cms-attr="image15:src">
                                 </div>
                             </div>
                         </div>
@@ -105,7 +109,7 @@
                 </div>
                 
                 <div class="hero-wave-container d-none d-lg-block">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1440 320" preserveaspectratio="none" aria-hidden="true" focusable="false" preserveAspectRatio="none" class="section-wave">
                         <path d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path>
                     </svg>
                 </div>
@@ -126,83 +130,83 @@
                     </div>
 
                     <div class="carousel-overflow" style="overflow:hidden; padding: 10px 0;">
-                        <div class="carousel-track d-flex gap-3" id="annCarouselTrack" style="transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);">
+                        <div class="carousel-track d-flex gap-3" id="annCarouselTrack" style="transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);" data-cms-list="announcements">
                             
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
+                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);" data-cms-id="announcements-1" data-cms-item="announcements">
                                 <div class="ann-card reveal reveal-zoom delay-1">
                                     <div class="ann-card-img-wrap">
-                                        <img src="images/tomaprotesta.webp" alt="Conferencia Ingeniería Biomédica" onerror="this.src='images/logo.webp';">
+                                        <img src="images/tomaprotesta.webp" alt="Conferencia Ingeniería Biomédica" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src">
                                     </div>
                                     <div class="ann-card-accent ann-accent-gold"></div>
                                     <div class="ann-card-body">
                                         <div>
-                                            <span class="ann-card-type type-evento">Evento</span>
-                                            <div class="ann-card-title">Toma de Protesta SOSBI</div>
-                                            <p class="ann-card-text">Se llevó a cabo la ceremonia oficial de la toma de protesta de la mesa actual de la Sociedad de Alumnos.</p>
+                                            <span class="ann-card-type type-evento"><span data-cms-field="text1">Evento</span></span>
+                                            <div class="ann-card-title"><span data-cms-field="text2">Toma de Protesta SOSBI</span></div>
+                                            <p class="ann-card-text"><span data-cms-field="text3">Se llevó a cabo la ceremonia oficial de la toma de protesta de la mesa actual de la Sociedad de Alumnos.</span></p>
                                         </div>
                                         <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i>5 de Marzo del 2026</span>
-                                            <a href="eventos.html" class="ann-card-link">Ver más <i class="bi bi-arrow-right"></i></a>
+                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i><span data-cms-field="text4">5 de Marzo del 2026</span></span>
+                                            <a href="eventos.html" class="ann-card-link" data-cms-attr="link5:href"><span data-cms-field="text6">Ver más </span><i class="bi bi-arrow-right"></i></a>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
+                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);" data-cms-id="announcements-2" data-cms-item="announcements">
                                 <div class="ann-card reveal reveal-zoom delay-2">
                                     <div class="ann-card-img-wrap">
-                                        <img src="images/curso_python.webp" alt="Curso Python" onerror="this.src='images/logo.webp';">
+                                        <img src="images/curso_python.webp" alt="Curso Python" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src">
                                     </div>
                                     <div class="ann-card-accent ann-accent-teal"></div>
                                     <div class="ann-card-body">
                                         <div>
-                                            <span class="ann-card-type type-curso">Curso</span>
-                                            <div class="ann-card-title">Python para el Análisis de Señales Cardiovasculares</div>
-                                            <p class="ann-card-text">Conoce sobre nuestro más reciente curso donde nuestros miembros aprendieron técnicas avanzadas de procesamiento de señales biomédicas con Python.</p>
+                                            <span class="ann-card-type type-curso"><span data-cms-field="text1">Curso</span></span>
+                                            <div class="ann-card-title"><span data-cms-field="text2">Python para el Análisis de Señales Cardiovasculares</span></div>
+                                            <p class="ann-card-text"><span data-cms-field="text3">Conoce sobre nuestro más reciente curso donde nuestros miembros aprendieron técnicas avanzadas de procesamiento de señales biomédicas con Python.</span></p>
                                         </div>
                                         <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i>Enero 2026</span>
-                                            <a href="cursos.html" class="ann-card-link">Conocer más <i class="bi bi-arrow-right"></i></a>
+                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i><span data-cms-field="text4">Enero 2026</span></span>
+                                            <a href="cursos.html" class="ann-card-link" data-cms-attr="link5:href"><span data-cms-field="text6">Conocer más </span><i class="bi bi-arrow-right"></i></a>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
+                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);" data-cms-id="announcements-3" data-cms-item="announcements">
                                 <div class="ann-card reveal reveal-zoom delay-3">
                                     <div class="ann-card-img-wrap">
-                                        <img src="images/gasometria.webp" alt="Convocatoria Proyectos" onerror="this.src='images/gasometria.webp';">
+                                        <img src="images/gasometria.webp" alt="Convocatoria Proyectos" onerror="this.src=&#x27;images/gasometria.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src">
                                     </div>
                                     <div class="ann-card-accent ann-accent-blue"></div>
                                     <div class="ann-card-body">
                                         <div>
-                                            <span class="ann-card-type type-proyecto">Proyecto</span>
-                                            <div class="ann-card-title">Avance: Equipo de Gasometría</div>
-                                            <p class="ann-card-text">Conoce los últimos avances en el desarrollo del simulador de gasometría por parte de los diferentes equipos.</p>
+                                            <span class="ann-card-type type-proyecto"><span data-cms-field="text1">Proyecto</span></span>
+                                            <div class="ann-card-title"><span data-cms-field="text2">Avance: Equipo de Gasometría</span></div>
+                                            <p class="ann-card-text"><span data-cms-field="text3">Conoce los últimos avances en el desarrollo del simulador de gasometría por parte de los diferentes equipos.</span></p>
                                         </div>
                                         <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i> 10 Abril 2026</span>
-                                            <a href="proyectos-actuales.html" class="ann-card-link">Conocer más <i class="bi bi-arrow-right"></i></a>
+                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i><span data-cms-field="text4"> 10 Abril 2026</span></span>
+                                            <a href="proyectos-actuales.html" class="ann-card-link" data-cms-attr="link5:href"><span data-cms-field="text6">Conocer más </span><i class="bi bi-arrow-right"></i></a>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);">
+                            <div class="carousel-slide flex-shrink-0" style="width: calc(33.33% - 8px);" data-cms-id="announcements-4" data-cms-item="announcements">
                                 <div class="ann-card">
                                     <div class="ann-card-img-wrap">
-                                        <img src="images/colaboracion_tec.webp" alt="Colaboración TEC" onerror="this.src='images/cursossinapsis.webp';">
+                                        <img src="images/logo.webp" alt="Colaboración Invierno 2026" loading="lazy" decoding="async" data-cms-attr="image0:src">
                                     </div>
                                     <div class="ann-card-accent ann-accent-marine"></div>
                                     <div class="ann-card-body">
                                         <div>
-                                            <span class="ann-card-type type-novedad">Novedad</span>
-                                            <div class="ann-card-title">Colaboración Tec de Monterrey — Sinapsis</div>
-                                            <p class="ann-card-text">Conoce nuestra Primera edición de cursos intersemestrales en colaboración con SAIMD CCM.</p>
+                                            <span class="ann-card-type type-novedad"><span data-cms-field="text1">Novedad</span></span>
+                                            <div class="ann-card-title"><span data-cms-field="text2">Colaboración Invierno 2026</span></div>
+                                            <p class="ann-card-text"><span data-cms-field="text3">Muy pronto anunciaremos una nueva colaboración para nuestros cursos de invierno. ¡Mantente atento y descubre lo que estamos preparando!</span></p>
                                         </div>
                                         <div class="ann-card-footer">
-                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i>Enero 2026</span>
-                                            <a href="cursos.html" class="ann-card-link">Más info <i class="bi bi-arrow-right"></i></a>
+                                            <span class="ann-card-date"><i class="bi bi-calendar3 me-1"></i><span data-cms-field="text4">Invierno 2026</span></span>
+                                            <a href="cursos.html" class="ann-card-link" data-cms-attr="link5:href"><span data-cms-field="text6">Más info </span><i class="bi bi-arrow-right"></i></a>
                                         </div>
                                     </div>
                                 </div>
@@ -218,26 +222,26 @@
                 </div>
             </section>
 
-            <section class="about-section section-padding bg-white" id="intro-nosotros">
+            <section class="about-section section-padding bg-white" id="intro-nosotros" data-cms-id="index-section-3">
                 <div class="container">
                     <div class="row align-items-center g-5">
                         
                         <div class="col-lg-6 col-12 order-lg-2 mb-4 mb-lg-0 reveal reveal-left">
-                            <h2 class="mb-4" style="color: var(--main-azul-marino);">¿Quiénes somos?</h2>
-                            <p class="fs-5 text-muted">Somos una asociación de alumnos dentro de la Facultad de Ingeniería de la UNAM.</p>
-                            <p>Estamos conformados por un grupo multidisciplinario de estudiantes interesados en el desarrollo de proyectos e innovación de los sistemas biomédicos.</p>
+                            <h2 class="mb-4" style="color: var(--main-azul-marino);"><span data-cms-field="text0">¿Quiénes somos?</span></h2>
+                            <p class="fs-5 text-muted"><span data-cms-field="text1">Somos una asociación de alumnos dentro de la Facultad de Ingeniería de la UNAM.</span></p>
+                            <p><span data-cms-field="text2">Estamos conformados por un grupo multidisciplinario de estudiantes interesados en el desarrollo de proyectos e innovación de los sistemas biomédicos.</span></p>
                             
-                            <a href="about.html" class="btn-outline-sosbi">Saber más de nosotros <i class="bi bi-arrow-right ms-1"></i></a>
+                            <a href="about.html" class="btn-outline-sosbi" data-cms-attr="link3:href"><span data-cms-field="text4">Saber más de nosotros </span><i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
 
                         <div class="col-lg-6 col-12 order-lg-1 reveal reveal-right delay-1">
                             <div style="position:relative; padding-bottom: 24px;">
                                 <div class="photo-grid">
                                     <div class="photo-grid-item">
-                                        <img src="images/members/miembros2024.webp" alt="Miembros SOSBI 2024">
+                                        <img src="images/members/miembros2024.webp" alt="Miembros SOSBI 2024" loading="lazy" decoding="async" data-cms-attr="image5:src">
                                     </div>
                                     <div class="photo-grid-item">
-                                        <img src="images/members/generacion2026.webp" alt="Generación 2026">
+                                        <img src="images/members/generacion2026.webp" alt="Generación 2026" loading="lazy" decoding="async" data-cms-attr="image6:src">
                                     </div>
                                 </div>
                                 <div class="floating-badge">
@@ -257,27 +261,27 @@
                 </div>
             </section>
 
-            <section class="events-section section-padding" id="intro-proyectos" style="background-color: var(--main-azul-marino);">
+            <section class="events-section section-padding" id="intro-proyectos" style="background-color: var(--main-azul-marino);" data-cms-id="index-section-4">
                 <div class="container">
                     <div class="row">
                         <div class="col-lg-12 col-12 mb-5 text-center reveal reveal-down">
-                            <h2 class="mb-3 text-white">Proyectos Destacados</h2>
-                            <p class="text-white-50 fs-5">Innovación biomédica en desarrollo. Conoce lo que estamos construyendo.</p>
+                            <h2 class="mb-3 text-white"><span data-cms-field="text0">Proyectos Destacados</span></h2>
+                            <p class="text-white-50 fs-5"><span data-cms-field="text1">Innovación biomédica en desarrollo. Conoce lo que estamos construyendo.</span></p>
                         </div>
 
                         <div class="col-lg-6 col-12 mb-5 mb-lg-0 d-flex align-items-stretch reveal reveal-right delay-1">
                             <div class="project-card-wrapper w-100 shadow-lg d-flex flex-column" style="border-bottom: 5px solid var(--main-dorado); border-radius: 15px; overflow: hidden;">
                                 <div class="custom-block-image-wrap m-0">
-                                    <img src="images/gasometria.webp" class="img-fluid w-100" alt="Simulador Gasometría" style="height: 250px; object-fit: cover;">
-                                    <span class="proj-card-tag">Prototipo Activo</span>
+                                    <img src="images/gasometria.webp" class="img-fluid w-100" alt="Simulador Gasometría" style="height: 250px; object-fit: cover;" loading="lazy" decoding="async" data-cms-attr="image2:src">
+                                    <span class="proj-card-tag"><span data-cms-field="text3">Prototipo Activo</span></span>
                                 </div>
                                 <div class="custom-block-info bg-white p-4 d-flex flex-column flex-grow-1">
-                                    <h4 class="mb-2 d-block fw-bold" style="color: var(--main-azul-marino);">Simulador de Gasometría</h4>
-                                    <p class="mb-2 text-dark">Simulador electrónico de extracción sanguínea diseñado específicamente para que estudiantes de medicina y enfermería practiquen de forma segura y repetible.</p>
-                                    <p class="mb-3 text-dark">Este dispositivo integra una anatomía realista que permite a los alumnos desarrollar memoria muscular y precisión sin riesgo para pacientes reales.</p>
-                                    <p class="mb-2 text-muted"><small><strong>Estado actual:</strong> Optimización del prototipo para manufacturar 10 unidades funcionales.</small></p>
+                                    <h4 class="mb-2 d-block fw-bold" style="color: var(--main-azul-marino);"><span data-cms-field="text4">Simulador de Gasometría</span></h4>
+                                    <p class="mb-2 text-dark"><span data-cms-field="text5">Simulador electrónico de extracción sanguínea diseñado específicamente para que estudiantes de medicina y enfermería practiquen de forma segura y repetible.</span></p>
+                                    <p class="mb-3 text-dark"><span data-cms-field="text6">Este dispositivo integra una anatomía realista que permite a los alumnos desarrollar memoria muscular y precisión sin riesgo para pacientes reales.</span></p>
+                                    <p class="mb-2 text-muted"><small><strong><span data-cms-field="text8">Estado actual:</span></strong><span data-cms-field="text7"> Optimización del prototipo para manufacturar 10 unidades funcionales.</span></small></p>
                                     <div class="mt-auto">
-                                        <a href="proyectos-actuales.html" class="btn-proj btn-proj-gold">Conocer proyecto a fondo</a>
+                                        <a href="proyectos-actuales.html" class="btn-proj btn-proj-gold" data-cms-attr="link9:href"><span data-cms-field="text10">Conocer proyecto a fondo</span></a>
                                     </div>
                                 </div>
                             </div>
@@ -286,16 +290,16 @@
                         <div class="col-lg-6 col-12 d-flex align-items-stretch reveal reveal-left delay-2">
                             <div class="project-card-wrapper w-100 shadow-lg d-flex flex-column" style="border-bottom: 5px solid var(--contrast-turquesa-fuerte); border-radius: 15px; overflow: hidden;">
                                 <div class="custom-block-image-wrap m-0">
-                                    <img src="images/regletas.webp" class="img-fluid w-100" alt="Regla Braille" style="height: 250px; object-fit: cover;">
-                                    <span class="proj-card-tag" style="background:var(--sosbi-teal);">Impacto Social</span>
+                                    <img src="images/regletas.webp" class="img-fluid w-100" alt="Regla Braille" style="height: 250px; object-fit: cover;" loading="lazy" decoding="async" data-cms-attr="image11:src">
+                                    <span class="proj-card-tag" style="background:var(--sosbi-teal);"><span data-cms-field="text12">Impacto Social</span></span>
                                 </div>
                                 <div class="custom-block-info bg-white p-4 d-flex flex-column flex-grow-1">
-                                    <h4 class="mb-2 d-block fw-bold" style="color: var(--main-azul-marino);">Diseño e Impresión 3D: Regletas Braille</h4>
-                                    <p class="mb-2 text-dark">Diseño, modelado y manufactura aditiva (impresión 3D) de herramientas educativas inclusivas para personas con discapacidad visual.</p>
-                                    <p class="mb-3 text-dark">A través de la ingeniería iterativa, estamos optimizando el diseño tradicional para hacerlo más ergonómico, resistente y accesible.</p>
-                                    <p class="mb-2 text-muted"><small><strong>Impacto a futuro:</strong> Campaña de donación de estos dispositivos facilitando la lectoescritura.</small></p>
+                                    <h4 class="mb-2 d-block fw-bold" style="color: var(--main-azul-marino);"><span data-cms-field="text13">Diseño e Impresión 3D: Regletas Braille</span></h4>
+                                    <p class="mb-2 text-dark"><span data-cms-field="text14">Diseño, modelado y manufactura aditiva (impresión 3D) de herramientas educativas inclusivas para personas con discapacidad visual.</span></p>
+                                    <p class="mb-3 text-dark"><span data-cms-field="text15">A través de la ingeniería iterativa, estamos optimizando el diseño tradicional para hacerlo más ergonómico, resistente y accesible.</span></p>
+                                    <p class="mb-2 text-muted"><small><strong><span data-cms-field="text17">Impacto a futuro:</span></strong><span data-cms-field="text16"> Campaña de donación de estos dispositivos facilitando la lectoescritura.</span></small></p>
                                     <div class="mt-auto">
-                                        <a href="proyectos-actuales.html" class="btn-proj btn-proj-teal">Conocer proyecto a fondo</a>
+                                        <a href="proyectos-actuales.html" class="btn-proj btn-proj-teal" data-cms-attr="link18:href"><span data-cms-field="text19">Conocer proyecto a fondo</span></a>
                                     </div>
                                 </div>
                             </div>
@@ -304,29 +308,29 @@
                 </div>
             </section>
 
-            <section class="about-section section-padding" id="intro-cursos" style="background-color: #f0f7f9;">
+            <section class="about-section section-padding" id="intro-cursos" style="background-color: #f0f7f9;" data-cms-id="index-section-5">
                 <div class="container">
                     <div class="row align-items-center g-5">
                         <div class="col-lg-5 col-12 order-lg-1 reveal reveal-right courses-visual">
                             <div class="courses-img-frame">
-                                <img src="images/cursossinapsis.webp" class="img-fluid shadow-lg" alt="Cursos Sinapsis">
+                                <img src="images/cursossinapsis.webp" class="img-fluid shadow-lg" alt="Cursos Sinapsis" loading="lazy" decoding="async" data-cms-attr="image0:src">
                                 <div class="courses-corner-badge">
-                                    <span>10</span>
-                                    <small>Cursos</small>
+                                    <span><span data-cms-field="text1">10</span></span>
+                                    <small><span data-cms-field="text2">Cursos</span></small>
                                 </div>
                             </div>
                         </div>
 
                         <div class="col-lg-7 col-12 order-lg-2 ps-lg-5 reveal reveal-left delay-1">
-                            <h2 class="mb-4" style="color: var(--main-azul-marino);">Cursos Intersemestrales</h2>
-                            <p class="fs-5">Fortalece tu currículum con habilidades técnicas reales.</p>
+                            <h2 class="mb-4" style="color: var(--main-azul-marino);"><span data-cms-field="text3">Cursos Intersemestrales</span></h2>
+                            <p class="fs-5"><span data-cms-field="text4">Fortalece tu currículum con habilidades técnicas reales.</span></p>
                             
                             <div class="collab-tag">
-                                En colaboración con la <strong>Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey.</strong>
+                                En colaboración con la <strong><span data-cms-field="text5">Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey.</span></strong>
                             </div>
 
-                            <p class="text-muted">Impartimos cursos prácticos enfocados en las necesidades de la ingeniería biomédica moderna.</p>
-                            <a href="cursos.html" class="btn-solid-sosbi mt-3">Ver catálogo <i class="bi bi-arrow-right ms-1"></i></a>
+                            <p class="text-muted"><span data-cms-field="text6">Impartimos cursos prácticos enfocados en las necesidades de la ingeniería biomédica moderna.</span></p>
+                            <a href="cursos.html" class="btn-solid-sosbi mt-3" data-cms-attr="link7:href"><span data-cms-field="text8">Ver catálogo </span><i class="bi bi-arrow-right ms-1"></i></a>
                         </div>
                     </div>
                 </div>
@@ -352,21 +356,21 @@
                             <span class="ms-4">Facultad de Ingeniería | Edificio X 2° Piso</span>
                         </p>
                         <p class="text-white-50 mb-2">
-                            <i class="bi bi-telephone-fill me-2" style="color: var(--contrast-turquesa-claro);"></i> 
+                            <i class="bi bi-telephone-fill me-2" style="color: var(--contrast-turquesa-claro);"></i><span data-cms-id="contact" data-cms-field="phones"> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
-                        </p>
+                        </span></p>
                         <p class="text-white-50 mb-0">
-                            <i class="bi bi-envelope-fill me-2" style="color: var(--contrast-turquesa-claro);"></i> 
+                            <i class="bi bi-envelope-fill me-2" style="color: var(--contrast-turquesa-claro);"></i><span data-cms-id="contact" data-cms-field="email"> 
                             sosbi.unam@gmail.com
-                        </p>
+                        </span></p>
                     </div>
 
                     <div class="col-lg-3 col-md-12 col-12 text-lg-end mt-4 mt-lg-0 d-flex flex-column align-items-lg-end justify-content-center reveal reveal-up delay-2">
                         <h5 class="site-footer-title mb-3 text-white">Síguenos</h5>
                         <ul class="social-icon justify-content-lg-end mb-4">
-                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram"></a></li>
-                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin"></a></li>
-                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok"></a></li>
+                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram" rel="noopener noreferrer" aria-label="Instagram de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin" rel="noopener noreferrer" aria-label="LinkedIn de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok" rel="noopener noreferrer" aria-label="TikTok de SOSBI"></a></li>
                         </ul>
                         <div class="copyright-wrap d-flex align-items-center justify-content-lg-end">
                             <p class="copyright-text text-white-50 mb-0">Copyright © 2026 SOSBI UNAM</p>
@@ -374,7 +378,7 @@
                     </div>
                 </div>
             </div>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#05809A" fill-opacity="1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1440 320"><path fill="#05809A" fill-opacity="1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
         </footer>
 
         <script src="js/jquery.min.js"></script>
@@ -382,91 +386,9 @@
         <script src="js/animated-headline.js"></script>
         <script src="js/modernizr.js"></script>
         <script src="js/custom.js"></script>
-        <script>
-        // =============================================
-        //  CARRUSEL DE ANUNCIOS
-        // =============================================
-        (function() {
-            const track = document.getElementById('annCarouselTrack');
-            const slides = track ? track.querySelectorAll('.carousel-slide') : [];
-            const dotsContainer = document.getElementById('carrDots');
-            const prevBtn = document.getElementById('carrPrev');
-            const nextBtn = document.getElementById('carrNext');
-
-            if (!track || slides.length === 0) return;
-
-            let current = 0;
-            let visibleCount = 3;
-            let autoTimer;
-
-            function getVisible() {
-                if (window.innerWidth < 768) return 1;
-                if (window.innerWidth < 992) return 2;
-                return 3;
-            }
-
-            function totalPages() {
-                return Math.max(1, slides.length - visibleCount + 1);
-            }
-
-            function buildDots() {
-                dotsContainer.innerHTML = '';
-                for (let i = 0; i < totalPages(); i++) {
-                    const d = document.createElement('button');
-                    d.className = 'carr-dot' + (i === current ? ' active' : '');
-                    d.addEventListener('click', () => goTo(i));
-                    dotsContainer.appendChild(d);
-                }
-            }
-
-            function goTo(idx) {
-                visibleCount = getVisible();
-                const pages = totalPages();
-                current = Math.max(0, Math.min(idx, pages - 1));
-                const slideW = slides[0].offsetWidth + 12; // gap = 12px
-                track.style.transform = `translateX(-${current * slideW}px)`;
-                dotsContainer.querySelectorAll('.carr-dot').forEach((d, i) => {
-                    d.classList.toggle('active', i === current);
-                });
-            }
-
-            function next() { goTo(current + 1 < totalPages() ? current + 1 : 0); }
-            function prev() { goTo(current - 1 >= 0 ? current - 1 : totalPages() - 1); }
-
-            nextBtn && nextBtn.addEventListener('click', () => { next(); resetAuto(); });
-            prevBtn && prevBtn.addEventListener('click', () => { prev(); resetAuto(); });
-
-            function startAuto() { autoTimer = setInterval(next, 5000); }
-            function resetAuto() { clearInterval(autoTimer); startAuto(); }
-
-            function init() {
-                visibleCount = getVisible();
-                slides.forEach(s => {
-                    if (window.innerWidth < 768) s.style.width = 'calc(100% - 8px)';
-                    else if (window.innerWidth < 992) s.style.width = 'calc(50% - 8px)';
-                    else s.style.width = 'calc(33.33% - 8px)';
-                });
-                if (current >= totalPages()) current = 0;
-                buildDots();
-                goTo(current);
-            }
-
-            init();
-            startAuto();
-            window.addEventListener('resize', init);
-
-            // Pause on hover
-            track.closest('.carousel-overflow').addEventListener('mouseenter', () => clearInterval(autoTimer));
-            track.closest('.carousel-overflow').addEventListener('mouseleave', startAuto);
-
-            // Touch swipe
-            let startX = 0;
-            track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, {passive: true});
-            track.addEventListener('touchend', e => {
-                const diff = startX - e.changedTouches[0].clientX;
-                if (Math.abs(diff) > 50) { diff > 0 ? next() : prev(); resetAuto(); }
-            }, {passive: true});
-        })();
-        </script>
-    </body>
+        
+    
+<script src="js/site-config.js"></script>
+<script src="js/site-content.js"></script>
+</body>
 </html>

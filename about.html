@@ -11,7 +11,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@800;900&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Montserrat:wght@800;900&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
         
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <link href="css/bootstrap-icons.css" rel="stylesheet">
@@ -120,11 +120,13 @@
             .leadership-card-com { border-top: 5px solid #6BC3B2; } /* Menta - COM */
             .leadership-card-rrpp { border-top: 5px solid #FF8A66; } /* Naranja - RRPP */
         </style>
-    </head>
+    
+<link href="css/site-fixes.css" rel="stylesheet">
+</head>
     
     <body>
-        <main>
-            <nav class="navbar navbar-expand-lg sticky-top shadow-lg">                
+<a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+<nav class="navbar navbar-expand-xl sticky-top shadow-lg">                
                 <div class="container">
                     <a class="navbar-brand" href="index.html">
                         <img src="images/logo.webp" alt="SOSBI Logo" class="navbar-logo-img">
@@ -134,7 +136,7 @@
                         </span>
                     </a>
 
-                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir o cerrar menú">
                         <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
                     </button>
     
@@ -161,19 +163,21 @@
                     </div>
                 </div>
             </nav>
+        <main id="contenido-principal">
+            
 
-            <section class="hero-section hero-short d-flex justify-content-center align-items-center">
+            <section class="hero-section hero-short d-flex justify-content-center align-items-center" data-cms-id="about-section-1">
                 <div class="section-overlay"></div>
                 <div class="container position-relative">
                     <div class="row align-items-center">
                         <div class="col-12 text-center reveal reveal-down">
-                            <h1 class="text-white mb-4">Nuestra Historia</h1>
-                            <p class="fs-5" style="color: #ffffff !important; opacity: 0.95;">Conoce el origen, nuestra misión y las personas que hacen posible SOSBI.</p>
+                            <h1 class="text-white mb-4"><span data-cms-field="text0">Nuestra Historia</span></h1>
+                            <p class="fs-5" style="color: #ffffff !important; opacity: 0.95;"><span data-cms-field="text1">Conoce el origen, nuestra misión y las personas que hacen posible SOSBI.</span></p>
                         </div>
                     </div>
                 </div>
                 
-                <svg viewBox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" style="position: absolute; bottom: -1px; left: 0; width: 100%; z-index: 1; transform: rotate(180deg); pointer-events: none;">
+                <svg viewbox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" style="position: absolute; bottom: -1px; left: 0; width: 100%; z-index: 1; transform: rotate(180deg); pointer-events: none;" aria-hidden="true" focusable="false" preserveAspectRatio="none" class="section-wave">
                     <path fill="#ffffff" d="M 0 114 C 118.5 114 118.5 167 237 167 L 237 167 L 237 0 L 0 0 Z"></path> 
                     <path fill="#ffffff" d="M 236 167 C 373 167 373 128 510 128 L 510 128 L 510 0 L 236 0 Z"></path> 
                     <path fill="#ffffff" d="M 509 128 C 607 128 607 153 705 153 L 705 153 L 705 0 L 509 0 Z"></path>
@@ -184,13 +188,13 @@
                 </svg>
             </section>
 
-            <section class="section-padding bg-white" style="position: relative; z-index: 1; padding-top: 100px !important;">
+            <section class="section-padding bg-white" style="position: relative; z-index: 1; padding-top: 100px !important;" data-cms-id="about-section-2">
                 <div class="container">
                     <div class="row">
                         <div class="col-lg-10 offset-lg-1 text-center mb-5 reveal reveal-up">
-                            <h2 style="color: var(--main-azul-marino);">El Corazón de SOSBI</h2>
-                            <p class="fs-5 fw-bold" style="color: var(--contrast-turquesa-fuerte);">Sociedad de Alumnos de la Facultad de Ingeniería de la UNAM</p>
-                            <p class="fs-6 mt-3 text-muted">Formada por un grupo multidisciplinario de estudiantes interesados en el desarrollo de proyectos e innovación de los sistemas biomédicos. Iniciamos actividades en 2016 para coadyuvar en el fortalecimiento del área de Sistemas Biomédicos. Nos unimos con orgullo a las agrupaciones estudiantiles de la Facultad de Ingeniería el <strong>16 de marzo de 2017</strong>, como la agrupación #45.</p>
+                            <h2 style="color: var(--main-azul-marino);"><span data-cms-field="text0">El Corazón de SOSBI</span></h2>
+                            <p class="fs-5 fw-bold" style="color: var(--contrast-turquesa-fuerte);"><span data-cms-field="text1">Sociedad de Alumnos de la Facultad de Ingeniería de la UNAM</span></p>
+                            <p class="fs-6 mt-3 text-muted"><span data-cms-field="text2">Formada por un grupo multidisciplinario de estudiantes interesados en el desarrollo de proyectos e innovación de los sistemas biomédicos. Iniciamos actividades en 2016 para coadyuvar en el fortalecimiento del área de Sistemas Biomédicos. Nos unimos con orgullo a las agrupaciones estudiantiles de la Facultad de Ingeniería el </span><strong><span data-cms-field="text4">16 de marzo de 2017</span></strong><span data-cms-field="text3">, como la agrupación #45.</span></p>
                         </div>
                     </div>
 
@@ -198,29 +202,29 @@
                         <div class="col-md-4 d-flex align-items-stretch reveal reveal-right">
                             <div class="sosbi-feature-card card-dorado w-100">
                                 <div class="icon-circle"><i class="bi bi-bullseye"></i></div>
-                                <h4 class="mb-3 text-center" style="color: var(--main-azul-marino);">Misión</h4>
-                                <p class="text-center text-muted mb-0">Aportar en la formación académica de los estudiantes de Ingeniería en Sistemas Biomédicos y carreras afines, para un emprendimiento profesional de alta calidad y humanista.</p>
+                                <h4 class="mb-3 text-center" style="color: var(--main-azul-marino);"><span data-cms-field="text5">Misión</span></h4>
+                                <p class="text-center text-muted mb-0"><span data-cms-field="text6">Aportar en la formación académica de los estudiantes de Ingeniería en Sistemas Biomédicos y carreras afines, para un emprendimiento profesional de alta calidad y humanista.</span></p>
                             </div>
                         </div>
 
                         <div class="col-md-4 d-flex align-items-stretch reveal reveal-zoom delay-1">
                             <div class="sosbi-feature-card card-turquesa w-100">
                                 <div class="icon-circle"><i class="bi bi-eye-fill"></i></div>
-                                <h4 class="mb-3 text-center" style="color: var(--main-azul-marino);">Visión</h4>
-                                <p class="text-center text-muted mb-0">Ser una sociedad líder en la formación integral de los estudiantes, para un emprendimiento de sentido humanista y conocimiento de alta calidad en los sectores de salud, desarrollo tecnológico e innovación.</p>
+                                <h4 class="mb-3 text-center" style="color: var(--main-azul-marino);"><span data-cms-field="text7">Visión</span></h4>
+                                <p class="text-center text-muted mb-0"><span data-cms-field="text8">Ser una sociedad líder en la formación integral de los estudiantes, para un emprendimiento de sentido humanista y conocimiento de alta calidad en los sectores de salud, desarrollo tecnológico e innovación.</span></p>
                             </div>
                         </div>
 
                         <div class="col-md-4 d-flex align-items-stretch reveal reveal-left delay-2">
                             <div class="sosbi-feature-card card-azul w-100">
                                 <div class="icon-circle"><i class="bi bi-star-fill"></i></div>
-                                <h4 class="mb-3 text-center" style="color: var(--main-azul-marino);">Valores</h4>
+                                <h4 class="mb-3 text-center" style="color: var(--main-azul-marino);"><span data-cms-field="text9">Valores</span></h4>
                                 <div class="d-flex justify-content-center">
                                     <ul class="text-muted mb-0 text-start" style="padding-left: 1.5rem;">
-                                        <li class="mb-2">Respeto, Responsabilidad y Trabajo en equipo</li>
-                                        <li class="mb-2">Innovación y Espíritu de superación</li>
-                                        <li class="mb-2">Pasión, Excelencia e Integridad</li>
-                                        <li>Diversidad e Inclusión</li>
+                                        <li class="mb-2"><span data-cms-field="text10">Respeto, Responsabilidad y Trabajo en equipo</span></li>
+                                        <li class="mb-2"><span data-cms-field="text11">Innovación y Espíritu de superación</span></li>
+                                        <li class="mb-2"><span data-cms-field="text12">Pasión, Excelencia e Integridad</span></li>
+                                        <li><span data-cms-field="text13">Diversidad e Inclusión</span></li>
                                     </ul>
                                 </div>
                             </div>
@@ -229,28 +233,28 @@
                 </div>
             </section>
 
-            <section class="section-padding" style="background-color: #f0f7f9;">
+            <section class="section-padding" style="background-color: #f0f7f9;" data-cms-id="about-section-3">
                 <div class="container">
                     <div class="row">
                         <div class="col-12 text-center mb-5 reveal reveal-down">
-                            <h2 style="color: var(--main-azul-marino);">Nuestros Cimientos</h2>
-                            <p class="fs-5 text-muted">Un reconocimiento a los equipos que iniciaron este proyecto y lo han hecho crecer semestre a semestre.</p>
+                            <h2 style="color: var(--main-azul-marino);"><span data-cms-field="text0">Nuestros Cimientos</span></h2>
+                            <p class="fs-5 text-muted"><span data-cms-field="text1">Un reconocimiento a los equipos que iniciaron este proyecto y lo han hecho crecer semestre a semestre.</span></p>
                         </div>
                     </div>
 
                     <div class="row">
                         <div class="col-lg-6 mb-4 reveal reveal-right">
                             <div class="p-4 bg-white rounded shadow-sm h-100" style="border-left: 5px solid var(--main-dorado);">
-                                <h5 style="color: var(--main-azul-marino);">Mesa Directiva Fundadora (2017)</h5>
+                                <h5 style="color: var(--main-azul-marino);"><span data-cms-field="text2">Mesa Directiva Fundadora (2017)</span></h5>
                                 <hr>
                                 <ul class="list-unstyled legacy-list text-dark">
-                                    <li><strong>Presidente:</strong> Miguel Ángel Santiago Gorostieta Esperón</li>
-                                    <li><strong>Vicepresidente:</strong> Christian Manuel Ángeles Ledesma</li>
-                                    <li><strong>Secretario:</strong> Bryan Homero Ramírez Contreras</li>
-                                    <li><strong>Tesorero:</strong> Ricardo Omar Velasco Zavala</li>
-                                    <li><strong>Coordinación de Proyectos:</strong> Ana Cristina Betán Santillán</li>
-                                    <li><strong>Recursos Humanos:</strong> Nora Selim Álvarez</li>
-                                    <li><strong>Relaciones Públicas y Comunicación:</strong> Elizabeth Laguna Romero</li>
+                                    <li><strong><span data-cms-field="text4">Presidente:</span></strong><span data-cms-field="text3"> Miguel Ángel Santiago Gorostieta Esperón</span></li>
+                                    <li><strong><span data-cms-field="text6">Vicepresidente:</span></strong><span data-cms-field="text5"> Christian Manuel Ángeles Ledesma</span></li>
+                                    <li><strong><span data-cms-field="text8">Secretario:</span></strong><span data-cms-field="text7"> Bryan Homero Ramírez Contreras</span></li>
+                                    <li><strong><span data-cms-field="text10">Tesorero:</span></strong><span data-cms-field="text9"> Ricardo Omar Velasco Zavala</span></li>
+                                    <li><strong><span data-cms-field="text12">Coordinación de Proyectos:</span></strong><span data-cms-field="text11"> Ana Cristina Betán Santillán</span></li>
+                                    <li><strong><span data-cms-field="text14">Recursos Humanos:</span></strong><span data-cms-field="text13"> Nora Selim Álvarez</span></li>
+                                    <li><strong><span data-cms-field="text16">Relaciones Públicas y Comunicación:</span></strong><span data-cms-field="text15"> Elizabeth Laguna Romero</span></li>
                                 </ul>
                             </div>
                         </div>
@@ -259,22 +263,22 @@
                             <div class="row h-100">
                                 <div class="col-12 mb-4">
                                     <div class="p-4 bg-white rounded shadow-sm h-100" style="border-left: 5px solid var(--contrast-turquesa-fuerte);">
-                                        <h5 style="color: var(--main-azul-marino);">Sucesores en el Liderazgo</h5>
+                                        <h5 style="color: var(--main-azul-marino);"><span data-cms-field="text17">Sucesores en el Liderazgo</span></h5>
                                         <hr>
                                         <div class="mb-3">
-                                            <h6 class="mb-1 text-dark fw-bold">Segunda Mesa Directiva</h6>
-                                            <span class="text-muted d-block small">Presidente: Carlos Alfredo Mejía Vilchis</span>
-                                            <span class="text-muted d-block small">Vicepresidenta: Jessica Karina Camacho Zavala</span>
+                                            <h6 class="mb-1 text-dark fw-bold"><span data-cms-field="text18">Segunda Mesa Directiva</span></h6>
+                                            <span class="text-muted d-block small"><span data-cms-field="text19">Presidente: Carlos Alfredo Mejía Vilchis</span></span>
+                                            <span class="text-muted d-block small"><span data-cms-field="text20">Vicepresidenta: Jessica Karina Camacho Zavala</span></span>
                                         </div>
                                         <div class="mb-3">
-                                            <h6 class="mb-1 text-dark fw-bold">Tercera Mesa Directiva</h6>
-                                            <span class="text-muted d-block small">Presidente: Antonio Lobaco</span>
-                                            <span class="text-muted d-block small">Vicepresidenta: Pamela Vilchis</span>
+                                            <h6 class="mb-1 text-dark fw-bold"><span data-cms-field="text21">Tercera Mesa Directiva</span></h6>
+                                            <span class="text-muted d-block small"><span data-cms-field="text22">Presidente: Antonio Lobaco</span></span>
+                                            <span class="text-muted d-block small"><span data-cms-field="text23">Vicepresidenta: Pamela Vilchis</span></span>
                                         </div>
                                         <div>
-                                            <h6 class="mb-1 text-dark fw-bold">Cuarta Mesa Directiva <span class="badge bg-warning text-dark ms-2">1ra Presidenta</span></h6>
-                                            <span class="text-muted d-block small">Presidenta: Ximena Martínez García</span>
-                                            <span class="text-muted d-block small">Vicepresidenta: Jocelyn Y. Espinoza Escalona</span>
+                                            <h6 class="mb-1 text-dark fw-bold"><span data-cms-field="text24">Cuarta Mesa Directiva </span><span class="badge bg-warning text-dark ms-2"><span data-cms-field="text25">1ra Presidenta</span></span></h6>
+                                            <span class="text-muted d-block small"><span data-cms-field="text26">Presidenta: Ximena Martínez García</span></span>
+                                            <span class="text-muted d-block small"><span data-cms-field="text27">Vicepresidenta: Jocelyn Y. Espinoza Escalona</span></span>
                                         </div>
                                     </div>
                                 </div>
@@ -295,70 +299,70 @@
 
                     <div class="row justify-content-center g-4">
                         
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-1">
-                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Liliana Estefanía Mendoza Trejo.webp" alt="Liliana Mendoza" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Liliana Estefanía Mendoza Trejo</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Presidenta</p>
-                                <a href="https://www.linkedin.com/in/liliana-estefania-mendoza-trejo-153b242a3/" target="_blank" class="team-social-link" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-1" data-cms-container="team-1">
+                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative" data-cms-id="team-1">
+                                <img src="images/members/Liliana Estefanía Mendoza Trejo.webp" alt="Liliana Mendoza" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Liliana Estefanía Mendoza Trejo</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Presidenta</p>
+                                <a href="https://www.linkedin.com/in/liliana-estefania-mendoza-trejo-153b242a3/" target="_blank" class="team-social-link" title="LinkedIn" rel="noopener noreferrer" data-cms-attr="social:href"><i class="bi bi-linkedin"></i></a>
                             </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-2">
-                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Miguel Ángel Navarrete Quintanilla.webp" alt="Miguel Navarrete" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Miguel Ángel Navarrete Quintanilla</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Vicepresidente</p>
-                                <a href="https://www.linkedin.com/in/miguel-angel-navarrete-quintanilla/" target="_blank" class="team-social-link" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-2" data-cms-container="team-2">
+                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative" data-cms-id="team-2">
+                                <img src="images/members/Miguel Ángel Navarrete Quintanilla.webp" alt="Miguel Navarrete" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Miguel Ángel Navarrete Quintanilla</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Vicepresidente</p>
+                                <a href="https://www.linkedin.com/in/miguel-angel-navarrete-quintanilla/" target="_blank" class="team-social-link" title="LinkedIn" rel="noopener noreferrer" data-cms-attr="social:href"><i class="bi bi-linkedin"></i></a>
                             </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-3">
-                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/César Alexis Aranda Meléndez.webp" alt="César Aranda" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">César Alexis Aranda Meléndez</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Secretario General</p>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-3" data-cms-container="team-3">
+                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative" data-cms-id="team-3">
+                                <img src="images/members/César Alexis Aranda Meléndez.webp" alt="César Aranda" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">César Alexis Aranda Meléndez</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Secretario General</p>
                                 </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-1">
-                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Mario Jair Valdez Ventura.webp" alt="Mario Valdez" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Mario Jair Valdez Ventura</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Tesorero</p>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-1" data-cms-container="team-4">
+                            <div class="team-card leadership-card pb-4 shadow-sm h-100 position-relative" data-cms-id="team-4">
+                                <img src="images/members/Mario Jair Valdez Ventura.webp" alt="Mario Valdez" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Mario Jair Valdez Ventura</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Tesorero</p>
                                 </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-2">
-                            <div class="team-card leadership-card-rh pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Anaid Andrea López Candido.webp" alt="Anaid López" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Anaid Andrea López Candido</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Coordinadora de Recursos Humanos</p>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-2" data-cms-container="team-5">
+                            <div class="team-card leadership-card-rh pb-4 shadow-sm h-100 position-relative" data-cms-id="team-5">
+                                <img src="images/members/Anaid Andrea López Candido.webp" alt="Anaid López" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Anaid Andrea López Candido</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Coordinadora de Recursos Humanos</p>
                                 </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-3">
-                            <div class="team-card leadership-card-proy pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Melissa Natalia Archundia Tapia.webp" alt="Melissa Archundia" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Melissa Natalia Archundia Tapia</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Coordinadora de Proyectos</p>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-3" data-cms-container="team-6">
+                            <div class="team-card leadership-card-proy pb-4 shadow-sm h-100 position-relative" data-cms-id="team-6">
+                                <img src="images/members/Melissa Natalia Archundia Tapia.webp" alt="Melissa Archundia" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Melissa Natalia Archundia Tapia</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Coordinadora de Proyectos</p>
                                 </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-1">
-                            <div class="team-card leadership-card-com pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Natalia Alejandra Villa Vega.webp" alt="Natalia Villa" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Natalia Alejandra Villa Vega</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Coordinadora de Comunicación</p>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-1" data-cms-container="team-7">
+                            <div class="team-card leadership-card-com pb-4 shadow-sm h-100 position-relative" data-cms-id="team-7">
+                                <img src="images/members/Natalia Alejandra Villa Vega.webp" alt="Natalia Villa" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Natalia Alejandra Villa Vega</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Coordinadora de Comunicación</p>
                                 </div>
                         </div>
 
-                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-2">
-                            <div class="team-card leadership-card-rrpp pb-4 shadow-sm h-100 position-relative">
-                                <img src="images/members/Osvaldo Altamirano Jiménez.webp" alt="Osvaldo Altamirano" class="team-img-placeholder mb-3">
-                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);">Osvaldo Altamirano Jiménez</h6>
-                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;">Coordinador de Relaciones Públicas</p>
-                                <a href="https://www.linkedin.com/in/altamirano-jimenez-osvaldo-595128328/" target="_blank" class="team-social-link" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <div class="col-lg-3 col-md-4 col-sm-6 text-center reveal reveal-up delay-2" data-cms-container="team-8">
+                            <div class="team-card leadership-card-rrpp pb-4 shadow-sm h-100 position-relative" data-cms-id="team-8">
+                                <img src="images/members/Osvaldo Altamirano Jiménez.webp" alt="Osvaldo Altamirano" class="team-img-placeholder mb-3" loading="lazy" decoding="async" data-cms-attr="image:src">
+                                <h6 class="mb-0 px-2 fw-bold" style="color: var(--main-azul-marino);" data-cms-field="name">Osvaldo Altamirano Jiménez</h6>
+                                <p class="small text-muted mb-3 mt-1 fw-bold" style="color: var(--contrast-turquesa-fuerte) !important;" data-cms-field="role">Coordinador de Relaciones Públicas</p>
+                                <a href="https://www.linkedin.com/in/altamirano-jimenez-osvaldo-595128328/" target="_blank" class="team-social-link" title="LinkedIn" rel="noopener noreferrer" data-cms-attr="social:href"><i class="bi bi-linkedin"></i></a>
                             </div>
                         </div>
 
@@ -386,21 +390,21 @@
                             <span class="ms-4">Facultad de Ingeniería | Edificio X 2° Piso</span>
                         </p>
                         <p class="text-white-50 mb-2">
-                            <i class="bi bi-telephone-fill me-2" style="color: var(--contrast-turquesa-claro);"></i> 
+                            <i class="bi bi-telephone-fill me-2" style="color: var(--contrast-turquesa-claro);"></i><span data-cms-id="contact" data-cms-field="phones"> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
-                        </p>
+                        </span></p>
                         <p class="text-white-50 mb-0">
-                            <i class="bi bi-envelope-fill me-2" style="color: var(--contrast-turquesa-claro);"></i> 
+                            <i class="bi bi-envelope-fill me-2" style="color: var(--contrast-turquesa-claro);"></i><span data-cms-id="contact" data-cms-field="email"> 
                             sosbi.unam@gmail.com
-                        </p>
+                        </span></p>
                     </div>
 
                     <div class="col-lg-3 col-md-12 col-12 text-lg-end mt-4 mt-lg-0 d-flex flex-column align-items-lg-end justify-content-center reveal reveal-up delay-2">
                         <h5 class="site-footer-title mb-3 text-white">Síguenos</h5>
                         <ul class="social-icon justify-content-lg-end mb-4">
-                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram"></a></li>
-                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin"></a></li>
-                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok"></a></li>
+                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram" rel="noopener noreferrer" aria-label="Instagram de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin" rel="noopener noreferrer" aria-label="LinkedIn de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok" rel="noopener noreferrer" aria-label="TikTok de SOSBI"></a></li>
                         </ul>
                         <div class="copyright-wrap d-flex align-items-center justify-content-lg-end">
                             <p class="copyright-text text-white-50 mb-0">Copyright © 2026 SOSBI UNAM</p>
@@ -408,7 +412,7 @@
                     </div>
                 </div>
             </div>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#05809A" fill-opacity="1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1440 320"><path fill="#05809A" fill-opacity="1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
         </footer>
 
         <script src="js/jquery.min.js"></script>
@@ -417,5 +421,8 @@
         <script src="js/modernizr.js"></script>
         <script src="js/custom.js"></script>
 
-    </body>
+    
+<script src="js/site-config.js"></script>
+<script src="js/site-content.js"></script>
+</body>
 </html>
