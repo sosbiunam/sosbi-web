@@ -1,9 +1,10 @@
 (function () {
   'use strict';
   const config = window.SOSBI_CONFIG || {};
-  const originals = new Map(), templates = new Map();
+  const M = window.SOSBI_MODEL, V = window.SOSBI_VIEW;
+  const previewMode = new URLSearchParams(location.search).get('sosbi-preview') === '1';
   let cleanup, lastData;
-  const isLive = (r, now = Date.now()) => r.status === 'published' && (!r.publishAt || Date.parse(r.publishAt) <= now) && (!r.expiresAt || Date.parse(r.expiresAt) > now);
+  const isLive = M.isLive;
   function safeUrl(value, image) {
     if (!value) return '';
     try {
@@ -15,8 +16,9 @@
   function fields(root, record) {
     const values = new Map(record.fields.map(f => [f.key, f.value]));
     if (record.id === 'contact') {
+      values.set('email', M.EMAIL);
       values.set('phones', [values.get('phone1'), values.get('phone2')].filter(Boolean).join(' | '));
-      values.set('emailLink', 'mailto:' + values.get('email'));
+      values.set('emailLink', 'mailto:' + M.EMAIL);
     }
     [root, ...root.querySelectorAll('[data-cms-field], [data-cms-attr]')].forEach(node => {
       if (node.closest('[data-cms-id]') !== root) return;
@@ -36,15 +38,6 @@
     root.querySelectorAll('.reveal').forEach(node => node.classList.add('active'));
     root.classList.add('active');
   }
-  function capture() {
-    document.querySelectorAll('[data-cms-list]').forEach(list => {
-      const section = list.dataset.cmsList;
-      const nodes = [...list.children].filter(node => node.dataset.cmsItem === section);
-      if (!nodes.length) return;
-      templates.set(section, nodes[0].cloneNode(true));
-      nodes.forEach(node => originals.set(node.dataset.cmsId, node.cloneNode(true)));
-    });
-  }
   function eventControls(list) {
     const carousel = document.getElementById('upcomingEventsCarousel');
     if (!carousel) return;
@@ -58,20 +51,23 @@
     if (window.bootstrap) bootstrap.Carousel.getOrCreateInstance(carousel, { ride: false, interval: 5000, touch: true }).pause();
   }
   function render(data) {
-    if (!data || !Array.isArray(data.records)) throw new Error('Contenido no válido');
+    if (!data || data.version !== 2 || !Array.isArray(data.records)) throw new Error('Contenido no válido');
     lastData = data; const byId = new Map(data.records.map(r => [r.id, r]));
     document.querySelectorAll('[data-cms-list]').forEach(list => {
-      const section = list.dataset.cmsList, template = templates.get(section);
-      if (!template) return;
+      const section = list.dataset.cmsList;
       if (section === 'events' && window.bootstrap) bootstrap.Carousel.getInstance(document.getElementById('upcomingEventsCarousel'))?.pause();
-      [...list.children].filter(node => node.dataset.cmsItem === section).forEach(node => node.remove());
-      data.records.filter(r => r.section === section && isLive(r)).sort((a, b) => a.order - b.order).forEach((record, index) => {
-        const node = (originals.get(record.id) || template).cloneNode(true); node.dataset.cmsId = record.id;
-        if (section === 'events') node.classList.toggle('active', index === 0);
-        fields(node, record); list.appendChild(node);
-      });
+      [...list.children].filter(node => node.dataset.cmsItem || node.dataset.cmsEmpty).forEach(node => node.remove());
+      const markup = V.list(section, data.records), fragment = document.createElement('template');
+      fragment.innerHTML = markup || '<p class="cms-empty" data-cms-empty="'+section+'">Próximamente compartiremos novedades.</p>';
+      list.appendChild(fragment.content);
       if (section === 'events') eventControls(list);
     });
+    const archive = document.getElementById('eventArchive');
+    if (archive) {
+      const count = M.events(data.records).archive.length;
+      archive.hidden = count === 0;
+      const counter = document.getElementById('eventArchiveCount'); if (counter) counter.textContent = count;
+    }
     document.querySelectorAll('[data-cms-id]').forEach(root => {
       if (root.matches('[data-cms-item]')) return;
       const r = byId.get(root.dataset.cmsId), live = r && isLive(r);
@@ -80,7 +76,7 @@
       if (container) container.classList.toggle('cms-hidden', !live);
       if (live) fields(root, r);
     });
-    const email = byId.get('contact')?.fields.find(f => f.key === 'email')?.value;
+    const email = M.EMAIL;
     if (email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       window.SOSBI_CONTACT_EMAIL = email;
       document.querySelectorAll('a[href^="mailto:"]').forEach(a => { if (a.href.includes('sosbi.unam@gmail.com')) a.href = 'mailto:' + email; });
@@ -130,18 +126,25 @@
     try { const r = await fetch(url, { signal: controller.signal, redirect: 'follow', credentials: 'omit' }); if (!r.ok) throw new Error('Error al cargar contenido'); return await r.json(); } finally { clearTimeout(timeout); }
   }
   async function start() {
-    capture(); carousel();
+    carousel();
     const eventList = document.querySelector('[data-cms-list="events"]');
     if (eventList) eventControls(eventList);
     document.querySelectorAll('img').forEach(img => img.addEventListener('error', () => { if (!img.src.endsWith('/images/logo.webp')) { img.removeAttribute('onerror'); img.src = 'images/logo.webp'; } }, { once: true }));
     let local;
     try { local = await get('data/site-content.json'); } catch (_) {}
-    if (config.publicEndpoint) { try { const url = new URL(config.publicEndpoint); url.searchParams.set('api', 'content'); render(await get(url)); return; } catch (error) { console.warn('SOSBI: se muestra el contenido de respaldo.', error.message); } }
+    if (previewMode && lastData) return;
+    if (!previewMode && config.publicEndpoint) { try { const url = new URL(config.publicEndpoint); url.searchParams.set('api', 'content'); render(await get(url)); return; } catch (error) { console.warn('SOSBI: se muestra el contenido de respaldo.', error.message); } }
     if (local) render(local);
+    if (previewMode && window.parent !== window) window.parent.postMessage({type:'sosbi:ready'}, '*');
   }
   window.SOSBI_CONTENT = { render, isLive, safeUrl };
+  if (previewMode) window.addEventListener('message', event => {
+    if (event.source !== window.parent || event.data?.type !== 'sosbi:preview') return;
+    render(event.data.content);
+  });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   setInterval(async () => {
+    if (previewMode) return;
     if (config.publicEndpoint) {
       try { const url = new URL(config.publicEndpoint); url.searchParams.set('api', 'content'); render(await get(url)); } catch (_) { if (lastData) render(lastData); }
     } else if (lastData) render(lastData);

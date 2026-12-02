@@ -7,29 +7,148 @@
 <main>
 <div id="demo" class="notice" hidden>Vista de prueba. Los cambios se guardan únicamente en este navegador y no modifican la página publicada.</div>
 <div id="message" role="status" aria-live="polite">Cargando contenido…</div>
+<section class="panel" style="margin-bottom:18px"><h2>Editar → Vista previa → Publicar</h2><p>Los cambios se guardan como borrador de la próxima versión. La página pública solo cambia al pulsar Publicar cambios.</p><div class="row actions"><button id="preview-site" type="button">Vista previa de cambios</button><button id="publish-all" class="primary" type="button" disabled>Publicar cambios</button><span id="published-version" class="hint"></span></div></section>
 <nav role="tablist" aria-label="Administración"><button role="tab" id="tab-publish" aria-controls="publish" aria-selected="true" data-tab="publish">Publicar</button><button role="tab" id="tab-list" aria-controls="list" aria-selected="false" data-tab="list">Publicaciones</button><button role="tab" id="tab-history" aria-controls="history" aria-selected="false" data-tab="history">Historial</button></nav>
 <section id="publish" role="tabpanel" aria-labelledby="tab-publish" class="panel">
 <div class="grid"><form id="editor"><h2 id="editor-heading">Nueva publicación</h2><p class="muted">Elige una sección y completa su contenido.</p>
 <label for="section">Sección</label><select id="section"></select>
 <label for="template">Formato de publicación</label><select id="template"></select>
-<label for="title">Nombre para identificarla en el panel</label><input id="title" maxlength="160" required>
+<div id="title-wrap"><label for="title">Nombre para identificarla en el panel</label><input id="title" maxlength="160"></div>
 <div id="fields"></div>
 <details><summary>Programación y visibilidad</summary><p class="hint">Las fechas usan la hora de este dispositivo.</p><div class="row"><div><label for="publish-at">Publicar a partir de</label><input id="publish-at" type="datetime-local"></div><div><label for="expires-at">Retirar a partir de</label><input id="expires-at" type="datetime-local"></div></div></details>
-<div class="row actions" style="margin-top:24px"><button class="primary" type="submit">Publicar</button><button id="save-draft" type="button">Guardar borrador</button><button id="cancel-edit" type="button">Cancelar</button></div>
+<div class="row actions" style="margin-top:24px"><button class="primary" type="submit">Guardar cambios</button><button id="save-draft" type="button">Guardar sin incluir</button><button id="cancel-edit" type="button">Cancelar</button></div>
 </form><aside class="preview" aria-label="Vista previa"><img id="preview-image" alt="Vista previa de la imagen" hidden><div class="body"><span class="tag" id="preview-section"></span><h3 id="preview-title">Tu publicación</h3><p id="preview-text" class="muted">Aquí podrás revisar el texto y la imagen antes de guardar.</p><span class="hint">Vista previa del contenido. La página conserva el diseño de cada sección.</span></div></aside></div>
 </section>
 <section id="list" role="tabpanel" aria-labelledby="tab-list" class="panel" hidden><h2>Publicaciones</h2><p class="muted">Edita el contenido, cambia su orden o retíralo de la página.</p><div class="row"><div><label for="filter-section">Sección</label><select id="filter-section"></select></div><div><label for="search">Buscar</label><input type="search" id="search" placeholder="Nombre de publicación"></div></div><div id="publications"></div></section>
-<section id="history" role="tabpanel" aria-labelledby="tab-history" class="panel" hidden><h2>Historial y restauración</h2><p class="muted">Se guarda una copia antes de cada cambio. Puedes recuperar una publicación, una sección completa o el sitio. La restauración también se puede deshacer.</p><button id="reload" type="button">Actualizar panel</button><div class="table-wrap"><table><thead><tr><th>Versión anterior</th><th>Fecha y hora</th><th>Responsable</th><th>Cambio realizado</th><th>Recuperar</th></tr></thead><tbody id="history-rows"></tbody></table></div></section>
+<section id="history" role="tabpanel" aria-labelledby="tab-history" class="panel" hidden><h2>Historial y restauración</h2><p class="muted">Se guarda una copia antes de editar y antes de publicar. Restaurar recupera el contenido en el borrador: revísalo y publícalo después. Puedes recuperar una publicación, una sección completa o todo el sitio.</p><button id="reload" type="button">Actualizar panel</button><div class="table-wrap"><table><thead><tr><th>Versión anterior</th><th>Fecha y hora</th><th>Responsable</th><th>Cambio realizado</th><th>Recuperar</th></tr></thead><tbody id="history-rows"></tbody></table></div></section>
+<dialog id="site-preview-dialog" style="max-width:1200px;width:95vw;height:90vh"><div class="row actions"><h2>Vista previa · Cambios sin publicar</h2><button id="close-site-preview" type="button">Cerrar vista previa</button></div><label for="preview-page">Página</label><select id="preview-page"><option value="index.html">Inicio</option><option value="eventos.html">Eventos</option><option value="proyectos-actuales.html">Proyectos y programas</option><option value="cursos.html">Cursos</option><option value="about.html">Mesa directiva</option><option value="recursos-humanos.html">Recursos Humanos</option><option value="relaciones-publicas.html">Relaciones Públicas</option><option value="comunicacion-diseno.html">Comunicación y Diseño</option><option value="proyectos-coord.html">Coordinación de Proyectos</option><option value="contact.html">Contacto</option></select><iframe id="site-preview-frame" title="Vista previa de la página" style="width:100%;height:calc(100% - 125px);border:1px solid #dce4ed;margin-top:14px"></iframe></dialog>
 <dialog id="restore-dialog"><h2>Recuperar una versión</h2><p id="restore-info"></p><label for="restore-scope">Qué deseas recuperar</label><select id="restore-scope"><option value="restore-record">Una publicación</option><option value="restore-section">Una sección completa</option><option value="restore-all">Todo el sitio</option></select><div id="restore-section-wrap"><label for="restore-section">Sección</label><select id="restore-section"></select></div><div id="restore-record-wrap"><label for="restore-record">Publicación</label><select id="restore-record"></select></div><p class="hint">Los cambios actuales se respaldarán antes de restaurar.</p><div class="row actions"><button id="confirm-restore" class="primary">Restaurar versión</button><button id="close-restore">Cancelar</button></div></dialog>
 </main><footer>SOSBI · Facultad de Ingeniería, UNAM</footer>
+<!-- MODEL START --><script>
+/* Shared content contract: website, preview, editor and Apps Script use the same rules. */
+var SOSBI_MODEL = (function () {
+  'use strict';
+  const EMAIL = 'sosbi.unam@gmail.com', ZONE = 'America/Mexico_City';
+  const f = (key,label,type='text',extra={}) => Object.assign({key,label,type},extra);
+  const schemas = {
+    events: [f('category','Tipo de evento'),f('title','Título','text',{required:true}),f('summary','Resumen','textarea'),f('details','Información adicional','textarea'),f('location','Ubicación'),f('startDate','Fecha de inicio','date',{required:true}),f('endDate','Fecha de término','date',{required:true}),f('image','Imagen','image'),f('link','Enlace de registro','url')],
+    announcements: [f('category','Tipo','select',{choices:['Novedad','Proyecto','Curso','Evento']}),f('title','Título','text',{required:true}),f('description','Descripción','textarea'),f('dateText','Fecha visible'),f('image','Imagen','image'),f('link','Enlace de destino','url'),f('linkText','Texto del botón')],
+    projects: [f('title','Nombre','text',{required:true}),f('image','Imagen','image'),f('tags','Etiquetas (separar con |)'),f('description','Descripción','textarea'),f('context','Contexto y justificación','textarea'),f('advances','Texto de avances','textarea'),f('stage','Etapa'),f('progress','Porcentaje','number',{min:0,max:100})],
+    programs: [f('category','Tipo de programa'),f('title','Nombre','text',{required:true}),f('purpose','Para qué lo hacemos','textarea'),f('phase','Fase actual'),f('advances','Avances de la fase','textarea'),f('image','Imagen','image')],
+    launches: [f('title','Nombre','text',{required:true}),f('description','Descripción','textarea'),f('dateText','Fecha o mensaje'),f('image','Imagen','image')],
+    courses: [f('title','Nombre / texto alternativo','text',{required:true}),f('image','Flyer','image',{required:true}),f('link','Enlace','url')],
+    team: [f('name','Nombre','text',{required:true}),f('role','Cargo','text',{required:true}),f('image','Fotografía','image'),f('social','Enlace profesional','url')],
+    contact: [f('phone1','Teléfono principal'),f('phone2','Teléfono secundario')],
+    'course-settings': [f('projectTitle','Nombre del bloque de cursos'),f('message','Mensaje de próxima edición'),f('nextDate','Fecha o mensaje de próxima edición')]
+  };
+  const tables = [
+    {section:'events',name:'Eventos',columns:[['id','ID'],['visible','Mostrar'],['category','Tipo de evento'],['title','Título'],['summary','Resumen'],['details','Información adicional'],['location','Ubicación'],['startDate','Inicio (AAAA-MM-DD)'],['endDate','Fin (AAAA-MM-DD)'],['image','Imagen'],['link','Enlace de registro']]},
+    {section:'announcements',name:'Anuncios',columns:[['id','ID'],['visible','Mostrar'],['order','Orden'],['category','Tipo'],['title','Título'],['description','Descripción'],['dateText','Fecha visible'],['image','Imagen'],['link','Enlace de destino'],['linkText','Texto del botón']]},
+    {section:'projects',name:'Proyectos en desarrollo',alias:'Proyectos',columns:[['id','ID'],['visible','Mostrar'],['order','Orden'],['title','Nombre'],['image','Imagen'],['tags','Etiquetas (separar con |)'],['description','Descripción'],['context','Contexto y justificación'],['advances','Avances'],['stage','Etapa'],['progress','Porcentaje (0 a 100)']]},
+    {section:'programs',name:'Programas activos',alias:'Programas',columns:[['id','ID'],['visible','Mostrar'],['category','Tipo de programa'],['title','Nombre'],['purpose','Para qué lo hacemos'],['phase','Fase actual'],['advances','Avances de la fase'],['image','Imagen']]},
+    {section:'launches',name:'Próximos lanzamientos',alias:'Lanzamientos',columns:[['id','ID'],['visible','Mostrar'],['title','Nombre'],['description','Descripción'],['dateText','Fecha o mensaje'],['image','Imagen']]},
+    {section:'courses',name:'Cursos',columns:[['id','ID'],['visible','Mostrar'],['order','Orden'],['title','Nombre / texto alternativo'],['image','Flyer'],['link','Enlace']]},
+    {section:'team',name:'Mesa directiva',columns:[['id','Cargo ID (no cambiar)'],['name','Nombre'],['role','Cargo'],['image','Fotografía'],['social','Enlace profesional']]}
+  ];
+  const editorial = [['status','Estado editorial'],['publishAt','Publicar desde (ISO)'],['expiresAt','Retirar desde (ISO)']];
+  tables.forEach(table => { table.columns=table.columns.concat(editorial); });
+  tables.find(table=>table.section==='courses').columns.push(['courseProjectTitle','Nombre del bloque de cursos'],['courseMessage','Mensaje de próxima edición'],['courseNextDate','Fecha o mensaje de próxima edición']);
+  function values(record) { return Object.fromEntries((record.fields||[]).map(field=>[field.key,field.value])); }
+  function make(section,id,input,meta={}) {
+    const fields=(schemas[section]||[]).map(field=>Object.assign({},field,{value:String(input[field.key]??'')}));
+    return Object.assign({id,section,title:String(input.title||input.name||section),status:'published',order:0,publishAt:'',expiresAt:'',repeatable:!['team','contact','course-settings','pages'].includes(section),fields},meta);
+  }
+  function today(now=new Date()) {
+    const parts=new Intl.DateTimeFormat('en-US',{timeZone:ZONE,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date(now));
+    const get=type=>parts.find(p=>p.type===type).value; return get('year')+'-'+get('month')+'-'+get('day');
+  }
+  function day(value) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value||'')) return NaN;
+    const [y,m,d]=value.split('-').map(Number), date=new Date(Date.UTC(y,m-1,d));
+    return date.toISOString().slice(0,10)===value?date.getTime()/86400000:NaN;
+  }
+  function eventState(record,now=new Date()) {
+    const data=values(record), end=day(data.endDate), current=day(today(now));
+    if (!Number.isFinite(end)) return 'pending';
+    const elapsed=current-end;
+    return elapsed>=14?'recent':elapsed>0?'finished':'upcoming';
+  }
+  function isLive(record,now=Date.now()) {
+    return record.status==='published'&&(!record.publishAt||Date.parse(record.publishAt)<=Number(new Date(now)))&&(!record.expiresAt||Date.parse(record.expiresAt)>Number(new Date(now)));
+  }
+  function safeUrl(value,image=false) {
+    if (!value) return '';
+    if (typeof value!=='string'||/[\u0000-\u0020<>\\]/.test(value.replace(/ /g,''))||value.trim()!==value) return '';
+    if (/^https:\/\/[^\s<>]+$/i.test(value)) return value;
+    if (!image&&/^(mailto:|tel:)[^\s<>]+$/i.test(value)) return value;
+    if (!/^[a-z][a-z0-9+.-]*:/i.test(value)&&!value.startsWith('//')&&!value.split('/').includes('..')&&!/[<>\\\u0000-\u001f]/.test(value)) return value;
+    return '';
+  }
+  function validate(record) {
+    if (!record||!/^[a-zA-Z0-9_-]{1,100}$/.test(record.id||'')) throw new Error('ID no válido.');
+    if (!['published','draft','hidden'].includes(record.status)) throw new Error('Estado no válido.');
+    const schema=schemas[record.section];
+    if (!schema&&record.section!=='pages') throw new Error('Sección no válida.');
+    const data=values(record);
+    for (const field of schema||record.fields) {
+      const value=data[field.key];
+      if (typeof value!=='string'||value.length>6000) throw new Error('Campo no válido: '+field.label);
+      if (record.status==='published'&&field.required&&!value.trim()) throw new Error('Completa '+field.label+' en '+record.title+'.');
+      if (field.choices&&!field.choices.includes(value)) throw new Error('Tipo no válido: '+value);
+      if (['image','url'].includes(field.type)&&value&&!safeUrl(value,field.type==='image')) throw new Error('Enlace no válido: '+field.label);
+      if (field.type==='date'&&value&&!Number.isFinite(day(value))) throw new Error('Fecha no válida: '+field.label);
+      if (field.type==='number'&&(!Number.isFinite(Number(value))||Number(value)<field.min||Number(value)>field.max)) throw new Error('El porcentaje debe estar entre 0 y 100.');
+    }
+    if (record.section==='events'&&data.startDate&&data.endDate&&data.endDate<data.startDate) throw new Error('La fecha de término no puede ser anterior al inicio.');
+    for(const key of ['publishAt','expiresAt'])if(record[key]&&!Number.isFinite(Date.parse(record[key])))throw new Error('Fecha de programación no válida.');
+    if(record.publishAt&&record.expiresAt&&Date.parse(record.expiresAt)<=Date.parse(record.publishAt))throw new Error('El retiro debe ser posterior a la publicación.');
+    if(JSON.stringify(record).length>45000)throw new Error('La publicación tiene demasiado texto.');
+    return record;
+  }
+  function published(records,now=new Date()) {
+    const ids=new Set();
+    records.forEach(record=>{validate(record);if(ids.has(record.id))throw new Error('ID duplicado: '+record.id);ids.add(record.id);});
+    for(const id of ['presidencia','vicepresidencia','secretaria','tesoreria','rh','proyectos','comunicacion','rrpp','contact','course-settings'])if(!ids.has(id))throw new Error('Falta el registro fijo '+id+'. Conserva los IDs de mesa directiva y configuración.');
+    return {version:2,generatedAt:new Date(now).toISOString(),records:records.filter(record=>record.status==='published').map(record=>record.section==='events'?Object.assign({},record,{eventState:eventState(record,now)}):record)};
+  }
+  function events(records,now=new Date()) {
+    const list=records.filter(r=>r.section==='events'&&isLive(r,now));
+    const recent=list.filter(r=>eventState(r,now)==='recent').sort((a,b)=>values(b).endDate.localeCompare(values(a).endDate)||a.id.localeCompare(b.id));
+    return {upcoming:list.filter(r=>eventState(r,now)!=='recent').sort((a,b)=>values(a).startDate.localeCompare(values(b).startDate)||a.order-b.order),recent:recent.slice(0,6),archive:recent.slice(6)};
+  }
+  function fromTable(table,rows) {
+    return rows.slice(1).filter(row=>row[0]).map((row,i)=>{
+      const obj={};table.columns.forEach(([key],col)=>obj[key]=row[col]??'');
+      const status=obj.status==='Borrador'?'draft':obj.status==='Oculto'||obj.visible===false?'hidden':'published';
+      return make(table.section,String(obj.id),obj,{status,order:obj.order===''?i:Number(obj.order),publishAt:String(obj.publishAt||''),expiresAt:String(obj.expiresAt||'')});
+    });
+  }
+  function toTable(table,records) {
+    const rows=[table.columns.map(c=>c[1]),...records.filter(r=>r.section===table.section).sort((a,b)=>a.order-b.order).map(record=>{
+      const data=Object.assign(values(record),{id:record.id,visible:record.status==='published',order:record.order,status:{published:'Publicado',draft:'Borrador',hidden:'Oculto'}[record.status],publishAt:record.publishAt||'',expiresAt:record.expiresAt||''});
+      return table.columns.map(([key])=>key==='progress'?Number(data[key]||0):data[key]??'');
+    })];
+    if(table.section==='courses'){
+      const settings=records.find(r=>r.id==='course-settings');
+      if(settings){const data=values(settings);if(rows.length===1)rows.push(table.columns.map(()=>''));for(const [key,value]of [['courseProjectTitle',data.projectTitle],['courseMessage',data.message],['courseNextDate',data.nextDate]])rows[1][table.columns.findIndex(c=>c[0]===key)]=value||'';}
+    }
+    return rows;
+  }
+  return {EMAIL,ZONE,schemas,tables,make,values,today,day,eventState,isLive,safeUrl,validate,published,events,fromTable,toTable};
+})();
+if (typeof module !== 'undefined' && module.exports) module.exports=SOSBI_MODEL;
+
+</script><!-- MODEL END -->
 <script>
 (function(){
   'use strict';
   const $=id=>document.getElementById(id), clone=value=>JSON.parse(JSON.stringify(value));
-  const labels={announcements:'Anuncios del inicio',events:'Eventos próximos','past-events':'Eventos recientes',projects:'Proyectos en desarrollo',programs:'Programas activos',launches:'Próximos lanzamientos',courses:'Cursos',team:'Mesa directiva y coordinaciones',contact:'Contacto',pages:'Otras secciones de la página'};
-  const actions={save:'Guardar o publicar',delete:'Eliminar',reorder:'Reordenar','restore-all':'Restaurar sitio','restore-record':'Restaurar publicación','restore-section':'Restaurar sección'};
+  const M=SOSBI_MODEL;
+  const labels={announcements:'Anuncios',events:'Eventos',projects:'Proyectos en desarrollo',programs:'Programas activos',launches:'Próximos lanzamientos',courses:'Cursos',team:'Mesa directiva y coordinaciones',contact:'Contacto','course-settings':'Próxima edición de cursos',pages:'Otras secciones de la página'};
+  const actions={save:'Guardar cambios en borrador',publish:'Publicar versión',delete:'Eliminar del borrador',reorder:'Reordenar','restore-all':'Restaurar sitio en borrador','restore-record':'Restaurar publicación en borrador','restore-section':'Restaurar sección en borrador','event-lifecycle':'Revisión diaria de eventos'};
   const remote=!!(window.google&&google.script&&google.script.run);
-  let state, current, editing=false, busy=false, uploading=0, restoreVersion, seed;
+  let state, current, editing=false, busy=false, uploading=0, restoreVersion, seed, previewState=null, formDirty=false;
+  const demoHash=records=>{let hash=2166136261;for(const c of JSON.stringify(records))hash=Math.imul(hash^c.charCodeAt(0),16777619);return (hash>>>0).toString(16);};
   function message(text,error=false){$('message').textContent=text;$('message').classList.toggle('error',error);}
   function option(value,label){const o=document.createElement('option');o.value=value;o.textContent=label;return o;}
   function sectionOptions(select,all){select.replaceChildren();if(all)select.appendChild(option('','Todas las secciones'));Object.entries(labels).forEach(([v,l])=>select.appendChild(option(v,l)));}
@@ -41,14 +160,15 @@
   async function demoApi(method,payload){
     if(method==='getBootstrap'){
       if(!seed)seed=await fetch('../data/site-content.json').then(r=>{if(!r.ok)throw new Error('Abre esta vista con el servidor local indicado en las instrucciones.');return r.json();});
-      let stored;try{stored=JSON.parse(localStorage.getItem('sosbi-cms-demo')||'null');}catch(_){}
-      return stored||{records:clone(seed.records),templates:clone(seed.records),revision:1,actor:'Vista de prueba',history:[],siteUrl:'../'};
+      let stored;try{stored=JSON.parse(localStorage.getItem('sosbi-cms-demo-v2')||'null');}catch(_){}
+      return stored||{records:clone(seed.records),templates:clone(seed.records),draftHash:demoHash(seed.records),revision:1,actor:'Vista de prueba',history:[],publishedVersion:1,publishedRecords:clone(seed.records),publishedContent:M.published(seed.records),siteUrl:'../'};
     }
     const saved=await demoApi('getBootstrap');
     if(method==='getVersionRecords')return saved.history.find(h=>h.version===payload)?.snapshot||[];
-    if(payload.revision!==saved.revision)throw new Error('El contenido cambió. Actualiza el panel.');
-    const before=clone(saved.records),a=payload.action;
-    if(a==='save'){const i=saved.records.findIndex(r=>r.id===payload.record.id);if(i<0)saved.records.push(clone(payload.record));else saved.records[i]=clone(payload.record);}
+    if(payload.revision!==saved.revision||payload.draftHash!==saved.draftHash)throw new Error('El borrador cambió. Actualiza el panel.');
+    if(method==='previewPublication')return {content:M.published(saved.records),revision:saved.revision,previewHash:saved.draftHash};
+    const before=clone(saved.records),a=method==='publishChanges'?'publish':payload.action;
+    if(a==='save'){M.validate(payload.record);const i=saved.records.findIndex(r=>r.id===payload.record.id);if(i<0)saved.records.push(clone(payload.record));else saved.records[i]=clone(payload.record);}
     if(a==='delete')saved.records=saved.records.filter(r=>r.id!==payload.id);
     if(a==='reorder')payload.ids.forEach((id,i)=>saved.records.find(r=>r.id===id).order=i);
     if(a.startsWith('restore-')){
@@ -57,8 +177,11 @@
       if(a==='restore-section')saved.records=saved.records.filter(r=>r.section!==payload.section).concat(clone(old.snapshot.filter(r=>r.section===payload.section)));
       if(a==='restore-record'){const r=old.snapshot.find(r=>r.id===payload.id);if(!r)throw new Error('La publicación no existía en esa versión.');saved.records=saved.records.filter(r=>r.id!==payload.id).concat([clone(r)]);}
     }
-    saved.history.unshift({version:saved.revision,at:new Date().toISOString(),actor:saved.actor,action:a,reference:payload.id||payload.record?.id||payload.section||'sitio',snapshot:before});saved.revision++;
-    localStorage.setItem('sosbi-cms-demo',JSON.stringify(saved));return saved;
+    if(a==='publish'&&payload.previewHash!==saved.draftHash)throw new Error('Revisa la vista previa antes de publicar.');
+    saved.history.unshift({version:saved.revision,at:new Date().toISOString(),actor:saved.actor,action:a,reference:payload.id||payload.record?.id||payload.section||'sitio',snapshot:a==='publish'?clone(saved.publishedRecords):before});saved.revision++;
+    if(a==='publish'){saved.publishedContent=M.published(saved.records);saved.publishedRecords=clone(saved.records);saved.publishedVersion++;}
+    saved.draftHash=demoHash(saved.records);
+    localStorage.setItem('sosbi-cms-demo-v2',JSON.stringify(saved));return saved;
   }
   function localDate(value){if(!value)return '';const d=new Date(value);return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,16);}
   function isSafeUrl(value){try{const u=new URL(value,location.href);return ['https:','http:','data:'].includes(u.protocol)&&(!value.startsWith('data:')||/^data:image\/(png|jpeg|webp|gif);base64,/.test(value));}catch(_){return false;}}
@@ -77,9 +200,12 @@
     $('fields').replaceChildren();
     current.fields.forEach((field,i)=>{
       const wrap=document.createElement('div'),label=document.createElement('label');label.htmlFor='field-'+i;label.textContent=field.label+(current.fields.filter(f=>f.label===field.label).length>1?' '+(current.fields.filter((f,j)=>j<=i&&f.label===field.label).length):'');wrap.appendChild(label);
-      const input=document.createElement(field.type==='textarea'?'textarea':'input');input.id='field-'+i;input.value=field.value;input.maxLength=6000;
-      if(field.type==='email')input.type='email';
-      input.addEventListener('input',()=>{field.value=input.value;preview();});
+      const input=document.createElement(field.type==='textarea'?'textarea':field.type==='select'?'select':'input');input.id='field-'+i;input.maxLength=6000;
+      if(field.choices)field.choices.forEach(value=>input.appendChild(option(value,value)));
+      if(['email','date','number'].includes(field.type))input.type=field.type;
+      if(field.min!==undefined)input.min=field.min;if(field.max!==undefined)input.max=field.max;
+      input.value=field.value;
+      input.addEventListener('input',()=>{field.value=input.value;formDirty=true;previewState=null;setBusy(busy);preview();});
       if(field.type==='image'){
         input.type='hidden';wrap.appendChild(input);
         const file=document.createElement('input');file.type='file';file.id='upload-'+i;label.htmlFor=file.id;file.accept='image/jpeg,image/png,image/webp,image/gif';
@@ -91,12 +217,12 @@
           try{
             const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(selected);});
             const result=remote?await api('uploadImage',{name:selected.name,type:selected.type,base64:data.split(',')[1]}):{url:data};
-            field.value=result.url;input.value=field.value;hint.textContent='Imagen lista: '+selected.name;preview();
+            field.value=result.url;input.value=field.value;formDirty=true;previewState=null;hint.textContent='Imagen lista: '+selected.name;preview();
           }catch(e){message('No se pudo subir la imagen: '+e.message,true);hint.textContent='Se conserva la imagen anterior.';}finally{uploading--;setBusy(busy);}
         });wrap.append(file,hint);
       }else wrap.appendChild(input);
       $('fields').appendChild(wrap);
-    });preview();
+    });$('title-wrap').hidden=current.section!=='pages';preview();
   }
   function newRecord(){
     const templates=(state.templates||state.records).filter(r=>r.section===$('section').value);
@@ -108,21 +234,22 @@
     const source=state.records.find(r=>r.id===$('template').value)||(state.templates||[]).find(r=>r.id===$('template').value);if(!source)return;
     if(!source.repeatable){edit(source.id);return;}
     current=clone(source);current.templateId=source.templateId||source.id;current.id='post-'+(window.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));current.title='';current.status='draft';current.publishAt='';current.expiresAt='';current.order=Math.max(-1,...state.records.filter(r=>r.section===source.section).map(r=>r.order))+1;
-    editing=false;$('editor-heading').textContent='Nueva publicación';$('title').value='';$('publish-at').value='';$('expires-at').value='';$('section').disabled=false;$('template').disabled=false;drawFields();
+    editing=false;formDirty=false;$('editor-heading').textContent='Nueva publicación';$('title').value='';$('publish-at').value='';$('expires-at').value='';$('section').disabled=false;$('template').disabled=false;drawFields();
   }
   function edit(id){
-    const record=state.records.find(r=>r.id===id);if(!record)return;current=clone(record);editing=true;
+    const record=state.records.find(r=>r.id===id);if(!record)return;current=clone(record);editing=true;formDirty=false;
     $('section').value=record.section;$('section').disabled=false;$('template').replaceChildren(...(state.templates||state.records).filter(r=>r.section===record.section).map(r=>option(r.id,r.title)));$('template').value=record.templateId||record.id;$('template').disabled=false;
     $('editor-heading').textContent='Editar contenido';$('title').value=record.title;$('publish-at').value=localDate(record.publishAt);$('expires-at').value=localDate(record.expiresAt);drawFields();tab('publish');
   }
-  function setBusy(value){busy=value;document.querySelectorAll('button, #editor input, #editor textarea, #editor select').forEach(b=>b.disabled=busy||uploading>0);}
+  function setBusy(value){busy=value;document.querySelectorAll('button, #editor input, #editor textarea, #editor select').forEach(b=>b.disabled=busy||uploading>0);$('publish-all').disabled=busy||uploading>0||formDirty||!previewState||previewState.previewHash!==state?.draftHash;$('save-draft').disabled=busy||uploading>0||['contact','course-settings'].includes(current?.section);}
   async function change(payload){
     if(busy||uploading)return false;setBusy(true);message('Guardando cambios…');
-    try{state=await api('mutate',Object.assign({revision:state.revision},payload));drawList();drawHistory();message('Cambios guardados.');return true;}catch(e){message(e.message||String(e),true);return false;}finally{setBusy(false);}
+    try{state=await api('mutate',Object.assign({revision:state.revision,draftHash:state.draftHash},payload));previewState=null;formDirty=false;drawList();drawHistory();message('Cambios guardados en el borrador. Revisa la vista previa y pulsa Publicar cambios para aplicarlos.');return true;}catch(e){message(e.message||String(e),true);return false;}finally{setBusy(false);}
   }
   async function save(status){
     if(!$('editor').reportValidity()||!current||uploading)return;
-    const r=clone(current);r.title=$('title').value.trim();r.status=status;r.publishAt=$('publish-at').value?new Date($('publish-at').value).toISOString():'';r.expiresAt=$('expires-at').value?new Date($('expires-at').value).toISOString():'';
+    const r=clone(current),values=M.values(r);r.title=(values.title||values.name||$('title').value||current.title).trim();r.status=status;r.publishAt=$('publish-at').value?new Date($('publish-at').value).toISOString():'';r.expiresAt=$('expires-at').value?new Date($('expires-at').value).toISOString():'';
+    try{M.validate(r);}catch(e){message(e.message,true);return;}
     if(r.publishAt&&r.expiresAt&&r.expiresAt<=r.publishAt){message('La fecha de retiro debe ser posterior a la de publicación.',true);return;}
     if(await change({action:'save',record:r})){current=clone(state.records.find(item=>item.id===r.id));editing=true;tab('list');}
   }
@@ -133,9 +260,9 @@
     if(!records.length){$('publications').textContent='No hay publicaciones con estos filtros.';return;}
     records.forEach(r=>{
       const row=document.createElement('article');row.className='item';const info=document.createElement('div'),title=document.createElement('h3');title.textContent=r.title;
-      const badge=document.createElement('span');badge.className='badge';badge.textContent=r.status==='draft'?'Borrador':r.status==='hidden'?'Oculta':r.publishAt&&Date.parse(r.publishAt)>Date.now()?'Programada':r.expiresAt&&Date.parse(r.expiresAt)<=Date.now()?'Retirada':'Publicada';
-      const small=document.createElement('div');small.className='hint';small.textContent=labels[r.section];info.append(title,badge,small);
-      const tools=document.createElement('div');tools.className='tools';tools.append(button('Editar',()=>edit(r.id)),button(r.status==='hidden'?'Mostrar':'Ocultar',()=>change({action:'save',record:Object.assign(clone(r),{status:r.status==='hidden'?'published':'hidden'})})));
+      const badge=document.createElement('span');badge.className='badge';badge.textContent=r.status==='draft'?'Sin incluir':r.status==='hidden'?'Oculta':r.publishAt&&Date.parse(r.publishAt)>Date.now()?'Programada':'Visible al publicar';
+      const small=document.createElement('div');small.className='hint';small.textContent=labels[r.section]+(r.section==='events'?' · '+({upcoming:'Próximo',finished:'Finalizado · dentro de 14 días',recent:'Reciente',pending:'Fecha pendiente'}[M.eventState(r)]):'');info.append(title,badge,small);
+      const tools=document.createElement('div');tools.className='tools';tools.append(button('Editar',()=>edit(r.id)));if(!['contact','course-settings'].includes(r.section))tools.append(button(r.status==='hidden'?'Mostrar':'Ocultar',()=>change({action:'save',record:Object.assign(clone(r),{status:r.status==='hidden'?'published':'hidden'})})));
       if(r.repeatable){for(const [label,dir]of [['↑',-1],['↓',1]]){const move=button(label,()=>reorder(r,dir));move.setAttribute('aria-label',(dir<0?'Subir ':'Bajar ')+r.title);tools.appendChild(move);}tools.appendChild(button('Eliminar',()=>{if(confirm('¿Eliminar esta publicación? Podrás recuperarla desde el historial.'))change({action:'delete',id:r.id});},'danger'));}
       row.append(info,tools);$('publications').appendChild(row);
     });
@@ -157,11 +284,24 @@
     }catch(e){message(e.message,true);}
   }
   function restoreScope(){$('restore-section-wrap').hidden=$('restore-scope').value!=='restore-section';$('restore-record-wrap').hidden=$('restore-scope').value!=='restore-record';}
-  async function load(){setBusy(true);try{state=await api('getBootstrap');$('account').textContent=state.actor;$('demo').hidden=remote;drawList();drawHistory();newRecord();message('Contenido listo para editar.');}catch(e){message(e.message||String(e),true);}finally{setBusy(false);}}
+  async function load(){setBusy(true);try{state=await api('getBootstrap');previewState=null;formDirty=false;$('account').textContent=state.actor;$('demo').hidden=remote;$('published-version').textContent='Versión pública '+state.publishedVersion;drawList();drawHistory();newRecord();message('Contenido listo para editar. Los cambios se publican después de revisar la vista previa.');}catch(e){message(e.message||String(e),true);}finally{setBusy(false);}}
+  async function reviewPublication(){
+    if(formDirty){message('Guarda o cancela los cambios del formulario antes de revisar la versión completa.',true);return;}
+    setBusy(true);try{previewState=await api('previewPublication',{revision:state.revision,draftHash:state.draftHash});$('site-preview-dialog').showModal();loadPreviewPage();message('Vista previa preparada. Revisa las páginas antes de publicar.');}catch(e){message(e.message,true);}finally{setBusy(false);}
+  }
+  function loadPreviewPage(){const url=new URL($('preview-page').value,new URL(state.siteUrl,location.href));url.searchParams.set('sosbi-preview','1');$('site-preview-frame').src=url.href;}
+  function sendPreview(){if(previewState)$('site-preview-frame').contentWindow.postMessage({type:'sosbi:preview',content:previewState.content},new URL(state.siteUrl,location.href).origin);}
+  async function publishPublication(){
+    if(!previewState||formDirty)return;setBusy(true);
+    try{state=await api('publishChanges',{revision:state.revision,draftHash:state.draftHash,previewHash:previewState.previewHash});previewState=null;$('published-version').textContent='Versión pública '+state.publishedVersion;drawList();drawHistory();message(remote?'Versión publicada. La página recibirá los cambios en menos de un minuto.':'Versión publicada solo en la simulación; la página real no cambió.');}catch(e){message(e.message,true);}finally{setBusy(false);}
+  }
   document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>tab(b.dataset.tab)));
   document.querySelector('nav').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();const tabs=[...document.querySelectorAll('[data-tab]')],i=tabs.indexOf(document.activeElement),n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];tab(n.dataset.tab);n.focus();});
   sectionOptions($('section'),false);sectionOptions($('filter-section'),true);
-  $('section').addEventListener('change',newRecord);$('template').addEventListener('change',fromTemplate);$('title').addEventListener('input',preview);
+  $('section').addEventListener('change',newRecord);$('template').addEventListener('change',fromTemplate);$('title').addEventListener('input',()=>{formDirty=true;previewState=null;preview();setBusy(busy);});
+  for(const id of ['publish-at','expires-at'])$(id).addEventListener('input',()=>{formDirty=true;previewState=null;setBusy(busy);});
+  $('preview-site').addEventListener('click',reviewPublication);$('publish-all').addEventListener('click',publishPublication);$('close-site-preview').addEventListener('click',()=>$('site-preview-dialog').close());$('preview-page').addEventListener('change',loadPreviewPage);$('site-preview-frame').addEventListener('load',sendPreview);
+  window.addEventListener('message',e=>{if(e.source===$('site-preview-frame').contentWindow&&e.data?.type==='sosbi:ready')sendPreview();});
   $('editor').addEventListener('submit',e=>{e.preventDefault();save('published');});$('save-draft').addEventListener('click',()=>save('draft'));
   $('cancel-edit').addEventListener('click',()=>{newRecord();tab('list');});$('filter-section').addEventListener('change',drawList);$('search').addEventListener('input',drawList);$('reload').addEventListener('click',load);
   $('restore-scope').addEventListener('change',restoreScope);$('close-restore').addEventListener('click',()=>$('restore-dialog').close());
