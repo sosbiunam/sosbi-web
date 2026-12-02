@@ -18,8 +18,10 @@ function instalarSOSBI() {
   const owner = Session.getEffectiveUser().getEmail().toLowerCase();
   if (!owner) throw new Error('No se pudo identificar la cuenta de instalación.');
   const seed = JSON.parse(HtmlService.createHtmlOutputFromFile('Seed').getContent());
-  const content = book.getSheetByName('Contenido') || book.insertSheet('Contenido');
-  const history = book.getSheetByName('Historial') || book.insertSheet('Historial');
+  const contentName = book.getSheetByName('Contenido') ? 'Contenido CMS' : 'Contenido';
+  const historyName = book.getSheetByName('Historial') ? 'Historial CMS' : 'Historial';
+  const content = book.getSheetByName(contentName) || book.insertSheet(contentName);
+  const history = book.getSheetByName(historyName) || book.insertSheet(historyName);
   if (content.getLastRow() > 0 || history.getLastRow() > 0) throw new Error('Las hojas Contenido/Historial ya tienen datos. Usa una hoja nueva para conservarlos.');
   const folder = DriveApp.createFolder('SOSBI · Imágenes y versiones');
   content.getRange(1,1,1,3).setValues([SOSBI_HEADERS_]);
@@ -28,7 +30,7 @@ function instalarSOSBI() {
   content.setFrozenRows(1); history.setFrozenRows(1);
   content.getRange('A1:C1').setBackground('#17375F').setFontColor('#ffffff').setFontWeight('bold');
   history.getRange('A1:F1').setBackground('#17375F').setFontColor('#ffffff').setFontWeight('bold');
-  props.setProperties({SOSBI_SPREADSHEET_ID:book.getId(),SOSBI_FOLDER_ID:folder.getId(),SOSBI_EDITORS:owner,SOSBI_REVISION:'1'});
+  props.setProperties({SOSBI_SPREADSHEET_ID:book.getId(),SOSBI_FOLDER_ID:folder.getId(),SOSBI_EDITORS:owner,SOSBI_REVISION:'1',SOSBI_CONTENT_SHEET:contentName,SOSBI_HISTORY_SHEET:historyName});
   onOpen();
   return {spreadsheetUrl:book.getUrl(),folderUrl:folder.getUrl(),installed:true};
 }
@@ -134,13 +136,15 @@ function book_() {
   return SpreadsheetApp.openById(id);
 }
 function folder_() { return DriveApp.getFolderById(PropertiesService.getScriptProperties().getProperty('SOSBI_FOLDER_ID')); }
+function contentSheet_() { return book_().getSheetByName(PropertiesService.getScriptProperties().getProperty('SOSBI_CONTENT_SHEET') || 'Contenido'); }
+function historySheet_() { return book_().getSheetByName(PropertiesService.getScriptProperties().getProperty('SOSBI_HISTORY_SHEET') || 'Historial'); }
 function readState_() {
-  const sheet=book_().getSheetByName('Contenido');
+  const sheet=contentSheet_();
   const rows=sheet.getLastRow()>1?sheet.getRange(2,1,sheet.getLastRow()-1,3).getValues():[];
   return {records:rows.filter(row=>row[0]).map(row=>JSON.parse(row[2])),revision:Number(PropertiesService.getScriptProperties().getProperty('SOSBI_REVISION') || 1)};
 }
 function writeState_(records,revision) {
-  const sheet=book_().getSheetByName('Contenido');
+  const sheet=contentSheet_();
   const oldCount=Math.max(0,sheet.getLastRow()-1);
   if (records.length) sheet.getRange(2,1,records.length,3).setValues(records.map(r=>[r.id,r.section,JSON.stringify(r)]));
   if (oldCount>records.length) sheet.getRange(records.length+2,1,oldCount-records.length,3).clearContent();
@@ -150,15 +154,15 @@ function writeState_(records,revision) {
 function snapshot_(state,actor,action,reference) {
   const file=folder_().createFile('version-'+state.revision+'-'+Date.now()+'.json',JSON.stringify(state),MimeType.PLAIN_TEXT);
   // Version files remain private. Only selected uploaded images are shared publicly.
-  book_().getSheetByName('Historial').appendRow([state.revision,new Date().toISOString(),actor,action,reference,file.getId()]);
+  historySheet_().appendRow([state.revision,new Date().toISOString(),actor,action,reference,file.getId()]);
 }
 function history_() {
-  const sheet=book_().getSheetByName('Historial'), count=sheet.getLastRow()-1;
+  const sheet=historySheet_(), count=sheet.getLastRow()-1;
   if (count<1) return [];
   return sheet.getRange(Math.max(2,count-99+1),1,Math.min(100,count),5).getValues().reverse().map(row=>({version:Number(row[0]),at:String(row[1]),actor:row[2],action:row[3],reference:row[4]}));
 }
 function loadSnapshot_(version) {
-  const sheet=book_().getSheetByName('Historial'),count=sheet.getLastRow()-1;
+  const sheet=historySheet_(),count=sheet.getLastRow()-1;
   const row=count>0?sheet.getRange(2,1,count,6).getValues().find(row=>Number(row[0])===Number(version)):null;
   if (!row) throw new Error('No se encontró la versión.');
   return JSON.parse(DriveApp.getFileById(row[5]).getBlob().getDataAsString('UTF-8'));
