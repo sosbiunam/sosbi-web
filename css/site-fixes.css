@@ -1,0 +1,70 @@
+/* Shared corrections; the original layout and coordination colors are preserved. */
+html { overflow-x: clip !important; scroll-behavior: smooth; }
+body, main { overflow: visible !important; width: 100%; }
+main { isolation: isolate; }
+.navbar { top: 0; }
+.navbar-brand { min-width: 0 !important; margin-right: 18px !important; }
+.navbar-toggler-icon { filter: none !important; }
+.navbar-toggler:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid #F2CC60; outline-offset: 4px; }
+.hero-section, .hero-short { margin-bottom: 0 !important; }
+.hero-short { padding-top: 90px !important; padding-bottom: 110px !important; min-height: 380px !important; }
+.section-wave { display: block; width: 100%; height: clamp(48px, 9vw, 140px); }
+.hero-wave-container { bottom: -1px; }
+.hero-wave-container svg { height: clamp(65px, 14vw, 200px); }
+.hero-section > svg { bottom: -1px !important; }
+.site-footer > svg { display: block; width: 100%; }
+.skip-link { position: fixed; top: -100px; left: 12px; background: #fff; color: #17375F; padding: 12px; z-index: 1000; }
+.skip-link:focus { top: 12px; }
+.reveal { opacity: 1; transform: none; }
+.js-reveal .reveal:not(.active) { opacity: 0; }
+.js-reveal .reveal.active { opacity: 1; transform: none; }
+.carousel-overflow { touch-action: pan-y; }
+#annCarouselTrack { gap: 16px !important; }
+#annCarouselTrack .carousel-slide { width: calc((100% - 32px) / 3) !important; }
+.ann-card { height: 100%; }
+.ann-card-text { overflow-wrap: anywhere; }
+.upcoming-event-card { height: auto !important; min-height: 450px; }
+.upcoming-event-content { height: auto !important; }
+.event-text-scroll { overflow: visible !important; flex-grow: 1; padding-right: 0 !important; }
+[data-cms-list]:empty::after { content: 'Próximamente compartiremos novedades.'; display: block; padding: 24px; color: #555; }
+.cms-empty { padding: 24px; color: #555; }
+.cms-hidden { display: none !important; }
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-expand-xl .navbar-toggler { display: block; }
+  .navbar-expand-xl .navbar-collapse { display: none !important; }
+  .navbar-expand-xl .navbar-collapse.show { display: block !important; flex-basis: 100%; }
+  .navbar-expand-xl .navbar-nav { flex-direction: column !important; align-items: stretch !important; }
+  .navbar .dropdown-menu { position: static !important; display: block !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; transform: none !important; background: transparent; box-shadow: none; }
+  .navbar .dropdown-item { color: white; }
+}
+@media (min-width: 1200px) {
+  .navbar-nav .dropdown-menu.show, .navbar-nav .dropdown:focus-within > .dropdown-menu { visibility: visible; opacity: 1; pointer-events: auto; }
+  .navbar-nav .nav-link { padding-left: 9px !important; padding-right: 9px !important; }
+}
+@media (max-width: 1199.98px) {
+  .navbar > .container { flex-wrap: wrap; }
+  .navbar-collapse { max-height: calc(100dvh - 85px); overflow-y: auto; overscroll-behavior: contain; }
+  .navbar-nav { align-items: stretch !important; padding-top: 12px; }
+  .navbar .dropdown-menu { margin: 0 !important; }
+  .hero-section { min-height: auto !important; }
+}
+@media (max-width: 991.98px) {
+  #annCarouselTrack .carousel-slide { width: calc((100% - 16px) / 2) !important; }
+  .hero-section { background-attachment: scroll !important; }
+  .hero-short { padding-top: 65px !important; padding-bottom: 85px !important; min-height: 300px !important; }
+  .upcoming-event-img-col { height: 280px !important; }
+  .upcoming-event-content { padding: 28px 24px !important; }
+}
+@media (max-width: 767.98px) {
+  .container > .row.g-5 { --bs-gutter-x: 1.5rem; }
+  #annCarouselTrack .carousel-slide { width: 100% !important; }
+  .hero-wave-container.d-none { display: block !important; }
+  .hero-stats { flex-wrap: wrap; gap: 20px; }
+  .activity-badge { right: 16px; }
+  .carousel-control-prev, .carousel-control-next { margin-left: 0 !important; margin-right: 0 !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .reveal { opacity: 1 !important; transform: none !important; }
+}

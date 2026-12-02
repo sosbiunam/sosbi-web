@@ -10,7 +10,7 @@
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@800;900&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Montserrat:wght@800;900&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
         
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <link href="css/bootstrap-icons.css" rel="stylesheet">
@@ -159,17 +159,19 @@
             .bg-dorado { background-color: var(--main-dorado) !important; border: none !important; }
             .bg-dorado:hover { background-color: #8c6910 !important; }
         </style>
-    </head>
+    
+<link href="css/site-fixes.css" rel="stylesheet">
+</head>
     
     <body>
-        <main>
-            <nav class="navbar navbar-expand-lg sticky-top shadow-lg">                
+<a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+<nav class="navbar navbar-expand-xl sticky-top shadow-lg">                
                 <div class="container">
                     <a class="navbar-brand" href="index.html">
                         <img src="images/logo.webp" alt="SOSBI Logo" class="navbar-logo-img">
                         <span class="navbar-brand-text">SOSBI <small>UNAM</small></span>
                     </a>
-                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir o cerrar menú">
                         <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
                     </button>
                     <div class="collapse navbar-collapse" id="navbarNav">
@@ -193,18 +195,20 @@
                     </div>
                 </div>
             </nav>
+        <main id="contenido-principal">
+            
 
-            <section class="hero-section hero-short hero-proyectos d-flex justify-content-center align-items-center">
+            <section class="hero-section hero-short hero-proyectos d-flex justify-content-center align-items-center" data-cms-id="proyectos-actuales-section-1">
                 <div class="container position-relative">
                     <div class="row align-items-center">
                         <div class="col-12 text-center reveal reveal-down">
-                            <h1 class="text-white mb-4" style="font-family: var(--font-display); font-weight: 900;">Proyectos y Programas</h1>
-                            <p class="fs-5" style="color: #ffffff !important; opacity: 0.95;">Descubre cómo estamos aplicando la ingeniería para transformar la educación y la salud.</p>
+                            <h1 class="text-white mb-4" style="font-family: var(--font-display); font-weight: 900;"><span data-cms-field="text0">Proyectos y Programas</span></h1>
+                            <p class="fs-5" style="color: #ffffff !important; opacity: 0.95;"><span data-cms-field="text1">Descubre cómo estamos aplicando la ingeniería para transformar la educación y la salud.</span></p>
                         </div>
                     </div>
                 </div>
                 
-                <svg viewBox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" style="position: absolute; bottom: -1px; left: 0; width: 100%; z-index: 10; transform: rotate(180deg); pointer-events: none;">
+                <svg viewbox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" style="position: absolute; bottom: -1px; left: 0; width: 100%; z-index: 10; transform: rotate(180deg); pointer-events: none;" aria-hidden="true" focusable="false" preserveAspectRatio="none" class="section-wave">
                     <path fill="#f8f9fa" d="M 0 114 C 118.5 114 118.5 167 237 167 L 237 167 L 237 0 L 0 0 Z"></path> 
                     <path fill="#f8f9fa" d="M 236 167 C 373 167 373 128 510 128 L 510 128 L 510 0 L 236 0 Z"></path> 
                     <path fill="#f8f9fa" d="M 509 128 C 607 128 607 153 705 153 L 705 153 L 705 0 L 509 0 Z"></path>
@@ -216,7 +220,7 @@
             </section>
 
             <section class="section-padding bg-light pb-5" style="padding-top: 80px;">
-                <div class="container">
+                <div class="container" data-cms-list="projects">
                     <div class="row mb-4 text-center reveal reveal-up">
                         <div class="col-12">
                             <p class="section-eyebrow">Ingeniería Aplicada</p>
@@ -224,29 +228,29 @@
                         </div>
                     </div>
 
-                    <div class="project-case-card reveal reveal-up delay-1" style="--project-color: var(--contrast-turquesa-claro);">
+                    <div class="project-case-card reveal reveal-up delay-1" style="--project-color: var(--contrast-turquesa-claro);" data-cms-id="projects-1" data-cms-item="projects">
                         <div class="project-img-col">
-                            <img src="images/braille.webp" alt="Regletas Braille 3D" onerror="this.src='images/logo.webp';">
+                            <img src="images/braille.webp" alt="Regletas Braille 3D" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src">
                         </div>
                         <div class="project-content-col">
                             <div class="d-flex flex-wrap gap-2 mb-3">
-                                <span class="project-tag" style="background: rgba(52,166,170,0.12); color: var(--contrast-turquesa-claro);">Impacto Social</span>
-                                <span class="project-tag" style="background: rgba(162, 122, 17, 0.12); color: var(--main-dorado);"><i class="bi bi-globe-americas me-1"></i>Alcance Internacional</span>
+                                <span class="project-tag" style="background: rgba(52,166,170,0.12); color: var(--contrast-turquesa-claro);"><span data-cms-field="text1">Impacto Social</span></span>
+                                <span class="project-tag" style="background: rgba(162, 122, 17, 0.12); color: var(--main-dorado);"><i class="bi bi-globe-americas me-1"></i><span data-cms-field="text2">Alcance Internacional</span></span>
                             </div>
                             
-                            <h4 class="mb-3" style="color: var(--main-azul-marino); font-family: var(--font-display); font-weight: 800;">Diseño e Impresión 3D: Regletas Braille</h4>
+                            <h4 class="mb-3" style="color: var(--main-azul-marino); font-family: var(--font-display); font-weight: 800;"><span data-cms-field="text3">Diseño e Impresión 3D: Regletas Braille</span></h4>
                             
                             <div class="info-block">
-                                <h6><i class="bi bi-lightbulb"></i> Contexto y Justificación</h6>
-                                <p>El acceso a herramientas educativas para personas con discapacidad visual suele ser costoso y limitado. Este proyecto busca democratizar la lectoescritura mediante el diseño, modelado y manufactura aditiva (impresión 3D) de regletas ergonómicas, resistentes y de bajo costo.</p>
+                                <h6><i class="bi bi-lightbulb"></i><span data-cms-field="text4"> Contexto y Justificación</span></h6>
+                                <p><span data-cms-field="text5">El acceso a herramientas educativas para personas con discapacidad visual suele ser costoso y limitado. Este proyecto busca democratizar la lectoescritura mediante el diseño, modelado y manufactura aditiva (impresión 3D) de regletas ergonómicas, resistentes y de bajo costo.</span></p>
                             </div>
 
                             <div class="progress-container mt-auto">
                                 <div class="progress-status d-flex justify-content-between">
-                                    <span>Avances del Proyecto</span>
-                                    <span>Investigación (20%)</span>
+                                    <span><span data-cms-field="text6">Avances del Proyecto</span></span>
+                                    <span><span data-cms-field="text7">Investigación (20%)</span></span>
                                 </div>
-                                <p class="text-muted small mb-2">Actualmente nos encontramos en una fase de investigación profunda de las necesidades específicas dentro de nuestra comunidad cercana y asociaciones locales. Estamos recopilando requerimientos de usuarios finales para asegurar que el diseño sea verdaderamente funcional y ergonómico. A la par, el proyecto ha trascendido fronteras, contando con <strong>miembros en el equipo provenientes de diversas universidades a nivel internacional</strong>, enriqueciendo el desarrollo tecnológico y social.</p>
+                                <p class="text-muted small mb-2"><span data-cms-field="text8">Actualmente nos encontramos en una fase de investigación profunda de las necesidades específicas dentro de nuestra comunidad cercana y asociaciones locales. Estamos recopilando requerimientos de usuarios finales para asegurar que el diseño sea verdaderamente funcional y ergonómico. A la par, el proyecto ha trascendido fronteras, contando con </span><strong><span data-cms-field="text10">miembros en el equipo provenientes de diversas universidades a nivel internacional</span></strong><span data-cms-field="text9">, enriqueciendo el desarrollo tecnológico y social.</span></p>
                                 <div class="progress mt-2">
                                     <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 20%; background-color: var(--contrast-turquesa-claro);" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
                                 </div>
@@ -254,33 +258,33 @@
                         </div>
                     </div>
 
-                    <div class="project-case-card reveal reveal-up delay-2" style="--project-color: var(--main-dorado);">
+                    <div class="project-case-card reveal reveal-up delay-2" style="--project-color: var(--main-dorado);" data-cms-id="projects-2" data-cms-item="projects">
                         <div class="project-content-col order-2 order-lg-1">
                             <div class="d-flex flex-wrap gap-2 mb-3">
-                                <span class="project-tag" style="background: rgba(162, 122, 17, 0.12); color: var(--main-dorado);">Innovación Médica</span>
-                                <span class="project-tag" style="background: rgba(23, 55, 95, 0.08); color: var(--main-azul-marino);">Hardware Educativo</span>
+                                <span class="project-tag" style="background: rgba(162, 122, 17, 0.12); color: var(--main-dorado);"><span data-cms-field="text0">Innovación Médica</span></span>
+                                <span class="project-tag" style="background: rgba(23, 55, 95, 0.08); color: var(--main-azul-marino);"><span data-cms-field="text1">Hardware Educativo</span></span>
                             </div>
                             
-                            <h4 class="mb-3" style="color: var(--main-azul-marino); font-family: var(--font-display); font-weight: 800;">Simulador de Gasometría</h4>
+                            <h4 class="mb-3" style="color: var(--main-azul-marino); font-family: var(--font-display); font-weight: 800;"><span data-cms-field="text2">Simulador de Gasometría</span></h4>
                             
                             <div class="info-block">
-                                <h6><i class="bi bi-crosshair"></i> Contexto y Justificación</h6>
-                                <p>La extracción de sangre arterial es un procedimiento invasivo y doloroso. Los estudiantes de medicina y enfermería necesitan entornos de práctica seguros y repetibles para desarrollar memoria muscular y precisión sin poner en riesgo a pacientes reales. Nuestro simulador electrónico resuelve esta necesidad integrando anatomía realista y retroalimentación inmediata.</p>
+                                <h6><i class="bi bi-crosshair"></i><span data-cms-field="text3"> Contexto y Justificación</span></h6>
+                                <p><span data-cms-field="text4">La extracción de sangre arterial es un procedimiento invasivo y doloroso. Los estudiantes de medicina y enfermería necesitan entornos de práctica seguros y repetibles para desarrollar memoria muscular y precisión sin poner en riesgo a pacientes reales. Nuestro simulador electrónico resuelve esta necesidad integrando anatomía realista y retroalimentación inmediata.</span></p>
                             </div>
 
                             <div class="progress-container mt-auto">
                                 <div class="progress-status d-flex justify-content-between">
-                                    <span>Avances del Proyecto</span>
-                                    <span>Validación (30%)</span>
+                                    <span><span data-cms-field="text5">Avances del Proyecto</span></span>
+                                    <span><span data-cms-field="text6">Validación (30%)</span></span>
                                 </div>
-                                <p class="text-muted small mb-2">Nos encontramos en la etapa de validación rigurosa del modelo inicial e identificación exhaustiva de puntos de optimización. Además, estamos trabajando en la validación y justificación técnica de los materiales y componentes electrónicos usados, para garantizar su viabilidad, precisión y durabilidad para un uso a largo plazo en prácticas clínicas.</p>
+                                <p class="text-muted small mb-2"><span data-cms-field="text7">Nos encontramos en la etapa de validación rigurosa del modelo inicial e identificación exhaustiva de puntos de optimización. Además, estamos trabajando en la validación y justificación técnica de los materiales y componentes electrónicos usados, para garantizar su viabilidad, precisión y durabilidad para un uso a largo plazo en prácticas clínicas.</span></p>
                                 <div class="progress mt-2">
                                     <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar" style="width: 30%" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
                                 </div>
                             </div>
                         </div>
                         <div class="project-img-col order-1 order-lg-2">
-                            <img src="images/gasometria1.webp" alt="Simulador de Gasometría" onerror="this.src='images/logo.webp';">
+                            <img src="images/gasometria1.webp" alt="Simulador de Gasometría" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image8:src">
                         </div>
                     </div>
 
@@ -296,24 +300,24 @@
                         </div>
                     </div>
 
-                    <div class="row justify-content-center reveal reveal-up delay-1">
-                        <div class="col-lg-10">
+                    <div class="row justify-content-center reveal reveal-up delay-1" data-cms-list="programs">
+                        <div class="col-lg-10" data-cms-id="programs-1" data-cms-item="programs">
                             <div class="program-card-new">
                                 <div class="row align-items-center g-4">
                                     <div class="col-lg-7">
-                                        <span class="project-tag mb-3" style="background: var(--main-azul-marino); color: white;">Desarrollo Profesional</span>
-                                        <h4 class="mb-3" style="color: var(--main-azul-marino); font-family: var(--font-display); font-weight: 800;">Programa de Mentoría</h4>
-                                        <h6 class="fw-bold mb-2" style="color: var(--contrast-turquesa-fuerte); font-size: 0.95rem;">¿Por qué lo hacemos?</h6>
-                                        <p class="text-muted mb-4" style="font-size: 0.95rem;">El camino universitario puede ser retador. Creemos fielmente en el poder de la comunidad, por ello hemos diseñado este programa para conectar a estudiantes de semestres avanzados y egresados con alumnos de reciente ingreso, brindando guía académica, apoyo técnico y orientación profesional.</p>
+                                        <span class="project-tag mb-3" style="background: var(--main-azul-marino); color: white;"><span data-cms-field="text0">Desarrollo Profesional</span></span>
+                                        <h4 class="mb-3" style="color: var(--main-azul-marino); font-family: var(--font-display); font-weight: 800;"><span data-cms-field="text1">Programa de Mentoría</span></h4>
+                                        <h6 class="fw-bold mb-2" style="color: var(--contrast-turquesa-fuerte); font-size: 0.95rem;"><span data-cms-field="text2">¿Por qué lo hacemos?</span></h6>
+                                        <p class="text-muted mb-4" style="font-size: 0.95rem;"><span data-cms-field="text3">El camino universitario puede ser retador. Creemos fielmente en el poder de la comunidad, por ello hemos diseñado este programa para conectar a estudiantes de semestres avanzados y egresados con alumnos de reciente ingreso, brindando guía académica, apoyo técnico y orientación profesional.</span></p>
                                         
                                         <div class="p-3 bg-white rounded-3 shadow-sm border-start border-4" style="border-color: var(--contrast-turquesa-fuerte) !important;">
-                                            <h6 class="fw-bold mb-1 text-dark" style="font-size: 0.9rem;"><i class="bi bi-rocket-takeoff text-success me-2"></i>¡Fase 1 Iniciada con Éxito!</h6>
-                                            <p class="mb-0 text-muted small">Nos emociona anunciar que la primera fase ya arrancó. Hemos realizado exitosamente el contacto y emparejamiento entre mentores y mentorados, dando inicio a las primeras sesiones de trabajo conjunto.</p>
+                                            <h6 class="fw-bold mb-1 text-dark" style="font-size: 0.9rem;"><i class="bi bi-rocket-takeoff text-success me-2"></i><span data-cms-field="text4">¡Fase 1 Iniciada con Éxito!</span></h6>
+                                            <p class="mb-0 text-muted small"><span data-cms-field="text5">Nos emociona anunciar que la primera fase ya arrancó. Hemos realizado exitosamente el contacto y emparejamiento entre mentores y mentorados, dando inicio a las primeras sesiones de trabajo conjunto.</span></p>
                                         </div>
                                     </div>
                                     
                                     <div class="col-lg-5 text-center mt-4 mt-lg-0">
-                                        <img src="images/Mentoría1.webp" alt="Programa de Mentoría" class="img-fluid rounded-4 shadow-sm" onerror="this.src='images/logo.webp';">
+                                        <img src="images/Mentoría1.webp" alt="Programa de Mentoría" class="img-fluid rounded-4 shadow-sm" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image6:src">
                                     </div>
                                 </div>
                             </div>
@@ -331,34 +335,34 @@
                         </div>
                     </div>
 
-                    <div class="row g-4 justify-content-center">
+                    <div class="row g-4 justify-content-center" data-cms-list="launches">
                         
-                        <div class="col-lg-5 col-md-6 reveal reveal-right delay-1">
+                        <div class="col-lg-5 col-md-6 reveal reveal-right delay-1" data-cms-id="launches-1" data-cms-item="launches">
                             <div class="launch-card-clean launch-dark">
                                 <div class="launch-icon-box">
                                     <i class="bi bi-cpu"></i>
                                 </div>
-                                <h4 class="mb-3">Proyecto de Visión Artificial</h4>
-                                <p class="mb-4">Estamos cocinando un nuevo proyecto tecnológico enfocado en la aplicación de Inteligencia Artificial para el análisis biomédico. Una excelente oportunidad para adentrarte en el machine learning y el procesamiento de imágenes médicas de vanguardia.</p>
+                                <h4 class="mb-3"><span data-cms-field="text0">Proyecto de Visión Artificial</span></h4>
+                                <p class="mb-4"><span data-cms-field="text1">Estamos cocinando un nuevo proyecto tecnológico enfocado en la aplicación de Inteligencia Artificial para el análisis biomédico. Una excelente oportunidad para adentrarte en el machine learning y el procesamiento de imágenes médicas de vanguardia.</span></p>
                                 <div class="mt-auto">
                                     <span class="badge rounded-pill bg-warning text-dark px-3 py-2 fw-bold shadow-sm mt-3">
-                                        <i class="bi bi-clock-history me-1"></i>Próximamente | Espera la convocatoria
-                                    </span>
+                                        <i class="bi bi-clock-history me-1"></i><span data-cms-field="text2">Próximamente | Espera la convocatoria
+                                    </span></span>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="col-lg-5 col-md-6 reveal reveal-left delay-2">
+                        <div class="col-lg-5 col-md-6 reveal reveal-left delay-2" data-cms-id="launches-2" data-cms-item="launches">
                             <div class="launch-card-clean launch-light">
                                 <div class="launch-icon-box">
                                     <i class="bi bi-person-plus-fill"></i>
                                 </div>
-                                <h4 class="mb-3">¡Únete a nuestro equipo!</h4>
-                                <p class="mb-4">¿Quieres ser parte activa del desarrollo tecnológico, organizar eventos masivos y crecer en comunidad? Prepárate para formar parte de la familia SOSBI y potenciar tus habilidades blandas y técnicas.</p>
+                                <h4 class="mb-3"><span data-cms-field="text0">¡Únete a nuestro equipo!</span></h4>
+                                <p class="mb-4"><span data-cms-field="text1">¿Quieres ser parte activa del desarrollo tecnológico, organizar eventos masivos y crecer en comunidad? Prepárate para formar parte de la familia SOSBI y potenciar tus habilidades blandas y técnicas.</span></p>
                                 <div class="mt-auto">
                                     <span class="badge rounded-pill px-3 py-2 fw-bold shadow-sm mt-3" style="background-color: var(--main-dorado); color: white;">
-                                        <i class="bi bi-calendar-check me-1"></i>Gran Reclutamiento: 20 de Abril en adelante
-                                    </span>
+                                        <i class="bi bi-calendar-check me-1"></i><span data-cms-field="text2">Gran Reclutamiento: 20 de Abril en adelante
+                                    </span></span>
                                 </div>
                             </div>
                         </div>
@@ -387,21 +391,21 @@
                             <span class="ms-4">Anexo de la Facultad de Ingeniería | Edificio X, 2° Piso</span>
                         </p>
                         <p class="text-white-50 mb-2">
-                            <i class="bi bi-telephone-fill me-2" style="color: var(--main-dorado);"></i> 
+                            <i class="bi bi-telephone-fill me-2" style="color: var(--main-dorado);"></i><span data-cms-id="contact" data-cms-field="phones"> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
-                        </p>
+                        </span></p>
                         <p class="text-white-50 mb-0">
-                            <i class="bi bi-envelope-fill me-2" style="color: var(--main-dorado);"></i> 
+                            <i class="bi bi-envelope-fill me-2" style="color: var(--main-dorado);"></i><span data-cms-id="contact" data-cms-field="email"> 
                             sosbi.unam@gmail.com
-                        </p>
+                        </span></p>
                     </div>
 
                     <div class="col-lg-3 col-md-12 col-12 text-lg-end mt-4 mt-lg-0 d-flex flex-column align-items-lg-end justify-content-center reveal reveal-up delay-2">
                         <h5 class="site-footer-title mb-3 text-white">Síguenos</h5>
                         <ul class="social-icon justify-content-lg-end mb-4">
-                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram bg-dorado"></a></li>
-                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin bg-dorado"></a></li>
-                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok bg-dorado"></a></li>
+                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram bg-dorado" rel="noopener noreferrer" aria-label="Instagram de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin bg-dorado" rel="noopener noreferrer" aria-label="LinkedIn de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok bg-dorado" rel="noopener noreferrer" aria-label="TikTok de SOSBI"></a></li>
                         </ul>
                         <div class="copyright-wrap d-flex align-items-center justify-content-lg-end">
                             <p class="copyright-text text-white-50 mb-0">Copyright © 2026 SOSBI UNAM</p>
@@ -409,7 +413,7 @@
                     </div>
                 </div>
             </div>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="var(--main-dorado)" fill-opacity="0.1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1440 320"><path fill="var(--main-dorado)" fill-opacity="0.1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
         </footer>
 
         <script src="js/jquery.min.js"></script>
@@ -417,5 +421,8 @@
         <script src="js/animated-headline.js"></script>
         <script src="js/modernizr.js"></script>
         <script src="js/custom.js"></script>
-    </body>
+    
+<script src="js/site-config.js"></script>
+<script src="js/site-content.js"></script>
+</body>
 </html>

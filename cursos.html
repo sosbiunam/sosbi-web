@@ -10,7 +10,7 @@
 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Montserrat:wght@800;900&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Montserrat:wght@800;900&amp;family=Poppins:wght@500;600;700&amp;display=swap" rel="stylesheet">
         
         <link href="css/bootstrap.min.css" rel="stylesheet">
         <link href="css/bootstrap-icons.css" rel="stylesheet">
@@ -149,17 +149,19 @@
             .bg-dorado { background-color: var(--main-dorado) !important; border: none !important; }
             .bg-dorado:hover { background-color: #8c6910 !important; }
         </style>
-    </head>
+    
+<link href="css/site-fixes.css" rel="stylesheet">
+</head>
     
     <body>
-        <main>
-            <nav class="navbar navbar-expand-lg sticky-top shadow-lg">                
+<a href="#contenido-principal" class="skip-link">Saltar al contenido</a>
+<nav class="navbar navbar-expand-xl sticky-top shadow-lg">                
                 <div class="container">
                     <a class="navbar-brand" href="index.html">
                         <img src="images/logo.webp" alt="SOSBI Logo" class="navbar-logo-img">
                         <span class="navbar-brand-text">SOSBI <small>UNAM</small></span>
                     </a>
-                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir o cerrar menú">
                         <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
                     </button>
                     <div class="collapse navbar-collapse" id="navbarNav">
@@ -183,18 +185,20 @@
                     </div>
                 </div>
             </nav>
+        <main id="contenido-principal">
+            
 
-            <section class="hero-section hero-short hero-cursos d-flex justify-content-center align-items-center">
+            <section class="hero-section hero-short hero-cursos d-flex justify-content-center align-items-center" data-cms-id="cursos-section-1">
                 <div class="container position-relative">
                     <div class="row align-items-center">
                         <div class="col-12 text-center reveal reveal-down">
-                            <h1 class="text-white mb-4">Cursos Intersemestrales</h1>
-                            <p class="fs-5" style="color: #ffffff !important; opacity: 0.95;">Fortalece tu currículum y adquiere habilidades técnicas reales fuera del salón de clases.</p>
+                            <h1 class="text-white mb-4"><span data-cms-field="text0">Cursos Intersemestrales</span></h1>
+                            <p class="fs-5" style="color: #ffffff !important; opacity: 0.95;"><span data-cms-field="text1">Fortalece tu currículum y adquiere habilidades técnicas reales fuera del salón de clases.</span></p>
                         </div>
                     </div>
                 </div>
                 
-                <svg viewBox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" style="position: absolute; bottom: -1px; left: 0; width: 100%; z-index: 1; transform: rotate(180deg); pointer-events: none;">
+                <svg viewbox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" style="position: absolute; bottom: -1px; left: 0; width: 100%; z-index: 1; transform: rotate(180deg); pointer-events: none;" aria-hidden="true" focusable="false" preserveAspectRatio="none" class="section-wave">
                     <path fill="#ffffff" d="M 0 114 C 118.5 114 118.5 167 237 167 L 237 167 L 237 0 L 0 0 Z"></path> 
                     <path fill="#ffffff" d="M 236 167 C 373 167 373 128 510 128 L 510 128 L 510 0 L 236 0 Z"></path> 
                     <path fill="#ffffff" d="M 509 128 C 607 128 607 153 705 153 L 705 153 L 705 0 L 509 0 Z"></path>
@@ -205,18 +209,18 @@
                 </svg>
             </section>
 
-            <section class="section-padding bg-white pb-5" style="padding-top: 80px;">
+            <section class="section-padding bg-white pb-5" style="padding-top: 80px;" data-cms-id="cursos-section-2">
                 <div class="container">
                     <div class="row align-items-center mb-5">
                         <div class="col-lg-6 reveal reveal-right">
-                            <h2 style="color: var(--main-azul-marino);">Aprende Haciendo</h2>
-                            <p class="fs-5 text-muted mt-3">En SOSBI creemos en la educación continua y el impacto práctico.</p>
-                            <p class="text-muted">
-                                A lo largo de nuestra historia hemos impartido <strong>más de 70 cursos</strong> en diversas modalidades: en línea, presenciales (con sede principal en el Anexo de la Facultad de Ingeniería) e híbridos. 
-                            </p>
-                            <p class="text-muted mb-4">
+                            <h2 style="color: var(--main-azul-marino);"><span data-cms-field="text0">Aprende Haciendo</span></h2>
+                            <p class="fs-5 text-muted mt-3"><span data-cms-field="text1">En SOSBI creemos en la educación continua y el impacto práctico.</span></p>
+                            <p class="text-muted"><span data-cms-field="text2">
+                                A lo largo de nuestra historia hemos impartido </span><strong><span data-cms-field="text4">más de 70 cursos</span></strong><span data-cms-field="text3"> en diversas modalidades: en línea, presenciales (con sede principal en el Anexo de la Facultad de Ingeniería) e híbridos. 
+                            </span></p>
+                            <p class="text-muted mb-4"><span data-cms-field="text5">
                                 Nuestra oferta abarca desde capacitaciones 100% teóricas hasta talleres completamente prácticos o teórico-prácticos, diseñados para preparar a los estudiantes ante los retos reales de la ingeniería biomédica.
-                            </p>
+                            </span></p>
                         </div>
                         <div class="col-lg-6 reveal reveal-left delay-1">
                             <div class="row g-4">
@@ -238,26 +242,26 @@
                 </div>
             </section>
 
-            <section class="section-padding pb-5" style="background-color: var(--sosbi-bg);">
+            <section class="section-padding pb-5" style="background-color: var(--sosbi-bg);" data-cms-id="cursos-section-3">
                 <div class="container">
                     <div class="row align-items-center g-5">
                         
                         <div class="col-lg-7 reveal reveal-right">
-                            <p class="section-eyebrow" style="color: var(--contrast-turquesa-fuerte);">Edición Pasada</p>
-                            <h2 class="section-title mb-3">Proyecto <span style="color:var(--main-dorado)">Sinapsis</span></h2>
-                            <p class="text-muted fs-5 mb-4">
-                                Revive nuestra más reciente oferta de cursos intersemestrales, organizada en colaboración con la <strong>Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey</strong>.
-                            </p>
+                            <p class="section-eyebrow" style="color: var(--contrast-turquesa-fuerte);"><span data-cms-field="text0">Edición Pasada</span></p>
+                            <h2 class="section-title mb-3"><span data-cms-field="text1">Proyecto </span><span style="color:var(--main-dorado)"><span data-cms-field="text2">Sinapsis</span></span></h2>
+                            <p class="text-muted fs-5 mb-4"><span data-cms-field="text3">
+                                Revive nuestra más reciente oferta de cursos intersemestrales, organizada en colaboración con la </span><strong><span data-cms-field="text5">Sociedad de Alumnos de Ingeniería Biomédica del Tecnológico de Monterrey</span></strong><span data-cms-field="text4">.
+                            </span></p>
 
-                            <img src="images/cursossinapsis.webp" alt="Proyecto Sinapsis" class="img-fluid rounded-4 shadow-sm mb-4" style="border: 3px solid white;">
+                            <img src="images/cursossinapsis.webp" alt="Proyecto Sinapsis" class="img-fluid rounded-4 shadow-sm mb-4" style="border: 3px solid white;" loading="lazy" decoding="async" data-cms-attr="image6:src">
 
                             <div class="row g-3">
                                 <div class="col-md-6">
                                     <div class="mini-stat-card">
                                         <div class="mini-stat-icon"><i class="bi bi-people-fill"></i></div>
                                         <div>
-                                            <h3 class="mb-0 fw-bold" style="color: var(--main-azul-marino); line-height: 1;">200+</h3>
-                                            <span class="text-muted small text-uppercase fw-bold">Alumnos Inscritos</span>
+                                            <h3 class="mb-0 fw-bold" style="color: var(--main-azul-marino); line-height: 1;"><span data-cms-field="text7">200+</span></h3>
+                                            <span class="text-muted small text-uppercase fw-bold"><span data-cms-field="text8">Alumnos Inscritos</span></span>
                                         </div>
                                     </div>
                                 </div>
@@ -265,8 +269,8 @@
                                     <div class="mini-stat-card">
                                         <div class="mini-stat-icon" style="background: var(--main-dorado);"><i class="bi bi-bank"></i></div>
                                         <div>
-                                            <h3 class="mb-0 fw-bold" style="color: var(--main-azul-marino); line-height: 1;">10+</h3>
-                                            <span class="text-muted small text-uppercase fw-bold">Universidades</span>
+                                            <h3 class="mb-0 fw-bold" style="color: var(--main-azul-marino); line-height: 1;"><span data-cms-field="text9">10+</span></h3>
+                                            <span class="text-muted small text-uppercase fw-bold"><span data-cms-field="text10">Universidades</span></span>
                                         </div>
                                     </div>
                                 </div>
@@ -294,34 +298,34 @@
                         </div>
                     </div>
 
-                    <div class="course-catalog-grid reveal reveal-up delay-1">
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis1.webp" alt="Curso 1" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis2.webp" alt="Curso 2" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis3.webp" alt="Curso 3" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis4.webp" alt="Curso 4" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis5.webp" alt="Curso 5" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis6.webp" alt="Curso 6" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis7.webp" alt="Curso 7" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis8.webp" alt="Curso 8" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis9.webp" alt="Curso 9" onerror="this.src='images/logo.webp';"></div>
-                        <div class="course-poster-card"><img src="images/cursos/sinapsis10.webp" alt="Curso 10" onerror="this.src='images/logo.webp';"></div>
+                    <div class="course-catalog-grid reveal reveal-up delay-1" data-cms-list="courses">
+                        <div class="course-poster-card" data-cms-id="courses-1" data-cms-item="courses"><img src="images/cursos/sinapsis1.webp" alt="Curso 1" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-2" data-cms-item="courses"><img src="images/cursos/sinapsis2.webp" alt="Curso 2" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-3" data-cms-item="courses"><img src="images/cursos/sinapsis3.webp" alt="Curso 3" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-4" data-cms-item="courses"><img src="images/cursos/sinapsis4.webp" alt="Curso 4" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-5" data-cms-item="courses"><img src="images/cursos/sinapsis5.webp" alt="Curso 5" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-6" data-cms-item="courses"><img src="images/cursos/sinapsis6.webp" alt="Curso 6" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-7" data-cms-item="courses"><img src="images/cursos/sinapsis7.webp" alt="Curso 7" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-8" data-cms-item="courses"><img src="images/cursos/sinapsis8.webp" alt="Curso 8" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-9" data-cms-item="courses"><img src="images/cursos/sinapsis9.webp" alt="Curso 9" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
+                        <div class="course-poster-card" data-cms-id="courses-10" data-cms-item="courses"><img src="images/cursos/sinapsis10.webp" alt="Curso 10" onerror="this.src=&#x27;images/logo.webp&#x27;;" loading="lazy" decoding="async" data-cms-attr="image0:src"></div>
                     </div>
                 </div>
             </section>
 
-            <section class="section-padding pt-0 bg-white">
+            <section class="section-padding pt-0 bg-white" data-cms-id="cursos-section-5">
                 <div class="container">
                     <div class="row">
                         <div class="col-lg-10 offset-lg-1 reveal reveal-up">
                             <div class="cta-next-edition">
-                                <h2 class="mb-3 text-white fw-bold">¿Te perdiste la edición pasada?</h2>
-                                <p class="fs-5 mb-4 text-white-50">Actualmente no contamos con cursos activos ya que operamos exclusivamente en periodos intersemestrales.</p>
+                                <h2 class="mb-3 text-white fw-bold"><span data-cms-field="text0">¿Te perdiste la edición pasada?</span></h2>
+                                <p class="fs-5 mb-4 text-white-50"><span data-cms-field="text1">Actualmente no contamos con cursos activos ya que operamos exclusivamente en periodos intersemestrales.</span></p>
                                 <hr style="border-color: rgba(255,255,255,0.2); margin: 30px 0;">
-                                <h4 class="mb-0 text-white">¡Pronto esperen la siguiente edición!</h4>
+                                <h4 class="mb-0 text-white"><span data-cms-field="text2">¡Pronto esperen la siguiente edición!</span></h4>
                                 <div class="mt-4">
                                     <span class="badge shadow" style="background-color: var(--main-dorado); font-size: 1.3rem; padding: 12px 25px; border-radius: 12px;">
-                                        <i class="bi bi-calendar-event me-2"></i>Junio - Julio 2026
-                                    </span>
+                                        <i class="bi bi-calendar-event me-2"></i><span data-cms-field="text3">Junio - Julio 2026
+                                    </span></span>
                                 </div>
                             </div>
                         </div>
@@ -349,21 +353,21 @@
                             <span class="ms-4">Anexo de la Facultad de Ingeniería | Edificio X, 2° Piso</span>
                         </p>
                         <p class="text-white-50 mb-2">
-                            <i class="bi bi-telephone-fill me-2" style="color: var(--main-dorado);"></i> 
+                            <i class="bi bi-telephone-fill me-2" style="color: var(--main-dorado);"></i><span data-cms-id="contact" data-cms-field="phones"> 
                             +52 (55) 7140 6007 | +52 (55) 8023 0212
-                        </p>
+                        </span></p>
                         <p class="text-white-50 mb-0">
-                            <i class="bi bi-envelope-fill me-2" style="color: var(--main-dorado);"></i> 
+                            <i class="bi bi-envelope-fill me-2" style="color: var(--main-dorado);"></i><span data-cms-id="contact" data-cms-field="email"> 
                             sosbi.unam@gmail.com
-                        </p>
+                        </span></p>
                     </div>
 
                     <div class="col-lg-3 col-md-12 col-12 text-lg-end mt-4 mt-lg-0 d-flex flex-column align-items-lg-end justify-content-center reveal reveal-up delay-2">
                         <h5 class="site-footer-title mb-3 text-white">Síguenos</h5>
                         <ul class="social-icon justify-content-lg-end mb-4">
-                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram bg-dorado"></a></li>
-                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin bg-dorado"></a></li>
-                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok bg-dorado"></a></li>
+                            <li class="social-icon-item"><a href="https://instagram.com/sosbifiunam" target="_blank" class="social-icon-link bi-instagram bg-dorado" rel="noopener noreferrer" aria-label="Instagram de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.linkedin.com/company/sosbi-fiunam/" target="_blank" class="social-icon-link bi-linkedin bg-dorado" rel="noopener noreferrer" aria-label="LinkedIn de SOSBI"></a></li>
+                            <li class="social-icon-item"><a href="https://www.tiktok.com/@sosbifiunam" target="_blank" class="social-icon-link bi-tiktok bg-dorado" rel="noopener noreferrer" aria-label="TikTok de SOSBI"></a></li>
                         </ul>
                         <div class="copyright-wrap d-flex align-items-center justify-content-lg-end">
                             <p class="copyright-text text-white-50 mb-0">Copyright © 2026 SOSBI UNAM</p>
@@ -371,7 +375,7 @@
                     </div>
                 </div>
             </div>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="var(--main-dorado)" fill-opacity="0.1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1440 320"><path fill="var(--main-dorado)" fill-opacity="0.1" d="M0,224L34.3,192C68.6,160,137,96,206,90.7C274.3,85,343,139,411,144C480,149,549,107,617,122.7C685.7,139,754,213,823,240C891.4,267,960,245,1029,224C1097.1,203,1166,181,1234,160C1302.9,139,1371,117,1406,106.7L1440,96L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
         </footer>
 
         <script src="js/jquery.min.js"></script>
@@ -379,5 +383,8 @@
         <script src="js/animated-headline.js"></script>
         <script src="js/modernizr.js"></script>
         <script src="js/custom.js"></script>
-    </body>
+    
+<script src="js/site-config.js"></script>
+<script src="js/site-content.js"></script>
+</body>
 </html>

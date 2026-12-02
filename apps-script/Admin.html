@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Administración SOSBI</title>
+<style>
+:root{--navy:#17375f;--teal:#05809a;--gold:#a27a11;--bg:#f4f7fc;--line:#dce4ed}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#193149;font:15px/1.5 system-ui,sans-serif}header{background:var(--navy);color:white;padding:22px 30px;display:flex;align-items:center;justify-content:space-between;gap:16px}header h1{font-size:23px;margin:0}header small{color:#d6e5ed}.brand{color:#f2cc60;font-weight:800;letter-spacing:2px;font-size:12px}main{max-width:1180px;margin:auto;padding:24px}button,.button{border:1px solid var(--line);border-radius:9px;background:white;color:var(--navy);font:inherit;font-weight:650;padding:10px 15px;cursor:pointer;text-decoration:none;display:inline-block}button:hover{background:#eaf4f6}button:disabled{opacity:.5;cursor:wait}.primary{background:var(--teal);border-color:var(--teal);color:white}.primary:hover{background:#06697c}.danger{color:#a32222}nav{display:flex;gap:8px;margin:20px 0;border-bottom:1px solid var(--line);padding-bottom:12px}nav button[aria-selected=true]{background:var(--navy);color:white}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 6px 24px #17375f08}.grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:24px}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.row>*{flex:1}.actions>*{flex:initial}h2{font-size:21px;margin:0 0 8px}h3{font-size:18px}p{margin:8px 0 18px}.muted{color:#5b6b7c}.notice{border-left:4px solid var(--gold);background:#fff8e0;padding:12px 16px;border-radius:8px;margin-bottom:18px}#message{min-height:24px;margin:0 0 12px;color:#245d47;white-space:pre-wrap}#message.error{color:#a32222}label{display:block;font-size:13px;font-weight:700;margin:16px 0 6px}input,select,textarea{width:100%;border:1px solid #becbd8;border-radius:8px;padding:10px;font:inherit;background:white;color:#193149}textarea{min-height:100px;resize:vertical}input[type=file]{padding:8px;font-size:13px}.hint{font-size:12px;color:#627485}.preview{position:sticky;top:16px;align-self:start;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:white}.preview img{width:100%;height:190px;object-fit:cover}.preview .body{padding:20px;border-top:5px solid var(--gold)}.preview p{white-space:pre-line;overflow-wrap:anywhere}.preview .tag{font-size:12px;color:var(--teal);font-weight:800;text-transform:uppercase}.item{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.item h3{margin:0;font-size:16px}.item .tools{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.item button{padding:7px 10px;font-size:13px}.badge{font-size:12px;padding:3px 8px;border-radius:12px;background:#edf2f8;display:inline-block}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;text-align:left;font-size:13px}td,th{padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f4f7fc}details{padding:12px;background:#f5f8fb;border-radius:10px;margin:18px 0}summary{cursor:pointer;font-weight:650}dialog{max-width:600px;width:90%;border:1px solid var(--line);border-radius:16px;padding:24px}dialog::backdrop{background:#0b223b88}[hidden]{display:none!important}:focus-visible{outline:3px solid #d7b94e;outline-offset:3px}.small{font-size:12px}.uploading{color:#a27a11}footer{text-align:center;color:#687b8b;font-size:12px;padding:20px}@media(max-width:700px){header{padding:18px}main{padding:14px}.grid{grid-template-columns:1fr}.preview{position:static}.panel{padding:18px}nav{overflow:auto}.item{align-items:flex-start;flex-direction:column}.item .tools{justify-content:flex-start}.row>*{flex-basis:180px}}
+</style></head><body>
+<header><div><div class="brand">SOSBI · UNAM</div><h1>Administración de la página</h1><small>Publica, organiza y recupera versiones</small></div><span id="account" class="small"></span></header>
+<main>
+<div id="demo" class="notice" hidden>Vista de prueba. Los cambios se guardan únicamente en este navegador y no modifican la página publicada.</div>
+<div id="message" role="status" aria-live="polite">Cargando contenido…</div>
+<nav role="tablist" aria-label="Administración"><button role="tab" id="tab-publish" aria-controls="publish" aria-selected="true" data-tab="publish">Publicar</button><button role="tab" id="tab-list" aria-controls="list" aria-selected="false" data-tab="list">Publicaciones</button><button role="tab" id="tab-history" aria-controls="history" aria-selected="false" data-tab="history">Historial</button></nav>
+<section id="publish" role="tabpanel" aria-labelledby="tab-publish" class="panel">
+<div class="grid"><form id="editor"><h2 id="editor-heading">Nueva publicación</h2><p class="muted">Elige una sección y completa su contenido.</p>
+<label for="section">Sección</label><select id="section"></select>
+<label for="template">Formato de publicación</label><select id="template"></select>
+<label for="title">Nombre para identificarla en el panel</label><input id="title" maxlength="160" required>
+<div id="fields"></div>
+<details><summary>Programación y visibilidad</summary><p class="hint">Las fechas usan la hora de este dispositivo.</p><div class="row"><div><label for="publish-at">Publicar a partir de</label><input id="publish-at" type="datetime-local"></div><div><label for="expires-at">Retirar a partir de</label><input id="expires-at" type="datetime-local"></div></div></details>
+<div class="row actions" style="margin-top:24px"><button class="primary" type="submit">Publicar</button><button id="save-draft" type="button">Guardar borrador</button><button id="cancel-edit" type="button">Cancelar</button></div>
+</form><aside class="preview" aria-label="Vista previa"><img id="preview-image" alt="Vista previa de la imagen" hidden><div class="body"><span class="tag" id="preview-section"></span><h3 id="preview-title">Tu publicación</h3><p id="preview-text" class="muted">Aquí podrás revisar el texto y la imagen antes de guardar.</p><span class="hint">Vista previa del contenido. La página conserva el diseño de cada sección.</span></div></aside></div>
+</section>
+<section id="list" role="tabpanel" aria-labelledby="tab-list" class="panel" hidden><h2>Publicaciones</h2><p class="muted">Edita el contenido, cambia su orden o retíralo de la página.</p><div class="row"><div><label for="filter-section">Sección</label><select id="filter-section"></select></div><div><label for="search">Buscar</label><input type="search" id="search" placeholder="Nombre de publicación"></div></div><div id="publications"></div></section>
+<section id="history" role="tabpanel" aria-labelledby="tab-history" class="panel" hidden><h2>Historial y restauración</h2><p class="muted">Se guarda una copia antes de cada cambio. Puedes recuperar una publicación, una sección completa o el sitio. La restauración también se puede deshacer.</p><button id="reload" type="button">Actualizar panel</button><div class="table-wrap"><table><thead><tr><th>Versión anterior</th><th>Fecha y hora</th><th>Responsable</th><th>Cambio realizado</th><th>Recuperar</th></tr></thead><tbody id="history-rows"></tbody></table></div></section>
+<dialog id="restore-dialog"><h2>Recuperar una versión</h2><p id="restore-info"></p><label for="restore-scope">Qué deseas recuperar</label><select id="restore-scope"><option value="restore-record">Una publicación</option><option value="restore-section">Una sección completa</option><option value="restore-all">Todo el sitio</option></select><div id="restore-section-wrap"><label for="restore-section">Sección</label><select id="restore-section"></select></div><div id="restore-record-wrap"><label for="restore-record">Publicación</label><select id="restore-record"></select></div><p class="hint">Los cambios actuales se respaldarán antes de restaurar.</p><div class="row actions"><button id="confirm-restore" class="primary">Restaurar versión</button><button id="close-restore">Cancelar</button></div></dialog>
+</main><footer>SOSBI · Facultad de Ingeniería, UNAM</footer>
+<script>
+(function(){
+  'use strict';
+  const $=id=>document.getElementById(id), clone=value=>JSON.parse(JSON.stringify(value));
+  const labels={announcements:'Anuncios del inicio',events:'Eventos próximos','past-events':'Eventos recientes',projects:'Proyectos en desarrollo',programs:'Programas activos',launches:'Próximos lanzamientos',courses:'Cursos',team:'Mesa directiva y coordinaciones',contact:'Contacto',pages:'Otras secciones de la página'};
+  const actions={save:'Guardar o publicar',delete:'Eliminar',reorder:'Reordenar','restore-all':'Restaurar sitio','restore-record':'Restaurar publicación','restore-section':'Restaurar sección'};
+  const remote=!!(window.google&&google.script&&google.script.run);
+  let state, current, editing=false, busy=false, uploading=0, restoreVersion, seed;
+  function message(text,error=false){$('message').textContent=text;$('message').classList.toggle('error',error);}
+  function option(value,label){const o=document.createElement('option');o.value=value;o.textContent=label;return o;}
+  function sectionOptions(select,all){select.replaceChildren();if(all)select.appendChild(option('','Todas las secciones'));Object.entries(labels).forEach(([v,l])=>select.appendChild(option(v,l)));}
+  function tab(name){document.querySelectorAll('[data-tab]').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.tab===name));b.tabIndex=b.dataset.tab===name?0:-1;});['publish','list','history'].forEach(id=>$(id).hidden=id!==name);}
+  function api(method,payload){
+    if(remote)return new Promise((resolve,reject)=>google.script.run.withSuccessHandler(resolve).withFailureHandler(reject)[method](payload));
+    return demoApi(method,payload);
+  }
+  async function demoApi(method,payload){
+    if(method==='getBootstrap'){
+      if(!seed)seed=await fetch('../data/site-content.json').then(r=>{if(!r.ok)throw new Error('Abre esta vista con el servidor local indicado en las instrucciones.');return r.json();});
+      let stored;try{stored=JSON.parse(localStorage.getItem('sosbi-cms-demo')||'null');}catch(_){}
+      return stored||{records:clone(seed.records),templates:clone(seed.records),revision:1,actor:'Vista de prueba',history:[],siteUrl:'../'};
+    }
+    const saved=await demoApi('getBootstrap');
+    if(method==='getVersionRecords')return saved.history.find(h=>h.version===payload)?.snapshot||[];
+    if(payload.revision!==saved.revision)throw new Error('El contenido cambió. Actualiza el panel.');
+    const before=clone(saved.records),a=payload.action;
+    if(a==='save'){const i=saved.records.findIndex(r=>r.id===payload.record.id);if(i<0)saved.records.push(clone(payload.record));else saved.records[i]=clone(payload.record);}
+    if(a==='delete')saved.records=saved.records.filter(r=>r.id!==payload.id);
+    if(a==='reorder')payload.ids.forEach((id,i)=>saved.records.find(r=>r.id===id).order=i);
+    if(a.startsWith('restore-')){
+      const old=saved.history.find(h=>h.version===payload.historyVersion);if(!old)throw new Error('Versión no disponible.');
+      if(a==='restore-all')saved.records=clone(old.snapshot);
+      if(a==='restore-section')saved.records=saved.records.filter(r=>r.section!==payload.section).concat(clone(old.snapshot.filter(r=>r.section===payload.section)));
+      if(a==='restore-record'){const r=old.snapshot.find(r=>r.id===payload.id);if(!r)throw new Error('La publicación no existía en esa versión.');saved.records=saved.records.filter(r=>r.id!==payload.id).concat([clone(r)]);}
+    }
+    saved.history.unshift({version:saved.revision,at:new Date().toISOString(),actor:saved.actor,action:a,reference:payload.id||payload.record?.id||payload.section||'sitio',snapshot:before});saved.revision++;
+    localStorage.setItem('sosbi-cms-demo',JSON.stringify(saved));return saved;
+  }
+  function localDate(value){if(!value)return '';const d=new Date(value);return new Date(d.getTime()-d.getTimezoneOffset()*60000).toISOString().slice(0,16);}
+  function isSafeUrl(value){try{const u=new URL(value,location.href);return ['https:','http:','data:'].includes(u.protocol)&&(!value.startsWith('data:')||/^data:image\/(png|jpeg|webp|gif);base64,/.test(value));}catch(_){return false;}}
+  function preview(){
+    if(!current)return;
+    const headings=current.fields.filter(f=>f.label==='Título'||f.key==='name');
+    $('preview-title').textContent=headings.map(f=>f.value).join(' ')||$('title').value||'Tu publicación';
+    const body=current.fields.filter(f=>f.type!=='image'&&f.type!=='url'&&f.label!=='Título'&&f.key!=='name');
+    $('preview-text').textContent=body.map(f=>f.value).join('\n\n').slice(0,2200);
+    $('preview-section').textContent=labels[current.section];
+    const image=current.fields.find(f=>f.type==='image');let src=image?.value||'';
+    if(src&&!/^(https?:|data:)/.test(src))src=(state.siteUrl||'../')+src;
+    $('preview-image').hidden=!src||!isSafeUrl(src);if(!$('preview-image').hidden)$('preview-image').src=src;
+  }
+  function drawFields(){
+    $('fields').replaceChildren();
+    current.fields.forEach((field,i)=>{
+      const wrap=document.createElement('div'),label=document.createElement('label');label.htmlFor='field-'+i;label.textContent=field.label+(current.fields.filter(f=>f.label===field.label).length>1?' '+(current.fields.filter((f,j)=>j<=i&&f.label===field.label).length):'');wrap.appendChild(label);
+      const input=document.createElement(field.type==='textarea'?'textarea':'input');input.id='field-'+i;input.value=field.value;input.maxLength=6000;
+      if(field.type==='email')input.type='email';
+      input.addEventListener('input',()=>{field.value=input.value;preview();});
+      if(field.type==='image'){
+        input.type='hidden';wrap.appendChild(input);
+        const file=document.createElement('input');file.type='file';file.id='upload-'+i;label.htmlFor=file.id;file.accept='image/jpeg,image/png,image/webp,image/gif';
+        const hint=document.createElement('div');hint.className='hint';hint.textContent='Se conserva la imagen actual. Para cambiarla, selecciona una imagen de hasta 4 MB.';
+        file.addEventListener('change',async()=>{
+          const selected=file.files[0];if(!selected)return;
+          if(selected.size>4*1024*1024||!['image/jpeg','image/png','image/webp','image/gif'].includes(selected.type)){message('Selecciona JPG, PNG, WebP o GIF de hasta 4 MB.',true);file.value='';return;}
+          uploading++;setBusy(busy);hint.textContent='Subiendo imagen…';
+          try{
+            const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(selected);});
+            const result=remote?await api('uploadImage',{name:selected.name,type:selected.type,base64:data.split(',')[1]}):{url:data};
+            field.value=result.url;input.value=field.value;hint.textContent='Imagen lista: '+selected.name;preview();
+          }catch(e){message('No se pudo subir la imagen: '+e.message,true);hint.textContent='Se conserva la imagen anterior.';}finally{uploading--;setBusy(busy);}
+        });wrap.append(file,hint);
+      }else wrap.appendChild(input);
+      $('fields').appendChild(wrap);
+    });preview();
+  }
+  function newRecord(){
+    const templates=(state.templates||state.records).filter(r=>r.section===$('section').value);
+    $('template').replaceChildren(...templates.map(r=>option(r.id,r.title)));$('template').disabled=!templates.length;
+    if(!templates.length){current=null;$('fields').replaceChildren();message('No hay un formato disponible para esta sección.',true);return;}
+    fromTemplate();
+  }
+  function fromTemplate(){
+    const source=state.records.find(r=>r.id===$('template').value)||(state.templates||[]).find(r=>r.id===$('template').value);if(!source)return;
+    if(!source.repeatable){edit(source.id);return;}
+    current=clone(source);current.templateId=source.templateId||source.id;current.id='post-'+(window.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2));current.title='';current.status='draft';current.publishAt='';current.expiresAt='';current.order=Math.max(-1,...state.records.filter(r=>r.section===source.section).map(r=>r.order))+1;
+    editing=false;$('editor-heading').textContent='Nueva publicación';$('title').value='';$('publish-at').value='';$('expires-at').value='';$('section').disabled=false;$('template').disabled=false;drawFields();
+  }
+  function edit(id){
+    const record=state.records.find(r=>r.id===id);if(!record)return;current=clone(record);editing=true;
+    $('section').value=record.section;$('section').disabled=false;$('template').replaceChildren(...(state.templates||state.records).filter(r=>r.section===record.section).map(r=>option(r.id,r.title)));$('template').value=record.templateId||record.id;$('template').disabled=false;
+    $('editor-heading').textContent='Editar contenido';$('title').value=record.title;$('publish-at').value=localDate(record.publishAt);$('expires-at').value=localDate(record.expiresAt);drawFields();tab('publish');
+  }
+  function setBusy(value){busy=value;document.querySelectorAll('button, #editor input, #editor textarea, #editor select').forEach(b=>b.disabled=busy||uploading>0);}
+  async function change(payload){
+    if(busy||uploading)return false;setBusy(true);message('Guardando cambios…');
+    try{state=await api('mutate',Object.assign({revision:state.revision},payload));drawList();drawHistory();message('Cambios guardados.');return true;}catch(e){message(e.message||String(e),true);return false;}finally{setBusy(false);}
+  }
+  async function save(status){
+    if(!$('editor').reportValidity()||!current||uploading)return;
+    const r=clone(current);r.title=$('title').value.trim();r.status=status;r.publishAt=$('publish-at').value?new Date($('publish-at').value).toISOString():'';r.expiresAt=$('expires-at').value?new Date($('expires-at').value).toISOString():'';
+    if(r.publishAt&&r.expiresAt&&r.expiresAt<=r.publishAt){message('La fecha de retiro debe ser posterior a la de publicación.',true);return;}
+    if(await change({action:'save',record:r})){current=clone(state.records.find(item=>item.id===r.id));editing=true;tab('list');}
+  }
+  function button(text,fn,cls=''){const b=document.createElement('button');b.type='button';b.textContent=text;b.className=cls;b.addEventListener('click',fn);return b;}
+  function drawList(){
+    const section=$('filter-section').value,query=$('search').value.toLowerCase();$('publications').replaceChildren();
+    const records=state.records.filter(r=>(!section||r.section===section)&&r.title.toLowerCase().includes(query)).sort((a,b)=>a.section.localeCompare(b.section)||a.order-b.order);
+    if(!records.length){$('publications').textContent='No hay publicaciones con estos filtros.';return;}
+    records.forEach(r=>{
+      const row=document.createElement('article');row.className='item';const info=document.createElement('div'),title=document.createElement('h3');title.textContent=r.title;
+      const badge=document.createElement('span');badge.className='badge';badge.textContent=r.status==='draft'?'Borrador':r.status==='hidden'?'Oculta':r.publishAt&&Date.parse(r.publishAt)>Date.now()?'Programada':r.expiresAt&&Date.parse(r.expiresAt)<=Date.now()?'Retirada':'Publicada';
+      const small=document.createElement('div');small.className='hint';small.textContent=labels[r.section];info.append(title,badge,small);
+      const tools=document.createElement('div');tools.className='tools';tools.append(button('Editar',()=>edit(r.id)),button(r.status==='hidden'?'Mostrar':'Ocultar',()=>change({action:'save',record:Object.assign(clone(r),{status:r.status==='hidden'?'published':'hidden'})})));
+      if(r.repeatable){for(const [label,dir]of [['↑',-1],['↓',1]]){const move=button(label,()=>reorder(r,dir));move.setAttribute('aria-label',(dir<0?'Subir ':'Bajar ')+r.title);tools.appendChild(move);}tools.appendChild(button('Eliminar',()=>{if(confirm('¿Eliminar esta publicación? Podrás recuperarla desde el historial.'))change({action:'delete',id:r.id});},'danger'));}
+      row.append(info,tools);$('publications').appendChild(row);
+    });
+  }
+  async function reorder(record,dir){const list=state.records.filter(r=>r.section===record.section).sort((a,b)=>a.order-b.order),i=list.findIndex(r=>r.id===record.id),j=i+dir;if(j<0||j>=list.length)return;[list[i],list[j]]=[list[j],list[i]];await change({action:'reorder',section:record.section,ids:list.map(r=>r.id)});}
+  function drawHistory(){
+    $('history-rows').replaceChildren();
+    state.history.forEach(h=>{
+      const tr=document.createElement('tr');for(const value of [String(h.version),new Date(h.at).toLocaleString('es-MX',{timeZone:'America/Mexico_City'}),h.actor,actions[h.action]||h.action]){const td=document.createElement('td');td.textContent=value;tr.appendChild(td);}
+      const td=document.createElement('td');td.appendChild(button('Restaurar…',()=>openRestore(h)));tr.appendChild(td);$('history-rows').appendChild(tr);
+    });
+    if(!state.history.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=5;td.textContent='Aquí aparecerán las copias al guardar el primer cambio.';tr.appendChild(td);$('history-rows').appendChild(tr);}
+  }
+  async function openRestore(h){
+    try {
+      restoreVersion=h.version;const previous=remote?await api('getVersionRecords',h.version):h.snapshot;
+      $('restore-info').textContent='Versión anterior al cambio '+h.version+'.';$('restore-scope').value='restore-record';sectionOptions($('restore-section'),false);$('restore-record').replaceChildren();
+      const choices=new Map((previous||[]).map(r=>[r.id,r.title]));choices.forEach((title,id)=>$('restore-record').appendChild(option(id,title)));if(choices.has(h.reference))$('restore-record').value=h.reference;restoreScope();$('restore-dialog').showModal();
+    }catch(e){message(e.message,true);}
+  }
+  function restoreScope(){$('restore-section-wrap').hidden=$('restore-scope').value!=='restore-section';$('restore-record-wrap').hidden=$('restore-scope').value!=='restore-record';}
+  async function load(){setBusy(true);try{state=await api('getBootstrap');$('account').textContent=state.actor;$('demo').hidden=remote;drawList();drawHistory();newRecord();message('Contenido listo para editar.');}catch(e){message(e.message||String(e),true);}finally{setBusy(false);}}
+  document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>tab(b.dataset.tab)));
+  document.querySelector('nav').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();const tabs=[...document.querySelectorAll('[data-tab]')],i=tabs.indexOf(document.activeElement),n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];tab(n.dataset.tab);n.focus();});
+  sectionOptions($('section'),false);sectionOptions($('filter-section'),true);
+  $('section').addEventListener('change',newRecord);$('template').addEventListener('change',fromTemplate);$('title').addEventListener('input',preview);
+  $('editor').addEventListener('submit',e=>{e.preventDefault();save('published');});$('save-draft').addEventListener('click',()=>save('draft'));
+  $('cancel-edit').addEventListener('click',()=>{newRecord();tab('list');});$('filter-section').addEventListener('change',drawList);$('search').addEventListener('input',drawList);$('reload').addEventListener('click',load);
+  $('restore-scope').addEventListener('change',restoreScope);$('close-restore').addEventListener('click',()=>$('restore-dialog').close());
+  $('confirm-restore').addEventListener('click',async()=>{if(await change({action:$('restore-scope').value,historyVersion:restoreVersion,section:$('restore-section').value,id:$('restore-record').value}))$('restore-dialog').close();});
+  load();
+})();
+</script></body></html>
