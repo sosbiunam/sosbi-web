@@ -12,7 +12,9 @@ main { isolation: isolate; }
 .hero-wave-container { bottom: -1px; }
 .hero-wave-container svg { height: clamp(65px, 14vw, 200px); }
 .hero-section > svg { bottom: -1px !important; }
-.site-footer > svg { display: block; width: 100%; }
+.site-footer { padding-bottom: 0 !important; isolation: isolate; }
+.site-footer > .container { position: relative; z-index: 1; }
+.site-footer > svg { display: block; width: 100%; height: clamp(70px, 12vw, 180px) !important; position: relative !important; bottom: auto !important; left: auto !important; margin-top: 8px; pointer-events: none; }
 .skip-link { position: fixed; top: -100px; left: 12px; background: #fff; color: #17375F; padding: 12px; z-index: 1000; }
 .skip-link:focus { top: 12px; }
 .reveal { opacity: 1; transform: none; }
@@ -29,6 +31,22 @@ main { isolation: isolate; }
 [data-cms-list]:empty::after { content: 'Próximamente compartiremos novedades.'; display: block; padding: 24px; color: #555; }
 .cms-empty { padding: 24px; color: #555; }
 .cms-hidden { display: none !important; }
+.announcement-evento .ann-card-accent { background: linear-gradient(90deg,#C49A1A,#F2CC60); }
+.announcement-curso .ann-card-accent { background: linear-gradient(90deg,#05809A,#34A6AA); }
+.announcement-proyecto .ann-card-accent { background: linear-gradient(90deg,#0F2A6E,#3358c4); }
+.announcement-novedad .ann-card-accent { background: linear-gradient(90deg,#17375F,#05809A); }
+.event-location, .event-date-range { color:#5d6d7e; font-size:14px; overflow-wrap:anywhere; }
+.event-finished-note { background:#fff4dc; padding:12px; border-radius:8px; font-size:14px; }
+.event-archive { margin-top:32px; padding-top:20px; border-top:1px solid #dce4ed; }
+.event-archive > summary { cursor:pointer; color:#17375F; font-weight:700; }
+.event-details { margin-bottom:16px; color:#555; font-size:14px; }
+.empty-events-card .upcoming-event-img-col img { object-fit:contain; padding:36px; background:#f4f7fc; }
+.project-tag { background:rgba(5,128,154,.1); color:#17375F; }
+.project-content-col h4, .program-card-new h4 { color:#17375F; }
+.project-content-col h5, .program-card-new h5 { font-size:17px; margin:20px 0 10px; color:#17375F; }
+.launch-image { width:100%; height:190px; object-fit:cover; border-radius:12px; margin-bottom:20px; }
+.launch-date { font-weight:700; }
+.course-poster-card > a { display:block; width:100%; }
 @media (min-width: 992px) and (max-width: 1199.98px) {
   .navbar-expand-xl .navbar-toggler { display: block; }
   .navbar-expand-xl .navbar-collapse { display: none !important; }

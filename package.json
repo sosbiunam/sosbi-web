@@ -5,8 +5,9 @@
   "description": "Página de SOSBI UNAM y panel de contenido en Google Apps Script",
   "scripts": {
     "preview": "node tools/preview.cjs",
-    "test": "node tools/check-cms.cjs",
-    "test:browser": "node tools/check-site.cjs"
+    "test": "node tools/check-model.cjs && node tools/check-cms.cjs",
+    "test:browser": "node tools/check-site.cjs",
+    "sync:content": "node tools/sync-content.cjs"
   },
   "devDependencies": {
     "playwright": "1.62.1"

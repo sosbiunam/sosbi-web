@@ -1,0 +1,22 @@
+const assert=require('node:assert/strict'),M=require('../js/content-model.js'),V=require('../js/content-view.js'),seed=require('../data/site-content.json');
+const sample=structuredClone(seed.records.find(r=>r.section==='events'));
+const set=(r,k,value)=>r.fields.find(f=>f.key===k).value=value;
+set(sample,'startDate','2026-11-18');set(sample,'endDate','2026-11-18');
+assert.equal(M.eventState(sample,'2026-11-19T05:59:59Z'),'upcoming');
+assert.equal(M.eventState(sample,'2026-11-19T06:00:00Z'),'finished');
+assert.equal(M.eventState(sample,'2026-12-02T05:59:59Z'),'finished');
+assert.equal(M.eventState(sample,'2026-12-02T06:00:00Z'),'recent');
+assert.equal(M.today('2026-12-02T05:59:59Z'),'2026-12-01');
+assert.equal(M.today('2026-12-02T06:00:00Z'),'2026-12-02');
+assert(Number.isFinite(M.day('2024-02-29')));assert(Number.isNaN(M.day('2026-02-29')));
+const events=Array.from({length:10},(_,i)=>{const r=structuredClone(sample);r.id='fixture-'+i;set(r,'startDate','2026-01-'+String(i+1).padStart(2,'0'));set(r,'endDate','2026-01-'+String(i+1).padStart(2,'0'));return r;});
+const groups=M.events(events,'2026-12-02T12:00:00Z');assert.equal(groups.recent.length,6);assert.equal(groups.archive.length,4);assert.equal(groups.recent[0].id,'fixture-9');assert.equal(groups.archive[0].id,'fixture-3');
+assert(V.list('events',events,'2026-12-02T12:00:00Z').includes('Próximamente tendremos nuevos eventos. ¡Mantente atento!'));
+assert.equal((V.list('past-events',events).match(/data-cms-item="past-events"/g)||[]).length,6);
+assert.equal((V.list('event-archive',events).match(/data-cms-item="past-events"/g)||[]).length,4);
+const announcement=structuredClone(seed.records.find(r=>r.section==='announcements'));set(announcement,'title','<script>alert(1)</script>');set(announcement,'link','javascript:alert(1)');assert(!V.announcement(announcement).includes('<script>'));assert(!V.announcement(announcement).includes('href="javascript:'));assert.throws(()=>M.validate(announcement),/Enlace/);
+const project=structuredClone(seed.records.find(r=>r.section==='projects'));set(project,'progress','101');assert.throws(()=>M.validate(project),/porcentaje/);set(project,'progress','45');assert(V.project(project).includes('aria-valuenow="45"'));assert(V.project(project).includes('width:45%'));
+for(const table of M.tables){const records=seed.records.filter(r=>r.section===table.section),round=M.fromTable(table,M.toTable(table,records));assert.equal(round.length,records.length);for(const r of records)assert.deepEqual(M.values(round.find(c=>c.id===r.id)),M.values(r));}
+const invalid=structuredClone(sample);set(invalid,'startDate','2026-12-01');assert.throws(()=>M.validate(invalid),/anterior/);
+assert.equal(seed.records.filter(r=>r.section==='events').length,6);assert(!seed.records.some(r=>r.title.includes('Jornada de Orientación')));
+console.log('PASS: Mexico City midnight and day-14 boundaries; six recent events and full archive; empty state; safe rendering; progress semantics; lossless section table conversion.');
